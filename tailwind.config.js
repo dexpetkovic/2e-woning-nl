@@ -7,68 +7,59 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // Editorial Dutch palette — warm paper background, deep ink, terracotta accent.
-        // The `appleGray` and `accent` names are retained so existing utility classes
-        // (e.g. text-appleGray-700, bg-accent-500) carry over with the new visual language.
-        paper: '#F5F2EB',
-        'paper-2': '#EFEBE1',
-        ink: '#161513',
-        'ink-2': '#2B2823',
-        muted: '#6E6A60',
-        line: '#E0DDD2',
-        'line-2': '#CFC9B9',
+        // Neutral palette modelled on Apple's web surfaces. The token names are kept so
+        // existing utility classes across all pages pick up the new values.
         appleGray: {
-          50: '#F5F2EB',   // paper bg
-          100: '#EFEBE1',  // paper-2
-          200: '#E0DDD2',  // line
-          300: '#CFC9B9',  // line-2
-          400: '#8A8576',  // muted-light
-          500: '#6E6A60',  // muted
-          600: '#4A463E',  // body
-          700: '#2B2823',  // ink-2
-          800: '#1F1D1A',
-          900: '#161513',  // ink
+          50: '#F5F5F7',
+          100: '#E8E8ED',
+          200: '#D2D2D7',
+          300: '#C7C7CC',
+          400: '#A1A1A6',
+          500: '#6E6E73',
+          600: '#515154',
+          700: '#424245',
+          800: '#2D2D2F',
+          900: '#1D1D1F',
         },
         accent: {
-          50:  '#FBF1E9',
-          100: '#F4D8C2',
-          200: '#E9B698',
-          300: '#DD9472',
-          400: '#D27E55',
-          500: '#C76A3F',  // terracotta primary
-          600: '#A95630',
-          700: '#874426',
+          50: '#F0F6FE',
+          100: '#DCEBFC',
+          200: '#B4D4F8',
+          300: '#7EB5F2',
+          400: '#3D8EEA',
+          500: '#0071E3',
+          600: '#0062C4',
+          700: '#004E9E',
         },
-        good: '#3A8A5E',
-        warn: '#C58A2A',
+        good: '#1D8A4E',
+        warn: '#B25E09',
       },
       fontFamily: {
         sans: [
-          'Geist', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont',
-          'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'
+          '-apple-system', 'BlinkMacSystemFont', 'SF Pro Text', 'Helvetica Neue', 'Inter',
+          'Segoe UI', 'Roboto', 'Arial', 'sans-serif',
         ],
         display: [
-          'Bricolage Grotesque', 'Geist', 'ui-sans-serif', 'system-ui', 'sans-serif'
+          '-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'Helvetica Neue', 'Inter',
+          'Segoe UI', 'Roboto', 'Arial', 'sans-serif',
         ],
-        mono: [
-          'Geist Mono', 'JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'
-        ],
+        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
       },
       letterSpacing: {
-        'display': '-0.035em',
-        'display-tight': '-0.045em',
+        'display': '-0.025em',
+        'display-tight': '-0.035em',
       },
       borderRadius: {
-        'xl': '0.625rem',
-        '2xl': '0.875rem',
-        '3xl': '1.125rem',
+        'xl': '0.75rem',
+        '2xl': '1.125rem',
+        '3xl': '1.5rem',
         'full': '9999px',
       },
       boxShadow: {
-        sm: '0 1px 3px rgba(22,21,19,0.08)',
-        DEFAULT: '0 4px 16px rgba(22,21,19,0.06), 0 1px 4px rgba(22,21,19,0.04)',
-        lg: '0 8px 32px rgba(22,21,19,0.08)',
-        card: '0 1px 0 rgba(255,255,255,.8) inset, 0 24px 60px -32px rgba(22,21,19,.25), 0 8px 18px -10px rgba(22,21,19,.12)',
+        sm: '0 1px 2px rgba(0,0,0,0.06)',
+        DEFAULT: '0 2px 12px rgba(0,0,0,0.06)',
+        lg: '0 8px 30px rgba(0,0,0,0.08)',
+        card: '0 4px 24px rgba(0,0,0,0.06)',
       },
       backdropBlur: {
         xs: '4px',

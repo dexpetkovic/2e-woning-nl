@@ -34,24 +34,21 @@ const Navigation: React.FC = () => {
 
   return (
     <>
-      <nav className="sticky top-0 z-50 glass border-b border-appleGray-200/80">
-        <div className="max-w-[1280px] mx-auto px-5 md:px-8">
-          <div className="flex justify-between items-center h-16">
+      <nav className="sticky top-0 z-50 glass border-b border-black/[0.08]">
+        <div className="max-w-[1024px] mx-auto px-5 md:px-8">
+          <div className="flex justify-between items-center h-12">
             <Link href="/" className="flex items-center gap-2.5 no-underline">
-              <span className="brand-dot" />
-              <span className="font-display text-xl font-semibold text-appleGray-900 tracking-tight">
+              <span className="text-[17px] font-semibold text-appleGray-900 tracking-tight">
                 2e-woning
               </span>
             </Link>
 
-            <div className="hidden md:flex items-center gap-7 text-sm text-appleGray-700">
+            <div className="hidden md:flex items-center gap-7 text-xs text-appleGray-900">
               {links.map((l) => (
                 <Link
                   key={l.href}
                   href={l.href}
-                  className={`no-underline transition-opacity hover:opacity-100 ${
-                    isActive(l.href) ? 'opacity-100 text-appleGray-900 font-medium' : 'opacity-75'
-                  }`}
+                  className={`no-underline transition-opacity hover:opacity-100 ${ isActive(l.href) ? 'opacity-100' : 'opacity-70' }`}
                 >
                   {l.label}
                 </Link>
@@ -83,15 +80,11 @@ const Navigation: React.FC = () => {
 
       {/* Mobile drawer */}
       <div
-        className={`md:hidden fixed inset-0 bg-appleGray-900/40 z-40 transition-opacity duration-300 ${
-          isOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'
-        }`}
+        className={`md:hidden fixed inset-0 bg-appleGray-900/40 z-40 transition-opacity duration-300 ${ isOpen ? 'opacity-100' : 'opacity-0 pointer-events-none' }`}
         onClick={() => setIsOpen(false)}
       />
       <div
-        className={`md:hidden fixed top-0 right-0 h-full w-72 bg-appleGray-50 shadow-lg z-50 border-l border-appleGray-200 transform transition-transform duration-300 ease-in-out ${
-          isOpen ? 'translate-x-0' : 'translate-x-full'
-        }`}
+        className={`md:hidden fixed top-0 right-0 h-full w-72 bg-appleGray-50 shadow-lg z-50 border-l border-appleGray-200 transform transition-transform duration-300 ease-in-out ${ isOpen ? 'translate-x-0' : 'translate-x-full' }`}
       >
         <div className="p-6">
           <div className="flex justify-end">
@@ -110,11 +103,7 @@ const Navigation: React.FC = () => {
               <Link
                 key={l.href}
                 href={l.href}
-                className={`block px-3 py-3 rounded-xl text-base no-underline transition-colors ${
-                  isActive(l.href)
-                    ? 'bg-white text-appleGray-900 font-medium'
-                    : 'text-appleGray-700 hover:bg-white'
-                }`}
+                className={`block px-3 py-3 rounded-xl text-base no-underline transition-colors ${ isActive(l.href) ? 'bg-white text-appleGray-900 font-medium' : 'text-appleGray-700 hover:bg-white' }`}
               >
                 {l.label}
               </Link>

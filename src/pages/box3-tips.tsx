@@ -56,17 +56,8 @@ const Box3Tips: React.FC = () => {
       />
 
       <main className="min-h-screen bg-appleGray-50">
-        <section className="relative overflow-hidden">
-          <div className="absolute inset-0 pointer-events-none">
-            <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[350px] rounded-full bg-accent-500/6 blur-3xl" />
-          </div>
-          <div className="relative max-w-3xl mx-auto px-6 pt-16 pb-10 text-center">
-            <div className="inline-flex items-center gap-2 bg-accent-500/10 text-accent-600 text-sm font-medium px-4 py-1.5 rounded-full mb-6">
-              <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-              {t('badge')}
-            </div>
+        <section>
+          <div className="max-w-3xl mx-auto px-6 pt-16 pb-10 text-center">
             <h1 className="text-4xl md:text-5xl font-semibold text-appleGray-900 mb-4 tracking-tight">
               {t('hero.title')}
             </h1>
@@ -80,7 +71,7 @@ const Box3Tips: React.FC = () => {
 
           {/* Byline */}
           <div className="card p-4 md:p-5 flex items-center gap-4 flex-wrap text-sm">
-            <div className="flex-shrink-0 w-10 h-10 rounded-full bg-accent-500/15 border border-accent-500/30 flex items-center justify-center font-display text-sm font-semibold text-accent-600">
+            <div className="flex-shrink-0 w-10 h-10 rounded-full bg-appleGray-100 flex items-center justify-center font-display text-sm font-semibold text-accent-600">
               DP
             </div>
             <div className="flex-1 min-w-[160px] leading-tight">
@@ -92,7 +83,7 @@ const Box3Tips: React.FC = () => {
               </p>
               <p className="text-xs text-appleGray-500 mt-0.5">{t('byline.context')}</p>
             </div>
-            <div className="font-mono text-[10.5px] uppercase tracking-[.12em] text-appleGray-500">
+            <div className="text-xs text-appleGray-500">
               {t('byline.lastUpdated')}
             </div>
           </div>
@@ -109,7 +100,7 @@ const Box3Tips: React.FC = () => {
           {tips.map((tip) => (
             <div key={tip.number} className="card">
               <div className="flex items-start gap-4">
-                <span className="text-2xl font-bold text-accent-500/30 leading-none flex-shrink-0 tabular-nums font-mono">{tip.number}</span>
+                <span className="text-2xl font-bold text-accent-500/30 leading-none flex-shrink-0 tabular-nums">{tip.number}</span>
                 <div className="flex-1 min-w-0">
                   <h2 className="text-base md:text-lg font-semibold text-appleGray-900 mb-3 leading-snug">{tip.title}</h2>
                   <div className="space-y-3">
@@ -119,7 +110,7 @@ const Box3Tips: React.FC = () => {
                   </div>
                   {tip.antiTip && (
                     <div className="mt-4 px-4 py-3 bg-appleGray-100/60 border border-appleGray-200/80 rounded-xl text-[13.5px] text-appleGray-700 leading-relaxed">
-                      <span className="font-mono uppercase tracking-[.1em] text-[10.5px] text-appleGray-500 block mb-1">Anti-tip</span>
+                      <span className="text-xs text-appleGray-500 block mb-1">Anti-tip</span>
                       {tip.antiTip}
                     </div>
                   )}

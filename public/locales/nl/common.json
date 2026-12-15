@@ -332,5 +332,25 @@
         "desc": "Van het Kerstarrest tot het nieuwe stelsel in 2028."
       }
     ]
+  },
+  "calculator": {
+    "heroTitle": "Wat betaal je in Box 3?",
+    "heroSubtitle": "Schuif je vermogen in en zie direct je belasting. Gratis, anoniem en alles blijft in je browser.",
+    "editExact": "Typ een exact bedrag voor {{label}}",
+    "moreOptions": "Meer opties",
+    "greenInvestmentsHint": "Vrijgesteld tot €71.251 per persoon",
+    "estimatedTax": "Geschatte Box 3-belasting {{year}}",
+    "perYear": "Per jaar",
+    "effectiveRate": "effectief tarief",
+    "netAssets": "Netto vermogen",
+    "taxFreeAllowance": "Heffingvrij",
+    "taxableAssets": "Belastbaar",
+    "showCalculation": "Bekijk de berekening",
+    "propertyLocation": "Waar staat de woning?",
+    "wozValue": "WOZ-waarde",
+    "wozHint": "Gebruik de WOZ-waarde, niet de marktwaarde",
+    "partnerHint": "Heffingvrij vermogen €{{allowance}} en schuldendrempel €{{debtThreshold}}",
+    "groupSavingsAndInvestments": "Sparen en beleggen",
+    "showCalculationShort": "Bekijk"
   }
 }

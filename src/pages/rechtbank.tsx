@@ -73,17 +73,8 @@ const Rechtbank: React.FC = () => {
       />
 
       <main className="min-h-screen bg-appleGray-50">
-        <section className="relative overflow-hidden">
-          <div className="absolute inset-0 pointer-events-none">
-            <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[350px] rounded-full bg-accent-500/6 blur-3xl" />
-          </div>
-          <div className="relative max-w-3xl mx-auto px-6 pt-16 pb-10 text-center">
-            <div className="inline-flex items-center gap-2 bg-accent-500/10 text-accent-600 text-sm font-medium px-4 py-1.5 rounded-full mb-6">
-              <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
-              </svg>
-              {t('badge')}
-            </div>
+        <section>
+          <div className="max-w-3xl mx-auto px-6 pt-16 pb-10 text-center">
             <h1 className="text-4xl md:text-5xl font-semibold text-appleGray-900 mb-4 tracking-tight">
               {t('hero.title')}
             </h1>
@@ -97,7 +88,7 @@ const Rechtbank: React.FC = () => {
 
           {/* Byline */}
           <div className="card p-4 md:p-5 flex items-center gap-4 flex-wrap text-sm">
-            <div className="flex-shrink-0 w-10 h-10 rounded-full bg-accent-500/15 border border-accent-500/30 flex items-center justify-center font-display text-sm font-semibold text-accent-600">
+            <div className="flex-shrink-0 w-10 h-10 rounded-full bg-appleGray-100 flex items-center justify-center font-display text-sm font-semibold text-accent-600">
               DP
             </div>
             <div className="flex-1 min-w-[160px] leading-tight">
@@ -109,7 +100,7 @@ const Rechtbank: React.FC = () => {
               </p>
               <p className="text-xs text-appleGray-500 mt-0.5">{t('byline.context')}</p>
             </div>
-            <div className="font-mono text-[10.5px] uppercase tracking-[.12em] text-appleGray-500">
+            <div className="text-xs text-appleGray-500">
               {t('byline.lastUpdated')}
             </div>
           </div>
@@ -139,13 +130,13 @@ const Rechtbank: React.FC = () => {
             <div className="space-y-6">
               {timeline.map((item) => (
                 <div key={item.year} className="relative flex gap-5">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-white border-2 border-appleGray-200 flex items-center justify-center z-10 text-xs font-bold text-appleGray-700 font-mono">
+                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-white border-2 border-appleGray-200 flex items-center justify-center z-10 text-xs font-bold text-appleGray-700">
                     {item.year.slice(2)}
                   </div>
                   <div className="card flex-1 pb-5">
                     <div className="flex items-start justify-between gap-3 flex-wrap mb-2">
                       <div>
-                        <p className="text-xs text-appleGray-500 font-medium mb-0.5 font-mono uppercase tracking-[.1em]">{item.year}</p>
+                        <p className="text-xs text-appleGray-500 font-medium mb-0.5">{item.year}</p>
                         <h3 className="text-base font-semibold text-appleGray-900">{item.label}</h3>
                       </div>
                       <span className={`text-xs font-semibold px-2.5 py-1 rounded-full border ${IMPACT_COLORS[item.impact]}`}>
@@ -159,7 +150,7 @@ const Rechtbank: React.FC = () => {
 
                     {item.forYou && item.forYou.length > 0 && (
                       <div className="mt-3 mb-3 px-4 py-3 bg-appleGray-100/60 border border-appleGray-200/80 rounded-xl">
-                        <p className="font-mono uppercase tracking-[.1em] text-[10.5px] text-appleGray-500 mb-2">
+                        <p className="text-xs text-appleGray-500 mb-2">
                           Wat dit voor jou betekent
                         </p>
                         <ul className="space-y-1.5">
@@ -186,7 +177,7 @@ const Rechtbank: React.FC = () => {
                         </svg>
                       </a>
                       {item.ecli && (
-                        <span className="font-mono text-[10.5px] uppercase tracking-[.1em] text-appleGray-500">
+                        <span className="text-xs text-appleGray-500">
                           {item.ecli}
                         </span>
                       )}

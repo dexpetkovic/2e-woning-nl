@@ -19,12 +19,12 @@ const LanguageSwitcher: React.FC = () => {
   };
 
   return (
-    <span className="lang-pill" role="tablist" aria-label="Language">
+    <span className="inline-flex gap-1 text-xs" role="group" aria-label="Language">
       {availableLocales.map((locale) => (
         <button
           key={locale}
           onClick={() => handleLanguageChange(locale)}
-          className={locale === currentLocale ? 'on' : ''}
+          className={`rounded-full px-2 py-1 transition-colors ${locale === currentLocale ? 'text-appleGray-900 font-semibold' : 'text-appleGray-500 hover:text-appleGray-900'}`}
           aria-pressed={locale === currentLocale}
         >
           {locale.toUpperCase()}

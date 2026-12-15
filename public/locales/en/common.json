@@ -332,5 +332,25 @@
         "desc": "From the Christmas ruling to the new system in 2028."
       }
     ]
+  },
+  "calculator": {
+    "heroTitle": "What do you pay in Box 3?",
+    "heroSubtitle": "Slide in what you own and see your tax instantly. Free, anonymous, and everything stays in your browser.",
+    "editExact": "Type an exact amount for {{label}}",
+    "moreOptions": "More options",
+    "greenInvestmentsHint": "Exempt up to €71,251 per person",
+    "estimatedTax": "Estimated Box 3 tax {{year}}",
+    "perYear": "Per year",
+    "effectiveRate": "effective rate",
+    "netAssets": "Net assets",
+    "taxFreeAllowance": "Tax-free",
+    "taxableAssets": "Taxable",
+    "showCalculation": "See the calculation",
+    "propertyLocation": "Where is the property?",
+    "wozValue": "WOZ value",
+    "wozHint": "Use the WOZ value, not the market value",
+    "partnerHint": "Tax-free allowance €{{allowance}} and debt threshold €{{debtThreshold}}",
+    "groupSavingsAndInvestments": "Savings and investments",
+    "showCalculationShort": "Details"
   }
 }
