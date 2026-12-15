@@ -24,4 +24,4 @@ Allow: /
 # https://2e-woning.nl/llms.txt
 
 # Sitemap
-Sitemap: https://2e-woning.nl/sitemap.xml
+Sitemap: https://www.2e-woning.nl/sitemap.xml

@@ -117,7 +117,8 @@
   "footer": {
     "taxCalculator": "Box 3 Tax Calculator",
     "copyright": "Elands AI. All rights reserved.",
-    "disclaimer": "This calculator is intended as a tool. Always consult a tax advisor for your specific situation."
+    "disclaimer": "This calculator is intended as a tool. Always consult a tax advisor for your specific situation.",
+    "privacySettings": "Privacy and cookie settings"
   },
   "optional": "Optional",
   "language": "Language",
@@ -210,7 +211,7 @@
         },
         "analytics": {
           "title": "Analytics Cookies",
-          "content": "These cookies help us understand how visitors interact with our website."
+          "content": "These cookies help us understand how visitors use our website. We only set them after you give your consent."
         },
         "advertising": {
           "title": "Advertising Cookies",
@@ -219,7 +220,7 @@
       },
       "control": {
         "title": "How to Control Cookies",
-        "content": "You can control and/or delete cookies as you wish."
+        "content": "You can change your choice for analytics and advertising cookies at any time through the ‘Privacy and cookie settings’ link at the bottom of every page. You can also manage and delete cookies in your browser."
       },
       "contact": {
         "title": "Contact Us",

@@ -1,9 +1,15 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next';
+import { onGoogleConsentDialogAvailable, showGoogleConsentDialog } from '@/utils/googleConsent';
 
 const Footer: React.FC = () => {
   const { t } = useTranslation('common');
+  const [consentDialogAvailable, setConsentDialogAvailable] = useState(false);
+
+  useEffect(() => {
+    onGoogleConsentDialogAvailable(() => setConsentDialogAvailable(true));
+  }, []);
 
   return (
     <footer className="bg-appleGray-900 text-appleGray-50 mt-auto">
@@ -74,6 +80,15 @@ const Footer: React.FC = () => {
               <Link href="/cookies" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
                 Cookies
               </Link>
+              {consentDialogAvailable && (
+                <button
+                  type="button"
+                  onClick={showGoogleConsentDialog}
+                  className="block text-left text-appleGray-50/85 hover:text-accent-500 transition-colors"
+                >
+                  {t('footer.privacySettings')}
+                </button>
+              )}
             </div>
           </div>
         </div>
