@@ -48,7 +48,6 @@ const Over: React.FC = () => {
       <NextSeo
         title={t('meta.title')}
         description={t('meta.description')}
-        canonical="https://2e-woning.nl/over"
         additionalMetaTags={[{ name: 'keywords', content: t('meta.keywords') }]}
       />
       <Script

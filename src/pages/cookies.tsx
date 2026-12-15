@@ -45,16 +45,16 @@ const CookiePolicy: React.FC = () => {
                 <h3>{t('cookies.sections.types.necessary.title')}</h3>
                 <p>{t('cookies.sections.types.necessary.content')}</p>
                 <ul>
-                  <li>cookieConsent</li>
+                  <li>FCCDCF</li>
+                  <li>FCNEC</li>
                   <li>NEXT_LOCALE</li>
                 </ul>
 
                 <h3 className="mt-4">{t('cookies.sections.types.analytics.title')}</h3>
                 <p>{t('cookies.sections.types.analytics.content')}</p>
                 <ul>
-                  <li>_ga</li>
-                  <li>_gid</li>
-                  <li>_gat</li>
+                  <li>AMP_*</li>
+                  <li>AMP_MKTG_*</li>
                 </ul>
 
                 <h3 className="mt-4">{t('cookies.sections.types.advertising.title')}</h3>

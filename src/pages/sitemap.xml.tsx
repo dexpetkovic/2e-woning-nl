@@ -1,40 +1,33 @@
 import { GetServerSideProps } from 'next';
+import { hreflangAlternatesForPage, localizedPageUrl } from '@/utils/localizedUrls';
 
 const Sitemap = () => null;
 
-export const getServerSideProps: GetServerSideProps = async ({ res }) => {
-  const baseUrl = 'https://2e-woning.nl';
+const SITEMAP_PAGE_PATHS = [
+  '/',
+  '/box3-uitleg',
+  '/box3-tips',
+  '/rechtbank',
+  '/over',
+  '/contact',
+  '/privacy',
+  '/cookies',
+];
 
-  // List all static pages
-  const staticPages = [
-    '',
-    '/box3-uitleg',
-    '/box3-tips',
-    '/rechtbank',
-    '/over',
-    '/contact',
-    '/privacy',
-    '/cookies',
-  ];
+export const getServerSideProps: GetServerSideProps = async ({ res, locales = ['nl'], defaultLocale = 'nl' }) => {
+  const urlEntries = SITEMAP_PAGE_PATHS.flatMap((path) => {
+    const alternateLinks = hreflangAlternatesForPage(path, locales, defaultLocale)
+      .map(({ hrefLang, href }) => `<xhtml:link rel="alternate" hreflang="${hrefLang}" href="${href}"/>`)
+      .join('');
+    return locales.map(
+      (locale) => `<url><loc>${localizedPageUrl(path, locale, defaultLocale)}</loc>${alternateLinks}</url>`
+    );
+  });
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-            xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-                  http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-      ${staticPages
-        .map((path) => {
-          return `
-            <url>
-              <loc>${baseUrl}${path}</loc>
-              <lastmod>${new Date().toISOString()}</lastmod>
-              <changefreq>weekly</changefreq>
-              <priority>${path === '' ? '1.0' : '0.8'}</priority>
-            </url>
-          `;
-        })
-        .join('')}
-    </urlset>`;
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urlEntries.join('\n')}
+</urlset>`;
 
   res.setHeader('Content-Type', 'text/xml');
   res.write(sitemap);
@@ -45,4 +38,4 @@ export const getServerSideProps: GetServerSideProps = async ({ res }) => {
   };
 };
 
-export default Sitemap; 
+export default Sitemap;

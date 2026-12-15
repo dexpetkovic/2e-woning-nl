@@ -12,13 +12,10 @@ const nextConfig = {
         headers: [
           {
             key: 'Content-Security-Policy',
+            // AdSense supports only the directives in https://support.google.com/adsense/answer/16283098
             value: [
-              "default-src 'self'",
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://api.amplitude.com https://cdn.amplitude.com https://pagead2.googlesyndication.com",
-              "connect-src 'self' https://api.amplitude.com https://api2.amplitude.com",
-              "img-src 'self' data: https:",
-              "style-src 'self' 'unsafe-inline'",
-              "frame-src 'self' https://googleads.g.doubleclick.net",
+              "object-src 'none'",
+              "base-uri 'none'",
             ].join('; '),
           },
         ],

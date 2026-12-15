@@ -57,7 +57,6 @@ const Box3Uitleg: React.FC = () => {
       <NextSeo
         title={t('meta.title')}
         description={t('meta.description')}
-        canonical="https://2e-woning.nl/box3-uitleg"
         additionalMetaTags={[{ name: 'keywords', content: t('meta.keywords') }]}
       />
       <Script

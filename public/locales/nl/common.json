@@ -117,7 +117,8 @@
   "footer": {
     "taxCalculator": "Box 3 Belastingcalculator",
     "copyright": "Elands AI. Alle rechten voorbehouden.",
-    "disclaimer": "Deze calculator is bedoeld als hulpmiddel. Raadpleeg altijd een belastingadviseur voor uw specifieke situatie."
+    "disclaimer": "Deze calculator is bedoeld als hulpmiddel. Raadpleeg altijd een belastingadviseur voor uw specifieke situatie.",
+    "privacySettings": "Privacy- en cookie-instellingen"
   },
   "optional": "Optioneel",
   "language": "Taal",
@@ -210,7 +211,7 @@
         },
         "analytics": {
           "title": "Analytische cookies",
-          "content": "Deze cookies helpen ons te begrijpen hoe bezoekers onze website gebruiken."
+          "content": "Deze cookies helpen ons te begrijpen hoe bezoekers onze website gebruiken. We plaatsen ze alleen nadat u daarvoor toestemming geeft."
         },
         "advertising": {
           "title": "Advertentie cookies",
@@ -219,7 +220,7 @@
       },
       "control": {
         "title": "Beheer van cookies",
-        "content": "U kunt cookies naar wens beheren en/of verwijderen."
+        "content": "U kunt uw keuze voor analytische en advertentiecookies op elk moment wijzigen via de link ‘Privacy- en cookie-instellingen’ onderaan elke pagina. U kunt cookies ook via uw browser beheren en verwijderen."
       },
       "contact": {
         "title": "Contact",

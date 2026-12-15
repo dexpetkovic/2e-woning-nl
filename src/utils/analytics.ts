@@ -1,18 +1,38 @@
 import * as amplitude from '@amplitude/analytics-browser';
+import { onTcfConsentChange, TcfConsentData } from '@/utils/googleConsent';
 
 const AMPLITUDE_API_KEY = process.env.NEXT_PUBLIC_AMPLITUDE_API_KEY || '';
 
-export const initAnalytics = () => {
-  if (AMPLITUDE_API_KEY) {
-    amplitude.init(AMPLITUDE_API_KEY, undefined, {
-      defaultTracking: {
-        sessions: true,
-        pageViews: true,
-        formInteractions: true,
-        fileDownloads: true,
-      },
-    });
+// TCF purpose 1 is "store or access information on a device"; purpose 8 is "measure content performance".
+const ANALYTICS_TCF_PURPOSE_IDS = [1, 8];
+
+let amplitudeInitialized = false;
+
+const tcfConsentAllowsAnalytics = (tcData: TcfConsentData) =>
+  tcData.gdprApplies === false ||
+  ANALYTICS_TCF_PURPOSE_IDS.every((purposeId) => tcData.purpose?.consents?.[purposeId] === true);
+
+const applyAnalyticsConsent = (analyticsAllowed: boolean) => {
+  if (amplitudeInitialized) {
+    amplitude.setOptOut(!analyticsAllowed);
+    return;
   }
+  if (!analyticsAllowed) return;
+  amplitude.init(AMPLITUDE_API_KEY, undefined, {
+    defaultTracking: {
+      sessions: true,
+      pageViews: true,
+      formInteractions: true,
+      fileDownloads: true,
+    },
+  });
+  amplitudeInitialized = true;
+};
+
+// Amplitude stays uninitialised, and sets no cookies, until the consent tool reports consent.
+export const initAnalytics = () => {
+  if (!AMPLITUDE_API_KEY) return;
+  onTcfConsentChange((tcData) => applyAnalyticsConsent(tcfConsentAllowsAnalytics(tcData)));
 };
 
 export enum AnalyticsEvent {
