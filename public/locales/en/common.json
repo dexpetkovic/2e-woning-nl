@@ -28,7 +28,7 @@
     "otherDebtsLabel": "Other debts (excl. second home mortgage)",
     "hasMortgage": "Mortgage on this property",
     "mortgageAmount": "Mortgage debt",
-    "mortgageNote": "A mortgage on a second home is deductible in Box 3 (threshold €3,700, or €7,400 with a fiscal partner)."
+    "mortgageNote": "A mortgage on a second home is deductible in Box 3 (threshold €3,800, or €7,600 with a fiscal partner, in 2025 and 2026)."
   },
   "yearSelector": {
     "label": "Tax year",
@@ -77,12 +77,12 @@
     "investments": "Investments and other assets",
     "debts": "Debts",
     "taxRate": "The tax rate for Box 3 in 2025 is 36%.",
-    "taxFreeAmount": "The tax-free capital is € 57,000 per person (€ 114,000 for fiscal partners).",
+    "taxFreeAmount": "The tax-free capital is € 57,684 per person in 2025 (€ 115,368 for fiscal partners).",
     "source": "Source",
     "p1": "Box 3 is the tax bracket for assets outside your primary home and your business. Savings, investments, a second property, rental properties: all of that falls into Box 3. Most people only really encounter it once they build up something above the tax-free threshold.",
     "p2": "What makes Box 3 unusual is that the tax authority does not look at what you actually earned. They apply a <strong>deemed return</strong>: a percentage you are assumed to have made, regardless of what actually happened. You then pay 36% tax on that deemed return.",
-    "p3": "The deemed return is split by asset category. Savings get a low percentage (1.44% in 2025) because savings rates are low. Investments and real estate get a higher percentage (6.04%), as you are assumed to take on more risk and be rewarded for it. Debts are deductible at 2.61%.",
-    "p4": "There is also an exemption: the <strong>tax-free allowance of €57,000 per person</strong>. If you are below that, you pay nothing. With a fiscal partner the combined threshold is €114,000. Many people with only savings are simply below that limit.",
+    "p3": "The deemed return is split by asset category. Savings get a low percentage (1.37% in 2025) because savings rates are low. Investments and real estate get a higher percentage (5.88%), as you are assumed to take on more risk and be rewarded for it. Debts are deductible at 2.70% (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025' target='_blank' rel='noopener noreferrer' class='text-accent-500 hover:underline'>Belastingdienst</a>).",
+    "p4": "There is also an exemption: the <strong>tax-free allowance of €57,684 per person</strong> in 2025. If you are below that, you pay nothing. With a fiscal partner the combined threshold is €115,368 (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025' target='_blank' rel='noopener noreferrer' class='text-accent-500 hover:underline'>Belastingdienst</a>). Many people with only savings are simply below that limit.",
     "p5": "This system has only been in its current form since 2023. The old system used one fixed deemed return for everything, and that led in December 2021 to the Supreme Court ruling that it was incompatible with European law. Since then a bridging scheme has been in force. A new system based on actual returns starts on <strong>1 January 2029</strong>.",
     "savingsLabel": "Savings",
     "investmentsVastgoed": "Investments & property",
@@ -272,15 +272,18 @@
       },
       {
         "q": "How does the tax-free allowance work exactly?",
-        "a": "The heffingvrij vermogen is a threshold: €57,000 per person in 2025, €114,000 jointly for fiscal partners. If your total Box 3 wealth after deducting debts sits below that, you owe nothing. Above it, you pay on the portion that exceeds the threshold — and that portion is then allocated pro rata across your asset categories. That last step is exactly the part most of us re-read twice — which is why this tool handles it for you."
+        "a": "The heffingvrij vermogen is a threshold: €57,684 per person in 2025, €115,368 jointly for fiscal partners. In 2026 it is €59,357 per person. If your total Box 3 wealth after deducting debts sits below that, you owe nothing. Above it, you pay on the portion that exceeds the threshold — and that portion is then allocated pro rata across your asset categories. That last step is exactly the part most of us re-read twice — which is why this tool handles it for you.",
+        "sources": [{"label": "Belastingdienst 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025"}, {"label": "Belastingdienst 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"}]
       },
       {
         "q": "What about debts in Box 3?",
-        "a": "You may deduct debts, but with a threshold. The first €3,700 doesn't count (€7,400 with a fiscal partner). Anything above is deducted using a fictitious yield of 2.61% in 2025. Important: mortgage debt on your primary home doesn't count here — that's Box 1. Mortgage debt on a second home does count, and the calculator here supports it."
+        "a": "You may deduct debts, but with a threshold. The first €3,800 doesn't count (€7,600 with a fiscal partner). Anything above is deducted using a fictitious yield of 2.70% in 2025. Important: mortgage debt on your primary home doesn't count here — that's Box 1. Mortgage debt on a second home does count, and the calculator here supports it.",
+        "sources": [{"label": "Belastingdienst 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025"}, {"label": "Belastingdienst 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"}]
       },
       {
         "q": "Are green investments treated differently?",
-        "a": "Yes. Green investments are exempt from Box 3 up to €71,251 per person (€142,502 with a fiscal partner). On top of the exemption there's a 0.1% tax credit on the invested amount. The qualifying funds are specifically those with the Belastingdienst's 'groene belegging' designation — not every fund that calls itself sustainable qualifies. Ask your bank or broker explicitly before depositing."
+        "a": "Yes. Green investments are exempt from Box 3 up to €26,312 per person in 2025 (€52,624 with a fiscal partner). In 2026 it is €26,715 per person. The qualifying funds are specifically those with the Belastingdienst's 'groene belegging' designation — not every fund that calls itself sustainable qualifies. Ask your bank or broker explicitly before depositing.",
+        "sources": [{"label": "Belastingdienst 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025"}, {"label": "Belastingdienst 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"}]
       },
       {
         "q": "What if I bought my second home in January?",
@@ -288,7 +291,8 @@
       },
       {
         "q": "How is crypto treated in Box 3?",
-        "a": "Crypto in principle falls under Box 3, classified as 'other assets'. You report the value at 1 January (converted to euros at that day's rate). The fictief rendement is that of investments — 6.04% in 2025. For staking yield and lending returns it gets more complex; case law is still evolving there. For straightforward crypto holders, declaring under other assets is the standard approach."
+        "a": "Crypto in principle falls under Box 3, classified as 'other assets'. You report the value at 1 January (converted to euros at that day's rate). The fictief rendement is that of investments — 5.88% in 2025. For staking yield and lending returns it gets more complex; case law is still evolving there. For straightforward crypto holders, declaring under other assets is the standard approach.",
+        "sources": [{"label": "Belastingdienst 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025"}, {"label": "Belastingdienst 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"}]
       },
       {
         "q": "What if I don't trust the WOZ value?",
@@ -296,7 +300,8 @@
       },
       {
         "q": "Does this calculator work for rented properties?",
-        "a": "Yes, with one caveat. For Box 3 the property is valued at its WOZ value (not market value), with the fictief rendement of investments — 6.04% in 2025. For rented residential properties there's also been a leegwaarderatio correction since 2017: a discount on the WOZ based on the rent you charge. That correction isn't yet built into this calculator — it's on the list. For anyone with multiple rented properties: a tax advisor can optimise the leegwaarderatio for you."
+        "a": "Yes, with one caveat. For Box 3 the property is valued at its WOZ value (not market value), with the fictief rendement of investments — 5.88% in 2025. For rented residential properties there's also been a leegwaarderatio correction since 2017: a discount on the WOZ based on the rent you charge. That correction isn't yet built into this calculator — it's on the list. For anyone with multiple rented properties: a tax advisor can optimise the leegwaarderatio for you.",
+        "sources": [{"label": "Belastingdienst 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025"}, {"label": "Belastingdienst 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"}]
       },
       {
         "q": "Is this the same as my final tax assessment?",
@@ -389,7 +394,7 @@
     "heroSubtitle": "Slide in what you own and see your tax instantly. Free, anonymous, and everything stays in your browser.",
     "editExact": "Type an exact amount for {{label}}",
     "moreOptions": "More options",
-    "greenInvestmentsHint": "Exempt up to €71,251 per person",
+    "greenInvestmentsHint": "Exempt up to €{{amount}}",
     "estimatedTax": "Estimated Box 3 tax {{year}}",
     "perYear": "Per year",
     "effectiveRate": "effective rate",

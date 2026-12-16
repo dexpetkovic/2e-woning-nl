@@ -29,7 +29,7 @@
       "title": "Split assets with your partner — but not on autopilot",
       "body": [
         "If you have a fiscal partner, you can divide Box 3 assets between you in whichever way is fiscally most favourable. You don't have to split 50/50. In most cases you move assets toward whichever partner has the lowest taxable income — or, more commonly relevant in practice, you make sure both partners' tax-free allowances are fully used.",
-        "The heffingvrij vermogen counts per person. Jointly you have €114,000 of exemption instead of €57,000. For most people who hit Box 3 at all, that already saves a few hundred euros a year — sometimes more.",
+        "The heffingvrij vermogen counts per person. Jointly you had €115,368 of exemption in 2025 instead of €57,684 (Belastingdienst, box 3 income calculation 2025). For most people who hit Box 3 at all, that already saves a few hundred euros a year — sometimes more.",
         "Important: the split has to be declared in the return itself, not retrofitted afterwards. And the optimal split depends on your other income sources (Box 1, Box 2). A tool like this lets you simulate it; if you're hesitating between two versions with a noticeable difference, spending five minutes running both through the Belastingdienst rekenhulp before submitting is well spent."
       ],
       "antiTip": "What you don't need to do: move money 'to your partner's name' via transfers around 1 January. For Box 3 it's the legal ownership that counts, not which account the money is parked in — and inter-partner gifts bring their own fiscal complications."
@@ -39,7 +39,7 @@
       "title": "Be smart about the peildatum, not panicky",
       "body": [
         "Box 3 is calculated on what you own at 1 January of the tax year. What you buy in March or spend in November doesn't count for that year. That's not secret, but it's worth keeping in mind for large outflows and debt payments.",
-        "An example that keeps showing up in my inbox: someone wants to pay a €40,000 renovation from the savings account in late December. If that can wait a few weeks, €40,000 moves into the next tax year rather than out of the current one. For someone comfortably above the heffingvrij vermogen, that's roughly €207 saved in 2025 (1.44% × €40,000 × 36%). Not life-changing, but if the expense is already planned, it's free money.",
+        "An example that keeps showing up in my inbox: someone wants to pay a €40,000 renovation from the savings account in late December. If that can wait a few weeks, €40,000 moves into the next tax year rather than out of the current one. For someone comfortably above the heffingvrij vermogen, that's roughly €197 saved in 2025 (1.37% × €40,000 × 36%, using the Belastingdienst rate for 2025). Not life-changing, but if the expense is already planned, it's free money.",
         "Same logic for debts above the threshold. Paying them down before 1 January reduces your wealth and your deductible debt. Whether that's net favourable depends on your full situation — sometimes yes, sometimes no."
       ],
       "antiTip": "What you shouldn't do: 'park' assets in a foreign account on 31 December and bring them back on 2 January. Foreign assets count too. The peildatum is a statutory measurement point, not an administrative loophole."
@@ -48,11 +48,11 @@
       "number": "03",
       "title": "Green investments — only if they suit you anyway",
       "body": [
-        "Green investments are exempt from Box 3 up to €71,251 per person (€142,502 with a fiscal partner). On top of that exemption there is also a 0.1% tax credit on the invested amount. Sounds attractive, and for the right person it is.",
+        "Green investments were exempt from Box 3 up to €26,312 per person in 2025 (€52,624 with a fiscal partner), and up to €26,715 per person in 2026 (Belastingdienst). In 2027 the exemption drops to €200 per person. Sounds attractive, and for the right person it is.",
         "These are specifically funds that carry the Belastingdienst's 'groene belegging' designation. Not every fund that calls itself sustainable qualifies. Ask your bank or broker explicitly — or look up the official fund list on belastingdienst.nl before depositing.",
         "More important than the exemption itself: these funds have their own risk and return profile, often with slightly lower nominal returns than a broad global index fund. For someone who wants to invest sustainably anyway it's a fine trade-off; for someone entering purely for the exemption, the math is less obvious."
       ],
-      "antiTip": "What you shouldn't do: dump €71,000 into a green fund on 28 December 'for the exemption'. The exemption is measured at peildatum, so administratively it works — but entry costs, spreads, and price movement between entry and exit usually make it a losing trade."
+      "antiTip": "What you shouldn't do: dump €26,000 into a green fund on 28 December 'for the exemption'. The exemption is measured at peildatum, so administratively it works — but entry costs, spreads, and price movement between entry and exit usually make it a losing trade."
     },
     {
       "number": "04",

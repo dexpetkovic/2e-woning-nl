@@ -1,19 +1,25 @@
-export const TAX_RATES_2024 = {
-  BANK_SAVINGS_RATE: 0.0103, // 1.03%
-  INVESTMENTS_RATE: 0.0604,  // 6.04%
-  DEBT_RATE: 0.0247,         // 2.47%
-  TAX_PERCENTAGE: 0.36,      // 36%
-};
+// Each year's rates and thresholds come from belastingdienst.nl "berekening box 3-inkomen <year>".
+export const BELASTINGDIENST_BOX3_URL_BY_YEAR = {
+  '2024': 'https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2024',
+  '2025': 'https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025',
+  '2026': 'https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026',
+} as const;
 
-export const TAX_RATES_2025 = {
+export const TAX_RATES_2024 = {
   BANK_SAVINGS_RATE: 0.0144, // 1.44%
   INVESTMENTS_RATE: 0.0604,  // 6.04%
   DEBT_RATE: 0.0261,         // 2.61%
   TAX_PERCENTAGE: 0.36,      // 36%
 };
 
-// 2026: investments rate is final (6.00%); savings and debt rates are provisional
-// (based on July 2025 data; final rates published Jan 2027)
+export const TAX_RATES_2025 = {
+  BANK_SAVINGS_RATE: 0.0137, // 1.37%
+  INVESTMENTS_RATE: 0.0588,  // 5.88%
+  DEBT_RATE: 0.0270,         // 2.70%
+  TAX_PERCENTAGE: 0.36,      // 36%
+};
+
+// The 2026 investments rate is final. The savings and debt rates stay provisional until early 2027.
 export const TAX_RATES_2026 = {
   BANK_SAVINGS_RATE: 0.0128, // 1.28% provisional
   INVESTMENTS_RATE: 0.0600,  // 6.00% final
@@ -41,12 +47,12 @@ export const THRESHOLDS_2024 = {
 };
 
 export const THRESHOLDS_2025 = {
-  TAX_FREE_AMOUNT_SINGLE: 57000,
-  TAX_FREE_AMOUNT_PARTNER: 114000,
-  DEBT_THRESHOLD_SINGLE: 3700,
-  DEBT_THRESHOLD_PARTNER: 7400,
-  GREEN_INVESTMENTS_EXEMPTION_SINGLE: 71251,
-  GREEN_INVESTMENTS_EXEMPTION_PARTNER: 142502,
+  TAX_FREE_AMOUNT_SINGLE: 57684,
+  TAX_FREE_AMOUNT_PARTNER: 115368,
+  DEBT_THRESHOLD_SINGLE: 3800,
+  DEBT_THRESHOLD_PARTNER: 7600,
+  GREEN_INVESTMENTS_EXEMPTION_SINGLE: 26312,
+  GREEN_INVESTMENTS_EXEMPTION_PARTNER: 52624,
 };
 
 export const THRESHOLDS_2026 = {
@@ -54,8 +60,8 @@ export const THRESHOLDS_2026 = {
   TAX_FREE_AMOUNT_PARTNER: 118714,
   DEBT_THRESHOLD_SINGLE: 3800,
   DEBT_THRESHOLD_PARTNER: 7600,
-  GREEN_INVESTMENTS_EXEMPTION_SINGLE: 71251,  // unchanged from 2025
-  GREEN_INVESTMENTS_EXEMPTION_PARTNER: 142502,
+  GREEN_INVESTMENTS_EXEMPTION_SINGLE: 26715,
+  GREEN_INVESTMENTS_EXEMPTION_PARTNER: 53430,
 };
 
 // Source: belastingdienst.nl "berekening box 3-inkomen 2027". The timeline also uses it for 2028, whose amounts are not published.

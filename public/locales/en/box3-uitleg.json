@@ -21,8 +21,8 @@
     "paragraphs": [
       "Before I go anywhere near definitions, a worked example. Suppose it's May 2026, you're filing your 2025 return, and your assets on 1 January 2025 were as follows. €150,000 in a savings account at a major Dutch bank (not one of those promo-rate places at 4%). €60,000 in investments via DEGIRO or similar. One second home in Zeeland, WOZ value €280,000. And €200,000 of mortgage debt on that property. No fiscal partner, for simplicity.",
       "What is the Belastingdienst going to say you 'earned' in 2025?",
-      "For savings, the 2025 fictief rendement is 1.44%. €150,000 × 1.44% = €2,160. For investments and real estate it's 6.04% — so €60,000 × 6.04% = €3,624 for the shares, and €280,000 × 6.04% = €16,912 for the Zeeland property. For debts it's 2.61%, but only above the €3,700 threshold: deductible amount is €196,300, and 2.61% of that is €5,123.",
-      "Sum: €2,160 + €3,624 + €16,912 − €5,123 = €17,573 in fictief rendement. From that you then subtract a pro-rata share of the heffingvrij vermogen (the tax-free allowance — that's the awkward step), and what's left is taxed at 36%. For this example you end up at roughly €5,000 in Box 3 tax. Whether you actually earned €17,573 is, for tax year 2025, irrelevant. That changes from 2028 onwards — more on that at the bottom of this page.",
+      "For savings, the 2025 fictief rendement is 1.37%. €150,000 × 1.37% = €2,055. For investments and real estate it's 5.88% — so €60,000 × 5.88% = €3,528 for the shares, and €280,000 × 5.88% = €16,464 for the Zeeland property. For debts it's 2.70%, but only above the €3,800 threshold: deductible amount is €196,200, and 2.70% of that is €5,297 (source: <a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025' target='_blank' rel='noopener noreferrer' class='text-accent-500 hover:underline'>Belastingdienst</a>).",
+      "Sum: €2,055 + €3,528 + €16,464 − €5,297 = €16,750 in fictief rendement. From that you then subtract a pro-rata share of the heffingvrij vermogen (the tax-free allowance — that's the awkward step), and what's left is taxed at 36%. For this example you end up at about €4,846 in Box 3 tax. Whether you actually earned €16,750 is, for tax year 2025, irrelevant. That changes from 2029 onwards — more on that at the bottom of this page.",
       "Keep this example in the back of your head as you read on. Things are easier to explain when you have a specific number to point at."
     ]
   },
@@ -32,29 +32,29 @@
       "Dutch income tax is split into three boxes. Box 1 covers income from work and your primary residence — that's the largest part of most people's return: salary, mortgage interest deduction, that sort of thing.",
       "Box 2 is for people with a substantial interest (5% or more) in a private company (BV). Lots of entrepreneurs and dga's live there; most employees don't.",
       "And Box 3 covers everything else: savings, investments, second homes, rented-out properties, precious metals, in some cases crypto. What many people don't realise: only what's on your name on 1 January of the tax year counts. That's the peildatum. A bonus in March, a big expense in November — irrelevant for that year.",
-      "Most people only really run into Box 3 once they build up something above the heffingvrij vermogen: €57,000 per person in 2025, €114,000 jointly for fiscal partners. Below that, you barely notice it."
+      "Most people only really run into Box 3 once they build up something above the heffingvrij vermogen: €57,684 per person in 2025, €115,368 jointly for fiscal partners. Below that, you barely notice it."
     ]
   },
   "fictiveReturn": {
     "title": "What 'fictief rendement' actually means",
     "paragraphs": [
       "The peculiar thing about Box 3 — and the source of all the legal trouble — is that the Belastingdienst doesn't look at what you actually earned. They start from a <strong>fictief rendement</strong>: a percentage you're presumed to have made, regardless of what the markets did or how much interest the bank paid you.",
-      "On that fictief rendement, you then pay 36% tax. Not on your wealth itself, but on the fictitiously-calculated return on it. That distinction often gets lost in news headlines, so for clarity: if you have €200,000 in investments, the Belastingdienst assumes you made 6.04% return — so €12,080 — and you pay 36% of that, which is €4,349. It's not 6.04% tax on your wealth. It's 36% of a fictitious return.",
+      "On that fictief rendement, you then pay 36% tax. Not on your wealth itself, but on the fictitiously-calculated return on it. That distinction often gets lost in news headlines, so for clarity: if you had €200,000 in investments in 2025, the Belastingdienst assumes you made 5.88% return — so €11,760 — and you pay 36% of that, which is €4,234. It's not 5.88% tax on your wealth. It's 36% of a fictitious return.",
       "Why this approach? Simplicity. The Belastingdienst doesn't have to verify, per taxpayer per year, the actual capital gain on a share portfolio or the actual rental income on a property net of maintenance costs. One national assumption, done. Efficient for the treasury. For you as a taxpayer, results may vary."
     ]
   },
   "rates": {
     "title": "The 2025 rates (and what's coming in 2026)",
-    "intro": "Since 2023, the fictief rendement has been split by asset category. For 2025 the final percentages are:",
+    "intro": "Since 2023, the fictief rendement has been split by asset category. According to the Belastingdienst, the final percentages for 2025 are:",
     "items": [
-      { "label": "Bank deposits", "rate": "1.44%", "note": "low, reflecting historically low savings rates" },
-      { "label": "Investments & real estate", "rate": "6.04%", "note": "higher, presumed risk-bearing return" },
-      { "label": "Debts", "rate": "2.61%", "note": "deductible above the threshold" }
+      { "label": "Bank deposits", "rate": "1.37%", "note": "low, reflecting historically low savings rates" },
+      { "label": "Investments & real estate", "rate": "5.88%", "note": "higher, presumed risk-bearing return" },
+      { "label": "Debts", "rate": "2.70%", "note": "deductible above the threshold" }
     ],
-    "taxNote": "On the total fictief rendement you pay <strong>36% tax</strong>. There is a tax-free allowance (heffingvrij vermogen) of <strong>€57,000 per person</strong> (€114,000 for fiscal partners). Below that, you owe nothing.",
+    "taxNote": "On the total fictief rendement you pay <strong>36% tax</strong>. There is a tax-free allowance (heffingvrij vermogen) of <strong>€57,684 per person</strong> (€115,368 for fiscal partners). Below that, you owe nothing. Source: <a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025' target='_blank' rel='noopener noreferrer' class='text-accent-500 hover:underline'>Belastingdienst, box 3 in 2025</a>.",
     "afterRates": [
-      "For 2026 the rates are currently provisional — the final numbers appear in January 2027. Expect broadly the same structure, with a small downward adjustment for savings to reflect the rate cuts in 2025.",
-      "An important nuance: the 6.04% for investments and real estate is an average based on a long-term expected return. In strong market years (2023, 2024) many investors will have done significantly better than that; in down years, much worse. Which is precisely why this system keeps getting challenged in court."
+      "For 2026 the Belastingdienst uses 1.28% for bank deposits, 6.00% for investments and 2.70% for debts, with a tax-free allowance of €59,357 per person. The investments rate is final. The rates for bank deposits and debts are provisional and are set in early 2027.",
+      "An important nuance: the 5.88% for investments and real estate is an average based on a long-term expected return. In strong market years (2023, 2024) many investors will have done significantly better than that; in down years, much worse. Which is precisely why this system keeps getting challenged in court."
     ]
   },
   "realWorldCases": {
@@ -106,6 +106,8 @@
     "intro": "For anyone who wants to double-check — not a wall of legislation, just the pages I keep returning to.",
     "items": [
       { "label": "Belastingdienst — Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/" },
+      { "label": "Belastingdienst — box 3 income calculation 2025 (Dutch)", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025" },
+      { "label": "Belastingdienst — box 3 income calculation 2026 (Dutch)", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026" },
       { "label": "Hoge Raad — Christmas ruling 24 December 2021 (ECLI:NL:HR:2021:1963)", "href": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1963" },
       { "label": "Rijksoverheid — plans for actual-return box 3", "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3" },
       { "label": "Dutch Senate — Actual Return Box 3 Act (36.748)", "href": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box" },
