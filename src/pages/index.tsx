@@ -54,7 +54,7 @@ const RATES_BY_YEAR: Record<TaxYear, { savings: string; invest: string; debt: st
   '2026': { savings: pctNL(TAX_RATES_2026.BANK_SAVINGS_RATE), invest: pctNL(TAX_RATES_2026.INVESTMENTS_RATE), debt: pctNL(TAX_RATES_2026.DEBT_RATE) },
 };
 
-type FaqItem = { q: string; a: string };
+type FaqItem = { q: string; a: string; sources?: { label: string; href: string }[] };
 type MoreLezenItem = { href: string; title: string; desc: string };
 type PropertyLocation = 'nl' | 'treaty' | 'noTreaty';
 type PropertyEntry = { id: string; value: number; location: PropertyLocation; mortgage: number; hasMortgage: boolean; isPrimaryResidence: boolean };
@@ -470,7 +470,20 @@ const Home = () => {
                       <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
                     </svg>
                   </summary>
-                  <div className="pb-5 text-[17px] text-appleGray-700 leading-relaxed">{item.a}</div>
+                  <div className="pb-5 text-[17px] text-appleGray-700 leading-relaxed">
+                    {item.a}
+                    {item.sources && (
+                      <p className="mt-3 text-[13px] text-appleGray-500">
+                        {t('faq.sourcesLabel')}{' '}
+                        {item.sources.map((source, sourceIndex) => (
+                          <React.Fragment key={source.href}>
+                            {sourceIndex > 0 && ' · '}
+                            <a href={source.href} target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">{source.label}</a>
+                          </React.Fragment>
+                        ))}
+                      </p>
+                    )}
+                  </div>
                 </details>
               ))}
             </div>

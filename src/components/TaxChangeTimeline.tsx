@@ -21,6 +21,26 @@ interface TaxChangeTimelineProps {
 const REALISED_RETURN_MIN_PERCENT = 0;
 const REALISED_RETURN_MAX_PERCENT = 12;
 
+// Each fact in the timeline cites one or more of these sources; the list renders numbered in first-use order.
+const SOURCE_URL_BY_ID = {
+  belastingdienst2026: 'https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026',
+  belastingdienst2027: 'https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027',
+  senateVote: 'https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor',
+  rijksoverheidPlans: 'https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3',
+  explanatoryMemorandum: 'https://zoek.officielebekendmakingen.nl/kst-36748-3.html',
+  capitalGainsAmendment: 'https://www.eerstekamer.nl/wetsvoorstel/37053_novelle_uitbreiding',
+  vastgoedInsider: 'https://vastgoedinsider.nl/eerste-kamer-stemt-in-met-nieuwe-box-3-vanaf-2029-belasting-over-huur-en-winst-bij-verkoop/',
+} as const;
+
+type SourceId = keyof typeof SOURCE_URL_BY_ID;
+
+interface CitedPoint {
+  text: string;
+  sourceIds: SourceId[];
+}
+
+const ASSUMPTION_KEYS = ['year2028', 'interest', 'ownUse', 'investments', 'topRate', 'treaty', 'notModelled'] as const;
+
 const formatWholeEuro = (amount: number) => `€${Math.round(amount).toLocaleString('nl-NL')}`;
 const formatPercent = (rate: number) => `${(rate * 100).toLocaleString('nl-NL', { maximumFractionDigits: 2 })}%`;
 
@@ -34,7 +54,7 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
   const taxTransition = calculateBox3TaxForTransitionYears(assets, hasFiscalPartner).taxAmount;
   const taxNewSystem = estimateBox3TaxFromNewSystem(assets, hasFiscalPartner, realisedInvestmentReturnPercent / 100).taxAmount;
 
-  const phases = [
+  const phases: { key: string; years: string; title: string; amount: number; difference: number | null; points: CitedPoint[] }[] = [
     {
       key: 'now',
       years: '2026',
@@ -42,9 +62,8 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
       amount: taxNow,
       difference: null,
       points: [
-        t('timeline.now.point1'),
-        t('timeline.now.point2', { allowance: formatWholeEuro(THRESHOLDS_2026.TAX_FREE_AMOUNT_SINGLE * personCount) }),
-        t('timeline.now.point3'),
+        { text: t('timeline.now.point1'), sourceIds: ['belastingdienst2026'] },
+        { text: t('timeline.now.point2', { allowance: formatWholeEuro(THRESHOLDS_2026.TAX_FREE_AMOUNT_SINGLE * personCount) }), sourceIds: ['belastingdienst2026'] },
       ],
     },
     {
@@ -54,13 +73,16 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
       amount: taxTransition,
       difference: taxTransition - taxNow,
       points: [
-        t('timeline.transition.point1'),
-        t('timeline.transition.point2', {
-          allowance: formatWholeEuro(THRESHOLDS_2027.TAX_FREE_AMOUNT_SINGLE * personCount),
-          investmentsRate: formatPercent(TAX_RATES_2027.INVESTMENTS_RATE),
-        }),
-        t('timeline.transition.point3'),
-        t('timeline.transition.point4'),
+        { text: t('timeline.transition.point1'), sourceIds: ['senateVote', 'belastingdienst2027'] },
+        {
+          text: t('timeline.transition.point2', {
+            allowance: formatWholeEuro(THRESHOLDS_2027.TAX_FREE_AMOUNT_SINGLE * personCount),
+            investmentsRate: formatPercent(TAX_RATES_2027.INVESTMENTS_RATE),
+          }),
+          sourceIds: ['belastingdienst2027'],
+        },
+        { text: t('timeline.transition.point3'), sourceIds: ['belastingdienst2027'] },
+        { text: t('timeline.transition.point4'), sourceIds: ['senateVote', 'vastgoedInsider'] },
       ],
     },
     {
@@ -70,18 +92,28 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
       amount: taxNewSystem,
       difference: taxNewSystem - taxNow,
       points: [
-        t('timeline.newSystem.point1', { rate: formatPercent(NEW_SYSTEM_RULES.OWN_USE_REAL_ESTATE_RATE) }),
-        t('timeline.newSystem.point2'),
-        t('timeline.newSystem.point3', {
-          taxFree: formatWholeEuro(NEW_SYSTEM_RULES.TAX_FREE_RESULT_PER_PERSON),
-          basicRate: formatPercent(NEW_SYSTEM_RULES.BASIC_RATE),
-          topRate: formatPercent(NEW_SYSTEM_RULES.TOP_RATE),
-          threshold: formatWholeEuro(NEW_SYSTEM_RULES.TOP_RATE_THRESHOLD_PER_PERSON),
-        }),
-        t('timeline.newSystem.point4'),
+        { text: t('timeline.newSystem.point1', { rate: formatPercent(NEW_SYSTEM_RULES.OWN_USE_REAL_ESTATE_RATE) }), sourceIds: ['explanatoryMemorandum'] },
+        { text: t('timeline.newSystem.point2'), sourceIds: ['rijksoverheidPlans', 'capitalGainsAmendment'] },
+        {
+          text: t('timeline.newSystem.point3', {
+            taxFree: formatWholeEuro(NEW_SYSTEM_RULES.TAX_FREE_RESULT_PER_PERSON),
+            basicRate: formatPercent(NEW_SYSTEM_RULES.BASIC_RATE),
+            topRate: formatPercent(NEW_SYSTEM_RULES.TOP_RATE),
+            threshold: formatWholeEuro(NEW_SYSTEM_RULES.TOP_RATE_THRESHOLD_PER_PERSON),
+          }),
+          sourceIds: ['rijksoverheidPlans'],
+        },
+        { text: t('timeline.newSystem.point4'), sourceIds: ['explanatoryMemorandum'] },
+        { text: t('timeline.newSystem.point5'), sourceIds: ['explanatoryMemorandum', 'senateVote'] },
       ],
     },
   ];
+
+  const citedSourceIds: SourceId[] = [];
+  phases.forEach((phase) => phase.points.forEach((point) => point.sourceIds.forEach((sourceId) => {
+    if (!citedSourceIds.includes(sourceId)) citedSourceIds.push(sourceId);
+  })));
+  const citationNumber = (sourceId: SourceId) => citedSourceIds.indexOf(sourceId) + 1;
 
   const realisedReturnFillPercent =
     ((realisedInvestmentReturnPercent - REALISED_RETURN_MIN_PERCENT) / (REALISED_RETURN_MAX_PERCENT - REALISED_RETURN_MIN_PERCENT)) * 100;
@@ -104,7 +136,7 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
             <p className="text-[40px] leading-none font-semibold tracking-display-tight tabular-nums">
               {formatWholeEuro(phase.amount)}
             </p>
-            <p className="mt-2 text-[13px] text-appleGray-500">{t('calculator.perYear')}</p>
+            <p className="mt-2 text-[13px] text-appleGray-500">{t('calculator.perYear')}{phase.key !== 'now' && ` · ${t('timeline.estimate')}`}</p>
             <p className={`mt-1 text-[15px] font-medium tabular-nums min-h-[1.5em] ${
               phase.difference == null ? 'text-appleGray-500'
                 : phase.difference > 0.5 ? 'text-warn'
@@ -119,9 +151,23 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
 
             <ul className="mt-5 pt-5 border-t border-appleGray-100 space-y-2 text-[15px] text-appleGray-700 leading-snug">
               {phase.points.map((point) => (
-                <li key={point} className="flex gap-2">
+                <li key={point.text} className="flex gap-2">
                   <span aria-hidden className="text-appleGray-400">·</span>
-                  <span>{point}</span>
+                  <span>
+                    {point.text}
+                    <span className="whitespace-nowrap">
+                    {point.sourceIds.map((sourceId) => (
+                      <a
+                        key={sourceId}
+                        href={`#timeline-source-${sourceId}`}
+                        aria-label={t('timeline.sourceNumber', { number: citationNumber(sourceId) })}
+                        className="ml-0.5 align-super text-[11px] text-accent-500 hover:underline tabular-nums"
+                      >
+                        [{citationNumber(sourceId)}]
+                      </a>
+                    ))}
+                    </span>
+                  </span>
                 </li>
               ))}
             </ul>
@@ -152,15 +198,36 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
         ))}
       </ol>
 
-      <p className="mt-6 text-[13px] text-appleGray-500 leading-relaxed max-w-[80ch]">
-        {t('timeline.assumptions', {
-          savingsRate: formatPercent(TAX_RATES_2027.BANK_SAVINGS_RATE),
-          debtRate: formatPercent(TAX_RATES_2027.DEBT_RATE),
-        })}{' '}
-        <a href="https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">
-          {t('timeline.sourceLink')}
-        </a>
-      </p>
+      <div className="mt-8 grid md:grid-cols-2 gap-8 text-[13px] text-appleGray-500 leading-relaxed">
+        <div>
+          <h3 className="text-[15px] font-semibold text-appleGray-900 mb-2">{t('timeline.assumptionsTitle')}</h3>
+          <p className="mb-2">{t('timeline.assumptionsIntro')}</p>
+          <ul className="list-disc pl-5 space-y-1">
+            {ASSUMPTION_KEYS.map((assumptionKey) => (
+              <li key={assumptionKey}>
+                {t(`timeline.assumptions.${assumptionKey}`, {
+                  savingsRate: formatPercent(TAX_RATES_2027.BANK_SAVINGS_RATE),
+                  debtRate: formatPercent(TAX_RATES_2027.DEBT_RATE),
+                  rate: formatPercent(NEW_SYSTEM_RULES.OWN_USE_REAL_ESTATE_RATE),
+                  threshold: formatWholeEuro(NEW_SYSTEM_RULES.TOP_RATE_THRESHOLD_PER_PERSON),
+                })}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h3 className="text-[15px] font-semibold text-appleGray-900 mb-2">{t('timeline.sourcesTitle')}</h3>
+          <ol className="list-decimal pl-5 space-y-1">
+            {citedSourceIds.map((sourceId) => (
+              <li key={sourceId} id={`timeline-source-${sourceId}`}>
+                <a href={SOURCE_URL_BY_ID[sourceId]} target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">
+                  {t(`timeline.sources.${sourceId}`)}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </div>
     </div>
   );
 };

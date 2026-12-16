@@ -21,7 +21,7 @@ export const TAX_RATES_2026 = {
   TAX_PERCENTAGE: 0.36,      // 36%
 };
 
-// 2027 deemed rates from the Belastingplan 2027 as adopted; savings and debt rates stay provisional until early 2028.
+// Source: belastingdienst.nl "berekening box 3-inkomen 2027". The savings and debt rates stay provisional until early 2028.
 export const TAX_RATES_2027 = {
   BANK_SAVINGS_RATE: 0.0127, // 1.27% provisional
   INVESTMENTS_RATE: 0.0638,  // 6.38%
@@ -58,12 +58,12 @@ export const THRESHOLDS_2026 = {
   GREEN_INVESTMENTS_EXEMPTION_PARTNER: 142502,
 };
 
-// 2027 applies to both transition years: the 2028 amounts are not published yet.
+// Source: belastingdienst.nl "berekening box 3-inkomen 2027". The timeline also uses it for 2028, whose amounts are not published.
 export const THRESHOLDS_2027 = {
   TAX_FREE_AMOUNT_SINGLE: 60280,
   TAX_FREE_AMOUNT_PARTNER: 120560,
-  DEBT_THRESHOLD_SINGLE: 3800,  // 2027 amount not published; 2026 amount used
-  DEBT_THRESHOLD_PARTNER: 7600,
+  DEBT_THRESHOLD_SINGLE: 3900,
+  DEBT_THRESHOLD_PARTNER: 7800,
   GREEN_INVESTMENTS_EXEMPTION_SINGLE: 200,
   GREEN_INVESTMENTS_EXEMPTION_PARTNER: 400,
 };
@@ -186,7 +186,8 @@ export function calculateBox3TaxForTransitionYears(assets: Assets, hasFiscalPart
 }
 
 // Wet werkelijk rendement box 3 and its novelle (Eerste Kamer, 15 December 2026), in force from 1 January 2029.
-// Sources: eerstekamer.nl dossiers 36.748 and 37.053, rijksoverheid.nl "Plannen werkelijk rendement box 3".
+// Sources: eerstekamer.nl dossiers 36.748 and 37.053, rijksoverheid.nl "Plannen werkelijk rendement box 3",
+// and the explanatory memorandum Kamerstuk 36 748 nr. 3, section 3.7.1, for the 3,35% real estate rate.
 export const NEW_SYSTEM_START_YEAR = 2029;
 export const NEW_SYSTEM_RULES = {
   TAX_FREE_RESULT_PER_PERSON: 1800,

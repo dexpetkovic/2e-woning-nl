@@ -264,6 +264,7 @@
   },
   "faq": {
     "title": "Veelgestelde vragen over Box 3",
+    "sourcesLabel": "Bronnen:",
     "items": [
       {
         "q": "Telt mijn eigen woning mee voor Box 3?",
@@ -303,7 +304,8 @@
       },
       {
         "q": "Wat verandert er in 2027, 2028 en 2029?",
-        "a": "Op 15 december 2026 nam de Eerste Kamer de Wet werkelijk rendement box 3 aan. In 2027 en 2028 blijft het huidige stelsel met fictief rendement gelden, met een heffingvrij vermogen van €60.280 per persoon in 2027. Vanaf 1 januari 2029 betaal je belasting over je werkelijke rendement. Voor vastgoed en beleggingen betaal je over waardestijging pas bij verkoop. Een tweede woning die je niet verhuurt telt elk jaar voor 3,35% van de WOZ-waarde als inkomen. De eerste €1.800 rendement per persoon is vrij, daarboven geldt 35,5% en boven €60.000 geldt 38,5%. De calculator laat onder 'Wat verandert er voor jou' zien wat dit voor jouw bedragen betekent."
+        "a": "Op 15 december 2026 nam de Eerste Kamer de Wet werkelijk rendement box 3 aan. In 2027 en 2028 blijft het huidige stelsel met fictief rendement gelden, met een heffingvrij vermogen van €60.280 per persoon in 2027. Vanaf 1 januari 2029 betaal je belasting over je werkelijke rendement. Voor vastgoed en beleggingen betaal je over waardestijging pas bij verkoop. Een tweede woning die je niet verhuurt telt elk jaar voor 3,35% van de WOZ-waarde als inkomen. De eerste €1.800 rendement per persoon is vrij, daarboven geldt 35,5% en boven €60.000 geldt 38,5%. De calculator laat onder 'Wat verandert er voor jou' zien wat dit voor jouw bedragen betekent.",
+        "sources": [{"label": "Eerste Kamer", "href": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"}, {"label": "Belastingdienst 2027", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027"}, {"label": "Rijksoverheid", "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3"}, {"label": "Memorie van toelichting", "href": "https://zoek.officielebekendmakingen.nl/kst-36748-3.html"}]
       }
     ]
   },
@@ -329,37 +331,58 @@
   },
   "timeline": {
     "title": "Wat verandert er voor jou",
-    "intro": "Op 15 december 2026 nam de Eerste Kamer de nieuwe box 3 aan. De regels veranderen in drie stappen. De bedragen gebruiken wat je hierboven hebt ingevuld.",
+    "intro": "Op 15 december 2026 nam de Eerste Kamer de nieuwe box 3 aan. De regels veranderen in drie stappen. De bedragen gebruiken wat je hierboven hebt ingevuld. Elk feit heeft een bronnummer, en de aannames staan onder de kaarten.",
     "baseline": "Vergelijkingspunt",
+    "estimate": "schatting",
     "noChange": "Gelijk aan nu",
     "moreThanNow": "{{amount}} meer dan nu",
     "lessThanNow": "{{amount}} minder dan nu",
-    "asideLabel": "Vanaf {{year}} per jaar",
+    "asideLabel": "Schatting per jaar vanaf {{year}}",
+    "sourceNumber": "Bron {{number}}",
     "now": {
       "title": "Huidig stelsel",
-      "point1": "Je betaalt over een fictief rendement per soort vermogen.",
-      "point2": "Je heffingvrij vermogen is {{allowance}}.",
-      "point3": "Het tarief is 36%."
+      "point1": "Je betaalt 36% over een fictief rendement per soort vermogen.",
+      "point2": "Je heffingvrij vermogen is {{allowance}}."
     },
     "transition": {
       "title": "Overgangsjaren",
-      "point1": "Het stelsel met fictief rendement blijft gelden.",
-      "point2": "Je heffingvrij vermogen is {{allowance}}. Vastgoed en beleggingen rekenen met {{investmentsRate}}.",
-      "point3": "Het kabinet beslist in het voorjaar van 2027 of je vanaf 2028 kosten van vastgoed mag aftrekken bij tegenbewijs.",
-      "point4": "De cijfers voor 2028 zijn nog niet bekend. Deze schatting gebruikt die van 2027."
+      "point1": "Het stelsel met fictief rendement blijft gelden tot het nieuwe stelsel op 1 januari 2029 ingaat.",
+      "point2": "In 2027 is je heffingvrij vermogen {{allowance}}. Vastgoed en beleggingen rekenen met {{investmentsRate}}, het tarief blijft 36%.",
+      "point3": "De vrijstelling voor groene beleggingen zakt in 2027 naar €200 per persoon.",
+      "point4": "De Eerste Kamer vroeg om kostenaftrek voor vastgoed bij tegenbewijs. Het kabinet beslist daarover in het voorjaar van 2027."
     },
     "newSystem": {
       "years": "Vanaf 2029",
       "title": "Werkelijk rendement",
-      "point1": "Een tweede woning die je niet verhuurt telt elk jaar voor {{rate}} van de WOZ-waarde als inkomen.",
-      "point2": "Waardestijging na 1 januari 2029 betaal je pas bij verkoop. Dat geldt voor vastgoed en beleggingen.",
+      "point1": "Vastgoed dat je niet verhuurt telt elk jaar voor {{rate}} van de WOZ-waarde als inkomen.",
+      "point2": "Waardestijging van vastgoed en beleggingen belast je pas bij verkoop.",
       "point3": "De eerste {{taxFree}} rendement per persoon is vrij. Daarboven betaal je {{basicRate}}, en {{topRate}} boven {{threshold}}.",
-      "point4": "Je mag rente en onderhoud aftrekken. Verlies mag je verrekenen met latere jaren."
+      "point4": "Rente op schulden telt als negatief inkomen. Bij verhuur mag je onderhoudskosten aftrekken van de huur.",
+      "point5": "Een verlies vanaf €500 mag je verrekenen met latere jaren, zonder tijdslimiet."
     },
     "realisedReturn": "Ontvangen of verkocht rendement op beleggingen",
     "realisedReturnHint": "Vanaf 2029 telt koerswinst pas als je verkoopt. Dividend en verkoopwinst tellen in het jaar waarin je ze ontvangt.",
-    "assumptions": "Dit is een schatting. Voor spaarrente rekent hij met {{savingsRate}} en voor rente op schulden met {{debtRate}}, de percentages die de overheid voor 2027 gebruikt. Verhuur je je woning, dan telt de huur min kosten in plaats van de bijtelling. De vrijstelling voor groene beleggingen zakt in 2027 naar €200 per persoon en verdwijnt in 2028.",
-    "sourceLink": "Wetsvoorstel bij de Eerste Kamer"
+    "assumptionsTitle": "Aannames",
+    "assumptionsIntro": "De bedragen voor 2027 en later zijn schattingen. Deze punten zijn keuzes van de calculator en staan niet in de bronnen.",
+    "assumptions": {
+      "year2028": "Voor 2028 gebruikt de calculator de cijfers van 2027, omdat de cijfers voor 2028 nog niet zijn gepubliceerd.",
+      "interest": "Voor 2029 rekent de calculator met {{savingsRate}} rente op spaargeld en {{debtRate}} rente op schulden. Dat zijn de percentages van de Belastingdienst voor 2027.",
+      "ownUse": "Alle woningen gelden als niet verhuurd, dus de calculator rekent met de bijtelling van {{rate}}. Verhuur je wel, dan telt de huur min kosten.",
+      "investments": "Van je beleggingen telt alleen het percentage dat je met de schuif kiest als ontvangen of verkocht rendement.",
+      "topRate": "Het tarief van 38,5% geldt per persoon boven {{threshold}}. De bronnen zeggen niet hoe dat voor fiscale partners werkt.",
+      "treaty": "Voor vastgoed in een verdragsland verlaagt de calculator de belasting naar het aandeel van dat vastgoed in je inkomen.",
+      "notModelled": "De calculator rekent niet met indexatie na 2027, onderhoudskosten bij eigen gebruik of verliesverrekening."
+    },
+    "sourcesTitle": "Bronnen",
+    "sources": {
+      "belastingdienst2026": "Belastingdienst, berekening box 3-inkomen 2026",
+      "belastingdienst2027": "Belastingdienst, berekening box 3-inkomen 2027",
+      "senateVote": "Eerste Kamer, Senaat kiest voor vermogenswinstbelasting (15 december 2026)",
+      "rijksoverheidPlans": "Rijksoverheid, plannen voor heffing op werkelijk rendement in box 3",
+      "explanatoryMemorandum": "Memorie van toelichting, Kamerstuk 36 748 nr. 3",
+      "capitalGainsAmendment": "Eerste Kamer, novelle uitbreiding vermogenswinstbelasting box 3 (37.053)",
+      "vastgoedInsider": "Vastgoed Insider, Eerste Kamer stemt in met nieuwe box 3 (15 december 2026)"
+    }
   },
   "calculator": {
     "heroTitle": "Wat betaal je in Box 3?",

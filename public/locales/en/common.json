@@ -264,6 +264,7 @@
   },
   "faq": {
     "title": "Frequently asked questions about Box 3",
+    "sourcesLabel": "Sources:",
     "items": [
       {
         "q": "Does my primary home count for Box 3?",
@@ -303,7 +304,8 @@
       },
       {
         "q": "What changes in 2027, 2028 and 2029?",
-        "a": "On 15 December 2026 the Dutch Senate passed the Actual Return Box 3 Act. In 2027 and 2028 the current deemed-return system stays in place, with a tax-free allowance of €60,280 per person in 2027. From 1 January 2029 you pay tax on your actual return. For real estate and investments you pay tax on value growth only when you sell. A second home you do not rent out counts as income of 3.35% of its WOZ value every year. The first €1,800 of return per person is tax-free, above that the rate is 35.5% and above €60,000 it is 38.5%. The calculator shows what this means for your amounts under 'What changes for you'."
+        "a": "On 15 December 2026 the Dutch Senate passed the Actual Return Box 3 Act. In 2027 and 2028 the current deemed-return system stays in place, with a tax-free allowance of €60,280 per person in 2027. From 1 January 2029 you pay tax on your actual return. For real estate and investments you pay tax on value growth only when you sell. A second home you do not rent out counts as income of 3.35% of its WOZ value every year. The first €1,800 of return per person is tax-free, above that the rate is 35.5% and above €60,000 it is 38.5%. The calculator shows what this means for your amounts under 'What changes for you'.",
+        "sources": [{"label": "Dutch Senate", "href": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"}, {"label": "Belastingdienst 2027", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027"}, {"label": "Government of the Netherlands", "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3"}, {"label": "Explanatory memorandum", "href": "https://zoek.officielebekendmakingen.nl/kst-36748-3.html"}]
       }
     ]
   },
@@ -329,37 +331,58 @@
   },
   "timeline": {
     "title": "What changes for you",
-    "intro": "On 15 December 2026 the Dutch Senate passed the new box 3 law. The rules change in three steps. The amounts use what you entered above.",
+    "intro": "On 15 December 2026 the Dutch Senate passed the new box 3 law. The rules change in three steps. The amounts use what you entered above. Every fact has a source number, and the assumptions are listed below the cards.",
     "baseline": "Starting point",
+    "estimate": "estimate",
     "noChange": "Same as now",
     "moreThanNow": "{{amount}} more than now",
     "lessThanNow": "{{amount}} less than now",
-    "asideLabel": "From {{year}}, per year",
+    "asideLabel": "Estimate per year from {{year}}",
+    "sourceNumber": "Source {{number}}",
     "now": {
       "title": "Current system",
-      "point1": "You pay tax on a deemed return per type of asset.",
-      "point2": "Your tax-free allowance is {{allowance}}.",
-      "point3": "The rate is 36%."
+      "point1": "You pay 36% on a deemed return per type of asset.",
+      "point2": "Your tax-free allowance is {{allowance}}."
     },
     "transition": {
       "title": "Transition years",
-      "point1": "The deemed-return system stays in place.",
-      "point2": "Your tax-free allowance is {{allowance}}. Real estate and investments use {{investmentsRate}}.",
-      "point3": "In spring 2027 the cabinet decides whether you may deduct real estate costs under the counter-evidence rule from 2028.",
-      "point4": "The 2028 figures are not published yet. This estimate uses the 2027 figures."
+      "point1": "The deemed-return system stays in place until the new system starts on 1 January 2029.",
+      "point2": "In 2027 your tax-free allowance is {{allowance}}. Real estate and investments use {{investmentsRate}}, and the rate stays 36%.",
+      "point3": "The exemption for green investments drops to €200 per person in 2027.",
+      "point4": "The Senate asked for a real estate cost deduction under the counter-evidence rule. The cabinet decides on it in spring 2027."
     },
     "newSystem": {
       "years": "From 2029",
       "title": "Actual return",
-      "point1": "A second home you do not rent out counts as income of {{rate}} of its WOZ value every year.",
-      "point2": "You pay tax on value growth after 1 January 2029 only when you sell. This applies to real estate and investments.",
+      "point1": "Real estate you do not rent out counts as income of {{rate}} of its WOZ value every year.",
+      "point2": "You pay tax on value growth of real estate and investments only when you sell.",
       "point3": "The first {{taxFree}} of return per person is tax-free. Above that you pay {{basicRate}}, and {{topRate}} above {{threshold}}.",
-      "point4": "You may deduct interest and maintenance. You may offset a loss against later years."
+      "point4": "Interest on debts counts as negative income. If you rent out, you may deduct maintenance costs from the rent.",
+      "point5": "You may offset a loss of €500 or more against later years, without a time limit."
     },
     "realisedReturn": "Received or realised return on investments",
     "realisedReturnHint": "From 2029 price gains count only when you sell. Dividends and sale gains count in the year you receive them.",
-    "assumptions": "This is an estimate. It uses {{savingsRate}} for savings interest and {{debtRate}} for interest on debts, the rates the government uses for 2027. If you rent out your home, the rent minus costs counts instead of the deemed income. The exemption for green investments drops to €200 per person in 2027 and ends in 2028.",
-    "sourceLink": "The bill at the Dutch Senate"
+    "assumptionsTitle": "Assumptions",
+    "assumptionsIntro": "The amounts for 2027 and later are estimates. These points are choices made by the calculator and are not in the sources.",
+    "assumptions": {
+      "year2028": "For 2028 the calculator uses the 2027 figures, because the 2028 figures are not published yet.",
+      "interest": "For 2029 the calculator uses {{savingsRate}} interest on savings and {{debtRate}} interest on debts. These are the Belastingdienst rates for 2027.",
+      "ownUse": "All homes count as not rented out, so the calculator uses the {{rate}} deemed income. If you rent out, the rent minus costs counts instead.",
+      "investments": "For your investments, only the percentage you pick with the slider counts as received or realised return.",
+      "topRate": "The 38.5% rate applies per person above {{threshold}}. The sources do not say how this works for fiscal partners.",
+      "treaty": "For real estate in a treaty country, the calculator lowers the tax by that property's share of your income.",
+      "notModelled": "The calculator leaves out indexation after 2027, maintenance costs for own use, and loss offsetting."
+    },
+    "sourcesTitle": "Sources",
+    "sources": {
+      "belastingdienst2026": "Belastingdienst, box 3 income calculation 2026 (Dutch)",
+      "belastingdienst2027": "Belastingdienst, box 3 income calculation 2027 (Dutch)",
+      "senateVote": "Dutch Senate, vote on the capital gains tax (15 December 2026, Dutch)",
+      "rijksoverheidPlans": "Government of the Netherlands, plans for taxing actual returns in box 3 (Dutch)",
+      "explanatoryMemorandum": "Explanatory memorandum, parliamentary paper 36 748 no. 3 (Dutch)",
+      "capitalGainsAmendment": "Dutch Senate, amendment bill extending the capital gains tax (37.053, Dutch)",
+      "vastgoedInsider": "Vastgoed Insider, Senate passes new box 3 (15 December 2026, Dutch)"
+    }
   },
   "calculator": {
     "heroTitle": "What do you pay in Box 3?",
