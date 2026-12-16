@@ -21,6 +21,14 @@ export const TAX_RATES_2026 = {
   TAX_PERCENTAGE: 0.36,      // 36%
 };
 
+// 2027 deemed rates from the Belastingplan 2027 as adopted; savings and debt rates stay provisional until early 2028.
+export const TAX_RATES_2027 = {
+  BANK_SAVINGS_RATE: 0.0127, // 1.27% provisional
+  INVESTMENTS_RATE: 0.0638,  // 6.38%
+  DEBT_RATE: 0.0285,         // 2.85% provisional
+  TAX_PERCENTAGE: 0.36,      // 36%
+};
+
 export const TAX_RATES = TAX_RATES_2025;
 
 export const THRESHOLDS_2024 = {
@@ -48,6 +56,16 @@ export const THRESHOLDS_2026 = {
   DEBT_THRESHOLD_PARTNER: 7600,
   GREEN_INVESTMENTS_EXEMPTION_SINGLE: 71251,  // unchanged from 2025
   GREEN_INVESTMENTS_EXEMPTION_PARTNER: 142502,
+};
+
+// 2027 applies to both transition years: the 2028 amounts are not published yet.
+export const THRESHOLDS_2027 = {
+  TAX_FREE_AMOUNT_SINGLE: 60280,
+  TAX_FREE_AMOUNT_PARTNER: 120560,
+  DEBT_THRESHOLD_SINGLE: 3800,  // 2027 amount not published; 2026 amount used
+  DEBT_THRESHOLD_PARTNER: 7600,
+  GREEN_INVESTMENTS_EXEMPTION_SINGLE: 200,
+  GREEN_INVESTMENTS_EXEMPTION_PARTNER: 400,
 };
 
 export const THRESHOLDS = THRESHOLDS_2025;
@@ -163,24 +181,56 @@ export function calculateBox3TaxForYear(assets: Assets, hasFiscalPartner: boolea
   return calculateWithRates(assets, hasFiscalPartner, TAX_RATES_2025, THRESHOLDS_2025);
 }
 
-// Rough estimate for 2028 accrual-tax scenario: taxableBase × assumedReturnRate × 36%
-// Treaty reduction applied proportionally (same principle, rules not yet finalised).
-// The final rules are not set; this uses a user-provided assumed annual return.
-export function calculateBox3Tax2028(assets: Assets, hasFiscalPartner: boolean, assumedReturnRate: number, thresholds: TaxThresholds = THRESHOLDS_2025): number {
+export function calculateBox3TaxForTransitionYears(assets: Assets, hasFiscalPartner: boolean): TaxCalculationResult {
+  return calculateWithRates(assets, hasFiscalPartner, TAX_RATES_2027, THRESHOLDS_2027);
+}
+
+// Wet werkelijk rendement box 3 and its novelle (Eerste Kamer, 15 December 2026), in force from 1 January 2029.
+// Sources: eerstekamer.nl dossiers 36.748 and 37.053, rijksoverheid.nl "Plannen werkelijk rendement box 3".
+export const NEW_SYSTEM_START_YEAR = 2029;
+export const NEW_SYSTEM_RULES = {
+  TAX_FREE_RESULT_PER_PERSON: 1800,
+  BASIC_RATE: 0.355,
+  TOP_RATE: 0.385,
+  TOP_RATE_THRESHOLD_PER_PERSON: 60000, // assumed per person, like the tax-free result
+  OWN_USE_REAL_ESTATE_RATE: 0.0335,     // "vastgoedbijtelling" on the WOZ value of real estate that is not rented out
+};
+
+export interface NewSystemEstimate {
+  savingsInterest: number;
+  investmentIncome: number;
+  realEstateIncome: number;
+  deductibleInterest: number;
+  totalResult: number;
+  taxFreeResult: number;
+  taxAmount: number;
+}
+
+// Estimates one year under the new system. Savings interest and debt interest use the 2027 deemed rates
+// as a proxy for market rates. The calculator has no rent input, so all real estate counts as own use.
+export function estimateBox3TaxFromNewSystem(assets: Assets, hasFiscalPartner: boolean, realisedInvestmentReturnRate: number): NewSystemEstimate {
+  const personCount = hasFiscalPartner ? 2 : 1;
   const foreignTreatyProperties = assets.foreignTreatyProperties ?? 0;
-  const greenInvestmentsExemption = hasFiscalPartner
-    ? thresholds.GREEN_INVESTMENTS_EXEMPTION_PARTNER
-    : thresholds.GREEN_INVESTMENTS_EXEMPTION_SINGLE;
-  const taxableGreenInvestments = Math.max(0, assets.greenInvestments - greenInvestmentsExemption);
-  const debtThreshold = hasFiscalPartner ? thresholds.DEBT_THRESHOLD_PARTNER : thresholds.DEBT_THRESHOLD_SINGLE;
-  const taxableDebt = Math.max(0, assets.debts - debtThreshold);
-  const totalAssets = assets.bankSavings + assets.investments + assets.properties + foreignTreatyProperties + assets.otherAssets + taxableGreenInvestments;
-  const taxBase = totalAssets - taxableDebt;
-  const taxFreeAmount = hasFiscalPartner ? thresholds.TAX_FREE_AMOUNT_PARTNER : thresholds.TAX_FREE_AMOUNT_SINGLE;
-  const taxableBase = Math.max(0, taxBase - taxFreeAmount);
-  const grossTax = taxableBase * assumedReturnRate * 0.36;
-  const treatyReduction = taxBase > 0 && foreignTreatyProperties > 0
-    ? grossTax * (foreignTreatyProperties / taxBase)
-    : 0;
-  return grossTax - treatyReduction;
+
+  const savingsInterest = assets.bankSavings * TAX_RATES_2027.BANK_SAVINGS_RATE;
+  const investmentIncome = (assets.investments + assets.otherAssets + assets.greenInvestments) * realisedInvestmentReturnRate;
+  const realEstateIncome = (assets.properties + foreignTreatyProperties) * NEW_SYSTEM_RULES.OWN_USE_REAL_ESTATE_RATE;
+  const deductibleInterest = assets.debts * TAX_RATES_2027.DEBT_RATE;
+  const totalResult = savingsInterest + investmentIncome + realEstateIncome - deductibleInterest;
+
+  const taxFreeResult = NEW_SYSTEM_RULES.TAX_FREE_RESULT_PER_PERSON * personCount;
+  const taxableResult = Math.max(0, totalResult - taxFreeResult);
+  const topRateThreshold = NEW_SYSTEM_RULES.TOP_RATE_THRESHOLD_PER_PERSON * personCount;
+  const grossTax = Math.min(taxableResult, topRateThreshold) * NEW_SYSTEM_RULES.BASIC_RATE
+    + Math.max(0, taxableResult - topRateThreshold) * NEW_SYSTEM_RULES.TOP_RATE;
+
+  // A tax treaty exempts the income of foreign real estate, so the tax falls by that income's share.
+  const foreignRealEstateIncome = foreignTreatyProperties * NEW_SYSTEM_RULES.OWN_USE_REAL_ESTATE_RATE;
+  const positiveIncome = savingsInterest + investmentIncome + realEstateIncome;
+  const treatyReduction = positiveIncome > 0 ? grossTax * (foreignRealEstateIncome / positiveIncome) : 0;
+
+  return {
+    savingsInterest, investmentIncome, realEstateIncome, deductibleInterest, totalResult, taxFreeResult,
+    taxAmount: grossTax - treatyReduction,
+  };
 }

@@ -6,10 +6,11 @@ import { useRouter } from 'next/router';
 import Link from 'next/link';
 import AmountSlider from '@/components/AmountSlider';
 import ResultCard from '@/components/ResultCard';
+import TaxChangeTimeline from '@/components/TaxChangeTimeline';
 import AdBanner from '@/components/AdBanner';
 import CompanyInfo from '@/components/CompanyInfo';
 import EmailCapture from '@/components/EmailCapture';
-import { Assets, TaxYear, calculateBox3TaxForYear, getThresholdsForYear, TaxCalculationResult, TAX_RATES_2024, TAX_RATES_2025, TAX_RATES_2026 } from '@/utils/taxCalculations';
+import { Assets, TaxYear, calculateBox3TaxForYear, estimateBox3TaxFromNewSystem, NEW_SYSTEM_START_YEAR, getThresholdsForYear, TaxCalculationResult, TAX_RATES_2024, TAX_RATES_2025, TAX_RATES_2026 } from '@/utils/taxCalculations';
 import { NextSeo } from 'next-seo';
 import Script from 'next/script';
 import { trackEvent, AnalyticsEvent } from '@/utils/analytics';
@@ -79,6 +80,8 @@ const Home = () => {
     { id: '1', value: 0, location: 'nl', mortgage: 0, hasMortgage: false, isPrimaryResidence: false },
   ]);
   const [otherDebts, setOtherDebts] = useState(0);
+  const [realisedInvestmentReturnPercent, setRealisedInvestmentReturnPercent] = useState(4);
+  const newSystemTaxAmount = estimateBox3TaxFromNewSystem(assets, hasFiscalPartner, realisedInvestmentReturnPercent / 100).taxAmount;
 
   // Live preview (always-on rough preview shown above the formal "Bereken" result)
   const previewResult = (() => {
@@ -258,7 +261,7 @@ const Home = () => {
         "applicationCategory": "FinanceApplication",
         "operatingSystem": "Web Browser",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-        "description": "Box 3 belasting uitrekenen voor tweede woning, beleggingen, spaargeld en schulden. Met de actuele tarieven voor 2024, 2025 en 2026 — plus een 2028-schatting onder aanwasbelasting.",
+        "description": "Box 3 belasting uitrekenen voor tweede woning, beleggingen, spaargeld en schulden. Met de tarieven voor 2024, 2025 en 2026, en wat de nieuwe box 3 vanaf 2029 voor je betekent.",
         "author": {
           "@type": "Person",
           "name": "Dejan Petković",
@@ -323,12 +326,30 @@ const Home = () => {
                 otherDebts={otherDebts}
                 handleOtherDebtsChange={handleOtherDebtsChange}
                 previewResult={previewResult}
+                newSystemTaxAmount={newSystemTaxAmount}
                 onCalculate={handleCalculate}
                 onCopyLink={handleCopyLink}
                 onReset={handleReset}
                 copied={copied}
               />
             </div>
+          </div>
+        </section>
+
+        <section id="wat-verandert" className="px-5 md:px-8 pb-16 md:pb-24">
+          <div className="max-w-[1024px] mx-auto">
+            <h2 className="text-[32px] md:text-[40px] leading-tight font-semibold tracking-display mb-3">
+              {t('timeline.title')}
+            </h2>
+            <p className="text-[17px] text-appleGray-500 max-w-[60ch] leading-relaxed mb-10">
+              {t('timeline.intro')}
+            </p>
+            <TaxChangeTimeline
+              assets={assets}
+              hasFiscalPartner={hasFiscalPartner}
+              realisedInvestmentReturnPercent={realisedInvestmentReturnPercent}
+              onRealisedInvestmentReturnChange={setRealisedInvestmentReturnPercent}
+            />
           </div>
         </section>
 
@@ -348,8 +369,6 @@ const Home = () => {
                   resultPrevYear={resultPrevYear ?? undefined}
                   alternativeTaxAmount={alternativeTaxAmount}
                   alternativeHasFiscalPartner={!hasFiscalPartner}
-                  assets={assets}
-                  hasFiscalPartner={hasFiscalPartner}
                   selectedYear={selectedYear}
                   className="bg-appleGray-50"
                 />
@@ -374,7 +393,7 @@ const Home = () => {
               {[
                 { title: 'Schuif je vermogen in', body: 'Spaargeld, beleggingen, een tweede woning, hypotheek en schulden. Gebruik voor vastgoed de WOZ-waarde, niet de marktwaarde. Dat scheelt vaak 10 tot 20 procent.' },
                 { title: 'Elke categorie krijgt zijn eigen percentage', body: `Spaargeld rekent met ${currentRates.savings}, beleggingen en vastgoed met ${currentRates.invest}, schulden met ${currentRates.debt}. Partnervrijstelling, jaartarieven en verdragslanden zitten erin.` },
-                { title: 'Zie direct wat je betaalt', body: 'Het bedrag verandert terwijl je schuift. De volledige berekening laat elke stap zien, met een vergelijking met vorig jaar en met 2028.' },
+                { title: 'Zie direct wat je betaalt', body: 'Het bedrag verandert terwijl je schuift. De volledige berekening laat elke stap zien, Daaronder zie je wat je in 2027, 2028 en vanaf 2029 betaalt.' },
               ].map((step) => (
                 <div key={step.title}>
                   <h3 className="text-[21px] font-semibold tracking-display leading-snug mb-2">{step.title}</h3>
@@ -493,6 +512,7 @@ interface CalculatorCardProps {
   otherDebts: number;
   handleOtherDebtsChange: (v: number) => void;
   previewResult: TaxCalculationResult | null;
+  newSystemTaxAmount: number;
   onCalculate: () => void;
   onCopyLink: () => void;
   onReset: () => void;
@@ -504,7 +524,7 @@ const CalculatorCard: React.FC<CalculatorCardProps> = ({
   hasFiscalPartner, setHasFiscalPartner,
   propertyEntries, addPropertyEntry, removePropertyEntry, updatePropertyEntry,
   otherDebts, handleOtherDebtsChange,
-  previewResult, onCalculate, onCopyLink, onReset, copied,
+  previewResult, newSystemTaxAmount, onCalculate, onCopyLink, onReset, copied,
 }) => {
   const { t } = useTranslation('common');
   const thresholds = getThresholdsForYear(selectedYear);
@@ -601,6 +621,10 @@ const CalculatorCard: React.FC<CalculatorCardProps> = ({
             <SummaryRow term={t('calculator.taxableAssets')} amount={`€${fmtEUR(previewResult.savingsAndInvestmentBase)}`} />
             <SummaryRow term={t('results.taxableReturn')} amount={`€${fmtEUR(previewResult.taxableReturn)}`} />
           </dl>
+          <a href="#wat-verandert" className="hidden lg:flex mt-4 items-center justify-between gap-4 rounded-xl bg-appleGray-50 px-4 py-3 text-[15px] hover:bg-appleGray-100 transition-colors">
+            <span className="text-appleGray-700">{t('timeline.asideLabel', { year: NEW_SYSTEM_START_YEAR })}</span>
+            <span className="font-semibold tabular-nums">€{fmtEUR(newSystemTaxAmount)} <span aria-hidden className="text-accent-500">›</span></span>
+          </a>
           <div className="hidden lg:block mt-6">
             <button type="button" onClick={onCalculate} className="btn btn-primary w-full">{t('calculator.showCalculation')}</button>
             <CalculationLinks onCopyLink={onCopyLink} onReset={onReset} copied={copied} />

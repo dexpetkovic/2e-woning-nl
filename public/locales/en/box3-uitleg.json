@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Box 3 explained: what it is, how it works, and where it chafes",
-    "description": "An honest explainer of Dutch Box 3 wealth tax. Fictief rendement, heffingvrij vermogen, the Christmas ruling, and what changes in 2028. With a worked example.",
-    "keywords": "box 3 explained, dutch wealth tax, fictief rendement, heffingvrij vermogen 2025, kerstarrest hoge raad, aanwasbelasting 2028"
+    "description": "An honest explainer of Dutch Box 3 wealth tax. Fictief rendement, heffingvrij vermogen, the Christmas ruling, and what changes from 2029. With a worked example.",
+    "keywords": "box 3 explained, dutch wealth tax, fictief rendement, heffingvrij vermogen 2025, kerstarrest hoge raad, new box 3 2029"
   },
   "badge": "Explainer",
   "hero": {
@@ -93,12 +93,12 @@
     ]
   },
   "currentSystem": {
-    "title": "The bridging system today — and what's coming in 2028",
+    "title": "The bridging system today — and what's coming in 2029",
     "paragraphs": [
-      "Since 2023 a temporary 'overbruggingswet' has been in force. Within it, the Belastingdienst differentiates by asset category: separate percentages for savings, investments, debts. Fairer than one average for everything, but still fictitious. Someone with €500,000 in a savings account paying 0.5% interest is still taxed as if they earned 1.44% — more than twice their actual yield.",
-      "The cabinet is preparing a new system that takes effect on <strong>1 January 2028</strong>. The chosen form: <strong>aanwasbelasting</strong> — accrual taxation. That means you pay tax annually on the actual increase in value of your wealth. Share worth €10,000 in January, €11,500 in December? Tax on €1,500. Bank balance €100,000 in January, €100,800 in December (interest)? Tax on €800. No more presumption.",
-      "Important exception: for <strong>real estate and shares in startups</strong>, instead of aanwasbelasting there will be <strong>profit tax</strong> — settled at the moment of sale. Reason: these assets are hard to value annually, and yearly taxation would mean paying tax on paper gains you can't yet realise. For rented properties and illiquid holdings, that exception is reasonable.",
-      "Honest caveat: the new system sounds simpler than it will turn out to be in practice. How do you establish the real annual value increase of a second home without yearly appraisals? (Answer: WOZ value — but that lags the market.) How does loss compensation work in down years? (Answer: there will be one, but the details aren't fully drafted yet at the time of writing.) Until 1 January 2028, the bridging system stays in force."
+      "On 15 December 2026 the Dutch Senate passed the <strong>Actual Return Box 3 Act</strong>. The new system starts on <strong>1 January 2029</strong>. In 2027 and 2028 the bridging system stays in place. In 2027 the tax-free allowance is €60,280 per person and the rate stays at 36%.",
+      "From 2029 you pay tax on what your wealth actually earns. Interest, dividends and rent count in the year you receive them. You may deduct costs such as interest and maintenance. The first €1,800 of return per person is tax-free. Above that you pay 35.5%, and 38.5% on return above €60,000.",
+      "For <strong>real estate and investments</strong> a <strong>capital gains tax</strong> applies. You pay tax on value growth only when you sell. For a home, the WOZ value on 1 January 2029 is the starting value, so growth before 2029 stays untaxed. If you do not rent out a second home, 3.35% of its WOZ value counts as income every year.",
+      "Honest caveat: a second home you use yourself earns no money, but from 2029 you pay tax on it every year. Death or divorce can trigger tax without a sale. The cabinet is still looking at whether you can defer that payment. You may offset a loss against later years without a time limit."
     ]
   },
   "sources": {
@@ -107,7 +107,7 @@
     "items": [
       { "label": "Belastingdienst — Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/" },
       { "label": "Hoge Raad — Christmas ruling 24 December 2021 (ECLI:NL:HR:2021:1963)", "href": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1963" },
-      { "label": "Rijksoverheid — new Box 3 system 2028", "href": "https://www.rijksoverheid.nl/onderwerpen/belasting-betalen/box-3" },
+      { "label": "Rijksoverheid — plans for actual-return box 3", "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3" },
       { "label": "Belastingdienst — Massaal bezwaar Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/massaal-bezwaar-box-3" }
     ]
   },

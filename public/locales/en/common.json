@@ -59,17 +59,11 @@
     "step6": "Step 6: Calculate how much tax you need to pay in box 3",
     "disclaimer": "This calculation is an estimate. Your actual tax may differ depending on your personal situation.",
     "vs2024": "vs 2024",
-    "yearComparison": "Year comparison",
     "withPartner": "With fiscal partner",
     "withoutPartner": "Without fiscal partner",
-    "year2028est": "(estimate)",
-    "assumedReturn": "Expected annual return",
-    "estimate2028Note": "Estimate based on accrual taxation. The final rules have not yet been set.",
     "treatyReduction": "Treaty reduction",
     "grossTax": "Tax before treaty",
-    "vs2025": "vs 2025",
-    "impact2028More": "more tax under the new system (2028) than the current one ({{year}})",
-    "impact2028Less": "less tax under the new system (2028) than the current one ({{year}})"
+    "vs2025": "vs 2025"
   },
   "placeholder": {
     "title": "Enter your details",
@@ -89,7 +83,7 @@
     "p2": "What makes Box 3 unusual is that the tax authority does not look at what you actually earned. They apply a <strong>deemed return</strong>: a percentage you are assumed to have made, regardless of what actually happened. You then pay 36% tax on that deemed return.",
     "p3": "The deemed return is split by asset category. Savings get a low percentage (1.44% in 2025) because savings rates are low. Investments and real estate get a higher percentage (6.04%), as you are assumed to take on more risk and be rewarded for it. Debts are deductible at 2.61%.",
     "p4": "There is also an exemption: the <strong>tax-free allowance of €57,000 per person</strong>. If you are below that, you pay nothing. With a fiscal partner the combined threshold is €114,000. Many people with only savings are simply below that limit.",
-    "p5": "This system has only been in its current form since 2023. The old system used one fixed deemed return for everything, and that led in December 2021 to the Supreme Court ruling that it was incompatible with European law. Since then a bridging scheme has been in force. A new system based on actual returns (accrual tax) starts on <strong>1 January 2028</strong>.",
+    "p5": "This system has only been in its current form since 2023. The old system used one fixed deemed return for everything, and that led in December 2021 to the Supreme Court ruling that it was incompatible with European law. Since then a bridging scheme has been in force. A new system based on actual returns starts on <strong>1 January 2029</strong>.",
     "savingsLabel": "Savings",
     "investmentsVastgoed": "Investments & property",
     "debtsLabel": "Debts",
@@ -308,8 +302,8 @@
         "a": "No. This is an estimate. The Belastingdienst does the final calculation based on your filed return, and may have small deviations — rounding rules, or specific items not modelled here. Use this as a guideline and a cross-check, not as a binding outcome. If the final assessment diverges sharply? Worth investigating — or worth dropping me an email."
       },
       {
-        "q": "What changes in 2028?",
-        "a": "From 1 January 2028 a new system replaces the bridging system. The base becomes aanwasbelasting: annual tax on the actual increase in value of your wealth — no more fictief rendement. For real estate and shares in startups there's an exception: profit tax, settled at the moment of sale. Until then the current system stays in force. The calculator here supports 2024, 2025 and 2026, plus a 2028 estimate under different return assumptions."
+        "q": "What changes in 2027, 2028 and 2029?",
+        "a": "On 15 December 2026 the Dutch Senate passed the Actual Return Box 3 Act. In 2027 and 2028 the current deemed-return system stays in place, with a tax-free allowance of €60,280 per person in 2027. From 1 January 2029 you pay tax on your actual return. For real estate and investments you pay tax on value growth only when you sell. A second home you do not rent out counts as income of 3.35% of its WOZ value every year. The first €1,800 of return per person is tax-free, above that the rate is 35.5% and above €60,000 it is 38.5%. The calculator shows what this means for your amounts under 'What changes for you'."
       }
     ]
   },
@@ -329,9 +323,43 @@
       {
         "href": "/rechtbank",
         "title": "Box 3 & the Courts",
-        "desc": "From the Christmas ruling to the new system in 2028."
+        "desc": "From the Christmas ruling to the new system in 2029."
       }
     ]
+  },
+  "timeline": {
+    "title": "What changes for you",
+    "intro": "On 15 December 2026 the Dutch Senate passed the new box 3 law. The rules change in three steps. The amounts use what you entered above.",
+    "baseline": "Starting point",
+    "noChange": "Same as now",
+    "moreThanNow": "{{amount}} more than now",
+    "lessThanNow": "{{amount}} less than now",
+    "asideLabel": "From {{year}}, per year",
+    "now": {
+      "title": "Current system",
+      "point1": "You pay tax on a deemed return per type of asset.",
+      "point2": "Your tax-free allowance is {{allowance}}.",
+      "point3": "The rate is 36%."
+    },
+    "transition": {
+      "title": "Transition years",
+      "point1": "The deemed-return system stays in place.",
+      "point2": "Your tax-free allowance is {{allowance}}. Real estate and investments use {{investmentsRate}}.",
+      "point3": "In spring 2027 the cabinet decides whether you may deduct real estate costs under the counter-evidence rule from 2028.",
+      "point4": "The 2028 figures are not published yet. This estimate uses the 2027 figures."
+    },
+    "newSystem": {
+      "years": "From 2029",
+      "title": "Actual return",
+      "point1": "A second home you do not rent out counts as income of {{rate}} of its WOZ value every year.",
+      "point2": "You pay tax on value growth after 1 January 2029 only when you sell. This applies to real estate and investments.",
+      "point3": "The first {{taxFree}} of return per person is tax-free. Above that you pay {{basicRate}}, and {{topRate}} above {{threshold}}.",
+      "point4": "You may deduct interest and maintenance. You may offset a loss against later years."
+    },
+    "realisedReturn": "Received or realised return on investments",
+    "realisedReturnHint": "From 2029 price gains count only when you sell. Dividends and sale gains count in the year you receive them.",
+    "assumptions": "This is an estimate. It uses {{savingsRate}} for savings interest and {{debtRate}} for interest on debts, the rates the government uses for 2027. If you rent out your home, the rent minus costs counts instead of the deemed income. The exemption for green investments drops to €200 per person in 2027 and ends in 2028.",
+    "sourceLink": "The bill at the Dutch Senate"
   },
   "calculator": {
     "heroTitle": "What do you pay in Box 3?",

@@ -10,11 +10,11 @@ interface AmountSliderProps {
   hint?: string;
 }
 
-const SLIDER_STEP_EUR = 10_000;
+const SLIDER_STEP_EUR = 5_000;
 
 const formatEuro = (amount: number) => `€${new Intl.NumberFormat('nl-NL').format(Math.round(amount))}`;
 
-// The slider moves in steps of €10.000. Tapping the amount allows an exact value, which also extends the range.
+// The slider moves in steps of €5.000. Tapping the amount allows an exact value, which also extends the range.
 const AmountSlider: React.FC<AmountSliderProps> = ({
   label, value, onChange, onChangeEnd, sliderMax, hint,
 }) => {

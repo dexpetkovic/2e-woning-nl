@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Box 3 uitgelegd: wat het is, hoe het werkt, en waar het schuurt",
-    "description": "Een eerlijke uitleg van Box 3 belasting in Nederland. Wat is fictief rendement, hoe werkt het heffingvrij vermogen, wat zegt het Kerstarrest, en wat verandert er in 2028? Met rekenvoorbeeld.",
-    "keywords": "box 3 uitleg, box 3 belasting uitgelegd, fictief rendement box 3, heffingvrij vermogen 2025, box 3 hoe werkt het, aanwasbelasting 2028, kerstarrest hoge raad"
+    "description": "Een eerlijke uitleg van Box 3 belasting in Nederland. Wat is fictief rendement, hoe werkt het heffingvrij vermogen, wat zegt het Kerstarrest, en wat verandert er vanaf 2029? Met rekenvoorbeeld.",
+    "keywords": "box 3 uitleg, box 3 belasting uitgelegd, fictief rendement box 3, heffingvrij vermogen 2025, box 3 hoe werkt het, nieuwe box 3 2029, kerstarrest hoge raad"
   },
   "badge": "Uitleg",
   "hero": {
@@ -93,12 +93,12 @@
     ]
   },
   "currentSystem": {
-    "title": "Het huidige overbruggingsstelsel — en wat er komt in 2028",
+    "title": "Het huidige overbruggingsstelsel — en wat er komt in 2029",
     "paragraphs": [
-      "Sinds 2023 geldt een tijdelijke 'overbruggingswet'. Daarin maakt de Belastingdienst onderscheid per vermogenscategorie: andere percentages voor spaargeld, voor beleggingen, voor schulden. Eerlijker dan één gemiddeld percentage voor alles, maar nog steeds fictief. Iemand met €500.000 op een spaarrekening die 0,5% rente oplevert, wordt nog steeds belast op basis van 1,44% — meer dan twee keer wat hij of zij werkelijk ontvangt.",
-      "Het kabinet werkt aan een nieuw stelsel dat op <strong>1 januari 2028</strong> in werking treedt. De gekozen vorm: <strong>aanwasbelasting</strong>. Dat betekent dat je jaarlijks belasting betaalt over de werkelijke waardestijging van je vermogen. Aandeel in januari €10.000 waard, in december €11.500? Belasting over €1.500. Bank in januari €100.000, in december €100.800 (rente)? Belasting over €800. Geen aanname meer.",
-      "Belangrijke uitzondering: voor <strong>vastgoed en aandelen in startups</strong> geldt geen aanwasbelasting maar <strong>winstbelasting</strong>. Die wordt pas afgerekend bij verkoop. Reden: deze assets zijn moeilijk jaarlijks te waarderen, en jaarlijkse heffing zou betekenen dat je belasting moet betalen over papieren winst die je nog niet hebt kunnen verzilveren. Voor verhuurde panden en illiquide beleggingen is dat een redelijke uitzondering.",
-      "Eerlijke kanttekening: het nieuwe stelsel klinkt simpeler dan het in de praktijk wordt. Hoe ga je de werkelijke waardestijging van een tweede woning vaststellen zonder elk jaar een taxatie? (Antwoord: WOZ-waarde — maar die volgt de markt met vertraging.) Hoe ga je verlies aftrekken in slechte beleggingsjaren? (Antwoord: er komt een vorm van verliescompensatie, maar de details zijn op het moment van schrijven nog niet uitgewerkt.) Tot 1 januari 2028 blijft het overbruggingsstelsel gewoon van kracht."
+      "Op 15 december 2026 nam de Eerste Kamer de <strong>Wet werkelijk rendement box 3</strong> aan. Het nieuwe stelsel gaat in op <strong>1 januari 2029</strong>. In 2027 en 2028 blijft het overbruggingsstelsel gelden. In 2027 is het heffingvrij vermogen €60.280 per persoon en blijft het tarief 36%.",
+      "Vanaf 2029 betaal je over wat je vermogen echt oplevert. Rente, dividend en huur tellen in het jaar waarin je ze ontvangt. Kosten zoals rente en onderhoud mag je aftrekken. De eerste €1.800 rendement per persoon is vrij. Daarboven betaal je 35,5%, en boven €60.000 rendement 38,5%.",
+      "Voor <strong>vastgoed en beleggingen</strong> geldt een <strong>vermogenswinstbelasting</strong>. Waardestijging betaal je pas bij verkoop. Voor een woning telt de WOZ-waarde op 1 januari 2029 als beginwaarde, dus waardestijging van vóór 2029 blijft onbelast. Verhuur je een tweede woning niet, dan telt elk jaar 3,35% van de WOZ-waarde als inkomen.",
+      "Eerlijke kanttekening: een tweede woning die je zelf gebruikt levert geen geld op, maar je betaalt er vanaf 2029 wel elk jaar belasting over. Bij overlijden of scheiding kan belasting verschuldigd zijn zonder dat je verkoopt. Het kabinet onderzoekt nog of je die betaling kunt uitstellen. Verlies mag je onbeperkt verrekenen met latere jaren."
     ]
   },
   "sources": {
@@ -107,7 +107,7 @@
     "items": [
       { "label": "Belastingdienst — Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/" },
       { "label": "Hoge Raad — Kerstarrest 24 december 2021 (ECLI:NL:HR:2021:1963)", "href": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1963" },
-      { "label": "Rijksoverheid — nieuw Box 3-stelsel 2028", "href": "https://www.rijksoverheid.nl/onderwerpen/belasting-betalen/box-3" },
+      { "label": "Rijksoverheid — plannen werkelijk rendement box 3", "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3" },
       { "label": "Belastingdienst — Massaal bezwaar Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/massaal-bezwaar-box-3" }
     ]
   },

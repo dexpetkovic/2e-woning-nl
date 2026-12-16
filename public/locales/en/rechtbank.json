@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Box 3 & the Courts — every ruling, in plain language",
-    "description": "The legal history of Dutch Box 3 wealth tax: from the Hoge Raad's Christmas ruling in 2021 to the new system in 2028. With ECLI references, backstories, and what it means for you.",
-    "keywords": "box 3 courts, box 3 case law, kerstarrest dutch wealth tax, massaal bezwaar box 3, hoge raad box 3, new box 3 system 2028, non-objectors box 3"
+    "description": "The legal history of Dutch Box 3 wealth tax: from the Hoge Raad's Christmas ruling in 2021 to the new system in 2029. With ECLI references, backstories, and what it means for you.",
+    "keywords": "box 3 courts, box 3 case law, kerstarrest dutch wealth tax, massaal bezwaar box 3, hoge raad box 3, new box 3 system 2029, non-objectors box 3"
   },
   "badge": "Legal overview",
   "hero": {
@@ -93,14 +93,14 @@
     },
     {
       "year": "2026",
-      "label": "Start date confirmed: 1 January 2028",
-      "summary": "Early 2026 the cabinet confirmed that the new system takes effect on 1 January 2028. The timeline is now set: 2027 returns still under the bridging system, 2028 returns under the new one. The detailed implementing rules — particularly around loss compensation, valuation of illiquid wealth, and treatment of international assets — are still being drafted.",
+      "label": "Senate passes the new box 3",
+      "summary": "On 15 December 2026 the Dutch Senate passed the Actual Return Box 3 Act and the amendment bill with the capital gains tax. The new system starts on 1 January 2029. For real estate, shares, bonds and options you pay tax on value growth only when you sell. A second home you do not rent out counts as income of 3.35% of its WOZ value every year. In 2027 and 2028 the bridging system stays in place.",
       "impact": "hoog",
       "ecli": null,
-      "href": "https://www.rijksoverheid.nl/onderwerpen/belasting-betalen/box-3",
+      "href": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box",
       "forYou": [
-        "From early 2028, you'll pay aanwasbelasting on actual wealth growth for the first time.",
-        "International wealth or a complex portfolio? Talk to a tax advisor before end of 2027 about the transition."
+        "You still file 2027 and 2028 with a deemed return. The calculator shows what you pay in each phase.",
+        "Own a second home? Its WOZ value on 1 January 2029 becomes your starting value for a sale and also sets your yearly deemed income. Check your 2029 WOZ assessment carefully."
       ]
     }
   ],
@@ -114,7 +114,7 @@
     "title": "My own take, briefly",
     "paragraphs": [
       "The Christmas ruling was a correction to a law that leaned too long on a single average percentage. The legislator had known for years it was tilted, but chose simplicity over precision. The court eventually presented the bill — and that bill is one we as taxpayers are still paying off, through restoration programmes that drag on for years.",
-      "The new system in 2028 sounds fairer. Real returns instead of an assumption. But 'real' isn't easy to establish for a large part of wealth — particularly real estate and illiquid holdings. I suspect the first years under the new system will also yield procedures, but over a different kind of question: not whether the system is fundamentally right, but whether the valuation methods for specific assets are reasonable. I'm not a lawyer; this is a hunch, not a prediction.",
+      "The new system from 2029 sounds fairer. Real returns instead of an assumption. But 'real' isn't easy to establish for a large part of wealth — particularly real estate and illiquid holdings. I suspect the first years under the new system will also yield procedures, but over a different kind of question: not whether the system is fundamentally right, but whether the valuation methods for specific assets are reasonable. I'm not a lawyer; this is a hunch, not a prediction.",
       "What I do know: for anyone with substantial wealth in 2017–2022 under the old system — especially savings — it remains worth talking to a specialist about whether anything can still be recovered. Not via this calculator, but via someone with procedural expertise."
     ]
   },

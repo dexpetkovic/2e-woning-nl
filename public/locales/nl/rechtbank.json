@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Box 3 & de Rechter — alle uitspraken, in normale taal",
-    "description": "De juridische geschiedenis van Box 3: van het Kerstarrest van de Hoge Raad in 2021 tot het nieuwe stelsel in 2028. Met ECLI-nummers, achterliggende verhalen, en wat het voor jou betekent.",
-    "keywords": "box 3 rechtbank, box 3 rechtszaak, kerstarrest box 3, massaal bezwaar box 3, box 3 hoge raad, box 3 nieuw stelsel 2028, niet-bezwaarmakers box 3"
+    "description": "De juridische geschiedenis van Box 3: van het Kerstarrest van de Hoge Raad in 2021 tot het nieuwe stelsel in 2029. Met ECLI-nummers, achterliggende verhalen, en wat het voor jou betekent.",
+    "keywords": "box 3 rechtbank, box 3 rechtszaak, kerstarrest box 3, massaal bezwaar box 3, box 3 hoge raad, box 3 nieuw stelsel 2029, niet-bezwaarmakers box 3"
   },
   "badge": "Juridisch overzicht",
   "hero": {
@@ -93,14 +93,14 @@
     },
     {
       "year": "2026",
-      "label": "Ingangsdatum bevestigd: 1 januari 2028",
-      "summary": "Het kabinet bevestigde begin 2026 dat het nieuwe stelsel op 1 januari 2028 in werking treedt. Daarmee staat de tijdlijn: aangifte over 2027 nog onder het overbruggingsstelsel, aangifte over 2028 onder het nieuwe stelsel. De gedetailleerde uitvoeringsregels — vooral rond verliescompensatie, waardering van illiquide vermogen, en hoe omgegaan wordt met internationaal vermogen — worden nu uitgewerkt.",
+      "label": "Eerste Kamer neemt nieuwe box 3 aan",
+      "summary": "Op 15 december 2026 nam de Eerste Kamer de Wet werkelijk rendement box 3 en de novelle met de vermogenswinstbelasting aan. Het nieuwe stelsel gaat in op 1 januari 2029. Voor vastgoed, aandelen, obligaties en opties betaal je over waardestijging pas bij verkoop. Een tweede woning die je niet verhuurt telt elk jaar voor 3,35% van de WOZ-waarde als inkomen. In 2027 en 2028 blijft het overbruggingsstelsel gelden.",
       "impact": "hoog",
       "ecli": null,
-      "href": "https://www.rijksoverheid.nl/onderwerpen/belasting-betalen/box-3",
+      "href": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box",
       "forYou": [
-        "Begin 2028 ga je voor het eerst aanwasbelasting betalen over werkelijke vermogensgroei.",
-        "Heb je internationaal vermogen of een complexe portefeuille? Overleg vóór eind 2027 met een belastingadviseur over de overgang."
+        "Over 2027 en 2028 doe je nog aangifte met fictief rendement. De calculator laat per fase zien wat je betaalt.",
+        "Heb je een tweede woning? De WOZ-waarde op 1 januari 2029 wordt je beginwaarde bij verkoop en bepaalt ook je jaarlijkse bijtelling. Controleer de WOZ-beschikking van 2029 daarom goed."
       ]
     }
   ],
@@ -114,7 +114,7 @@
     "title": "Mijn eigen kijk, kort",
     "paragraphs": [
       "Het Kerstarrest was een correctie op een wet die te lang op één gemiddeld percentage leunde. De wetgever wist al jaren dat het scheef stond, maar koos voor eenvoud boven precisie. De rechter heeft uiteindelijk de prijs daarvan opgelegd — en die prijs lopen we als belastingbetalers nu nog steeds af, in de vorm van herstelregelingen die jarenlang lopen.",
-      "Het nieuwe stelsel in 2028 klinkt eerlijker. Werkelijk rendement, geen aanname. Maar 'werkelijk' is voor een groot deel van het vermogen niet zo makkelijk vast te stellen — vooral bij vastgoed en illiquide beleggingen. Ik vermoed dat de eerste jaren onder het nieuwe stelsel óók procedures gaan opleveren, maar dan over een ander soort vraag: niet meer of het systeem in principe klopt, maar of de waarderingsmethodes voor specifieke assets redelijk zijn. Ik ben geen jurist; dit is een vermoeden, geen voorspelling.",
+      "Het nieuwe stelsel vanaf 2029 klinkt eerlijker. Werkelijk rendement, geen aanname. Maar 'werkelijk' is voor een groot deel van het vermogen niet zo makkelijk vast te stellen — vooral bij vastgoed en illiquide beleggingen. Ik vermoed dat de eerste jaren onder het nieuwe stelsel óók procedures gaan opleveren, maar dan over een ander soort vraag: niet meer of het systeem in principe klopt, maar of de waarderingsmethodes voor specifieke assets redelijk zijn. Ik ben geen jurist; dit is een vermoeden, geen voorspelling.",
       "Wat ik wel weet: voor wie nu vermogen heeft en in 2017–2022 onder het oude stelsel zat — vooral spaargeld — blijft het de moeite waard om met een specialist te overleggen of er nog iets te halen is. Niet via deze calculator, maar via iemand met procedurele expertise."
     ]
   },

@@ -1,14 +1,12 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { useTranslation } from 'next-i18next';
-import { TaxCalculationResult, Assets, TaxYear, calculateBox3Tax2028, getThresholdsForYear } from '@/utils/taxCalculations';
+import { TaxCalculationResult, TaxYear } from '@/utils/taxCalculations';
 
 interface ResultCardProps {
   result: TaxCalculationResult;
   resultPrevYear?: TaxCalculationResult;
   alternativeTaxAmount?: number;
   alternativeHasFiscalPartner?: boolean;
-  assets: Assets;
-  hasFiscalPartner: boolean;
   selectedYear?: TaxYear;
   className?: string;
 }
@@ -33,19 +31,13 @@ const ResultCard: React.FC<ResultCardProps> = ({
   resultPrevYear,
   alternativeTaxAmount,
   alternativeHasFiscalPartner,
-  assets,
-  hasFiscalPartner,
   selectedYear = '2025',
   className = '',
 }) => {
   const { t } = useTranslation('common');
-  const [assumedReturn, setAssumedReturn] = useState(5);
 
   const prevYear = selectedYear === '2026' ? '2025' : selectedYear === '2025' ? '2024' : null;
   const deltaPrevYear = resultPrevYear != null ? result.taxAmount - resultPrevYear.taxAmount : null;
-  const thresholds = getThresholdsForYear(selectedYear);
-  const tax2028 = calculateBox3Tax2028(assets, hasFiscalPartner, assumedReturn / 100, thresholds);
-  const delta2028 = tax2028 - result.taxAmount;
 
   return (
     <div className={`rounded-2xl p-6 md:p-8 ${className}`}>
@@ -78,62 +70,6 @@ const ResultCard: React.FC<ResultCardProps> = ({
             </p>
           </div>
         )}
-      </div>
-
-      {/* Year comparison row */}
-      <div className="mb-6 pb-6 border-b border-appleGray-200">
-        <p className="text-[13px] text-appleGray-500 mb-3">
-          {t('results.yearComparison')}
-        </p>
-        <div className="grid grid-cols-3 gap-2 rounded-2xl bg-appleGray-100/70 p-1">
-          {resultPrevYear != null && prevYear != null && (
-            <div className="rounded-xl p-3 text-center">
-              <p className="text-xs text-appleGray-500 mb-1">{prevYear}</p>
-              <p className="text-[17px] font-semibold text-appleGray-500 tabular-nums leading-tight">€{fmt(resultPrevYear.taxAmount, 0)}</p>
-            </div>
-          )}
-          <div className={`rounded-xl p-3 text-center bg-white ${resultPrevYear == null ? 'col-span-2' : ''}`}>
-            <p className="text-xs text-appleGray-900 font-semibold mb-1">{selectedYear}</p>
-            <p className="text-[17px] font-semibold text-appleGray-900 tabular-nums leading-tight">€{fmt(result.taxAmount, 0)}</p>
-          </div>
-          <div className="rounded-xl p-3 text-center">
-            <p className="text-xs text-appleGray-500 mb-1">2028</p>
-            <p className="text-[17px] font-semibold text-appleGray-500 tabular-nums leading-tight">€{fmt(tax2028, 0)}</p>
-            <p className="text-xs text-appleGray-400 mt-1 leading-none">{t('results.year2028est')}</p>
-          </div>
-        </div>
-
-        {/* 2028 impact summary */}
-        <div className="mt-4">
-          <p className={`text-[15px] leading-snug ${delta2028 > 0 ? 'text-warn' : 'text-good'}`}>
-            <strong className="tabular-nums">€{fmt(Math.abs(delta2028))}</strong>{' '}
-            {delta2028 > 0 ? t('results.impact2028More', { year: selectedYear }) : t('results.impact2028Less', { year: selectedYear })}
-          </p>
-        </div>
-
-        {/* 2028 slider */}
-        <div className="mt-5">
-          <div className="flex items-center justify-between mb-2">
-            <label className="text-[15px] text-appleGray-900">{t('results.assumedReturn')}</label>
-            <span className="text-[17px] font-semibold tabular-nums">{assumedReturn}%</span>
-          </div>
-          <input
-            type="range"
-            min={1}
-            max={12}
-            step={0.5}
-            value={assumedReturn}
-            onChange={(e) => setAssumedReturn(parseFloat(e.target.value))}
-            aria-label={t('results.assumedReturn')}
-            className="range"
-            style={{ '--fill': `${((assumedReturn - 1) / 11) * 100}%` } as React.CSSProperties}
-          />
-          <div className="flex justify-between mt-1">
-            <span className="text-xs text-appleGray-500">1%</span>
-            <span className="text-xs text-appleGray-500">12%</span>
-          </div>
-          <p className="mt-2 text-[13px] text-appleGray-500 leading-relaxed">{t('results.estimate2028Note')}</p>
-        </div>
       </div>
 
       {/* Summary grid */}
