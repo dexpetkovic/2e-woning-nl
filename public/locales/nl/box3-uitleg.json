@@ -21,8 +21,8 @@
     "paragraphs": [
       "Voordat ik aan definities begin, eerst een rekenvoorbeeld. Stel, het is mei 2026, je doet je aangifte over 2025, en je vermogen op 1 januari 2025 zag er zo uit. €150.000 op de spaarrekening (gewoon bij een grootbank, niet ergens met een actiepercentage van 4%). €60.000 aan beleggingen via DEGIRO of een vergelijkbare broker. Eén tweede woning in Zeeland, WOZ-waarde €280.000. En €200.000 hypotheekschuld op die woning. Geen fiscaal partner, voor de eenvoud.",
       "Wat zegt de Belastingdienst dan dat je 'verdient' in 2025?",
-      "Voor spaargeld geldt in 2025 een fictief rendement van 1,44%. €150.000 × 1,44% = €2.160. Voor beleggingen en vastgoed geldt 6,04% — dus €60.000 × 6,04% = €3.624 voor de aandelen, en €280.000 × 6,04% = €16.912 voor de Zeeuwse woning. Bij schulden geldt 2,61%, maar pas boven de drempel van €3.700: aftrekbaar is dus €196.300, en daarover 2,61% = €5.123.",
-      "Optellen levert €2.160 + €3.624 + €16.912 − €5.123 = €17.573 fictief rendement. Daar trek je vervolgens het heffingvrij vermogen vanaf (naar rato, dat is de rare stap), en over wat overblijft betaal je 36% belasting. Voor dit voorbeeld kom je grofweg op €5.000 Box 3-belasting uit. Of je dat rendement van €17.573 ook werkelijk hebt behaald, doet er voor 2025 nog steeds niet toe. Dat verandert vanaf 2028. Daar kom ik onderaan deze pagina op terug.",
+      "Voor spaargeld geldt in 2025 een fictief rendement van 1,37%. €150.000 × 1,37% = €2.055. Voor beleggingen en vastgoed geldt 5,88% — dus €60.000 × 5,88% = €3.528 voor de aandelen, en €280.000 × 5,88% = €16.464 voor de Zeeuwse woning. Bij schulden geldt 2,70%, maar pas boven de drempel van €3.800: aftrekbaar is dus €196.200, en daarover 2,70% = €5.297 (bron: <a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025' target='_blank' rel='noopener noreferrer' class='text-accent-500 hover:underline'>Belastingdienst</a>).",
+      "Optellen levert €2.055 + €3.528 + €16.464 − €5.297 = €16.750 fictief rendement. Daar trek je vervolgens het heffingvrij vermogen vanaf (naar rato, dat is de rare stap), en over wat overblijft betaal je 36% belasting. Voor dit voorbeeld kom je op ongeveer €4.846 Box 3-belasting uit. Of je dat rendement van €16.750 ook werkelijk hebt behaald, doet er voor 2025 nog steeds niet toe. Dat verandert vanaf 2029. Daar kom ik onderaan deze pagina op terug.",
       "Hou dit voorbeeld in je achterhoofd terwijl je verder leest — het is makkelijker uit te leggen waarom dingen zijn zoals ze zijn als je een concreet getal bij de hand hebt."
     ]
   },
@@ -32,29 +32,29 @@
       "In Nederland is de inkomstenbelasting opgedeeld in drie boxen. Box 1 gaat over inkomen uit werk en je eigen woning. Voor de meeste mensen is dat het grootste deel van de aangifte — salaris, hypotheekrenteaftrek, dat soort dingen.",
       "Box 2 is voor mensen met een aanmerkelijk belang in een BV (5% of meer van de aandelen). Heel veel ondernemers en dga's zitten daarin; de meeste werknemers niet.",
       "En Box 3 is voor al het overige vermogen. Spaargeld, beleggingen, een tweede woning, verhuurde panden, edelmetalen, in sommige gevallen crypto. Wat veel mensen niet beseffen: het gaat alleen om wat er op 1 januari van het belastingjaar op je naam staat. Dat is de peildatum. Wat er daarna gebeurt — een bonus in maart, een grote uitgave in november — telt voor dat jaar niet mee.",
-      "De meeste mensen komen pas echt met Box 3 in aanraking als ze iets opbouwen dat boven het heffingvrij vermogen uitkomt: €57.000 per persoon in 2025, €114.000 voor fiscale partners samen. Zit je eronder, dan merk je er weinig van."
+      "De meeste mensen komen pas echt met Box 3 in aanraking als ze iets opbouwen dat boven het heffingvrij vermogen uitkomt: €57.684 per persoon in 2025, €115.368 voor fiscale partners samen. Zit je eronder, dan merk je er weinig van."
     ]
   },
   "fictiveReturn": {
     "title": "Wat 'fictief rendement' eigenlijk inhoudt",
     "paragraphs": [
       "Het bijzondere aan Box 3 — en de bron van alle juridische ellende — is dat de Belastingdienst niet kijkt naar wat je daadwerkelijk hebt verdiend. Ze gaan uit van een <strong>fictief rendement</strong>: een percentage dat je geacht wordt te behalen, ongeacht wat de markten hebben gedaan of hoeveel rente je bank heeft uitgekeerd.",
-      "Over dat fictieve rendement betaal je vervolgens 36% belasting. Niet over je vermogen zelf, maar over het fictief berekende rendement daarop. Dat onderscheid wordt vaak gemist in krantenkoppen, dus voor de duidelijkheid: heb je €200.000 aan beleggingen, dan gaat de Belastingdienst ervan uit dat je 6,04% rendement hebt behaald — dus €12.080 — en daarover betaal je 36%, wat neerkomt op €4.349. Het is niet 6,04% van je vermogen aan belasting. Het is 36% van een fictief rendement.",
+      "Over dat fictieve rendement betaal je vervolgens 36% belasting. Niet over je vermogen zelf, maar over het fictief berekende rendement daarop. Dat onderscheid wordt vaak gemist in krantenkoppen, dus voor de duidelijkheid: heb je in 2025 €200.000 aan beleggingen, dan gaat de Belastingdienst ervan uit dat je 5,88% rendement hebt behaald — dus €11.760 — en daarover betaal je 36%, wat neerkomt op €4.234. Het is niet 5,88% van je vermogen aan belasting. Het is 36% van een fictief rendement.",
       "Wat is daarvoor de motivering? Vereenvoudiging. De Belastingdienst hoeft niet jaarlijks per belastingplichtige uit te zoeken wat de feitelijke koerswinst is op een aandelenportefeuille, of de werkelijke huurinkomsten van een tweede woning na onderhoudskosten. Eén landelijke aanname, klaar. Voor de schatkist is dat efficient. Voor jou als belastingplichtige is dat… afhankelijk van je situatie."
     ]
   },
   "rates": {
     "title": "De tarieven voor 2025 (en wat eraan komt in 2026)",
-    "intro": "Sinds 2023 is het fictieve rendement opgesplitst per vermogenscategorie. Voor 2025 zijn de definitieve percentages:",
+    "intro": "Sinds 2023 is het fictieve rendement opgesplitst per vermogenscategorie. Volgens de Belastingdienst zijn de definitieve percentages voor 2025:",
     "items": [
-      { "label": "Banktegoeden", "rate": "1,44%", "note": "laag, vanwege historisch lage spaarrentes" },
-      { "label": "Beleggingen & vastgoed", "rate": "6,04%", "note": "hoger, geacht risico-rendement" },
-      { "label": "Schulden", "rate": "2,61%", "note": "aftrekbaar boven de drempel" }
+      { "label": "Banktegoeden", "rate": "1,37%", "note": "laag, vanwege historisch lage spaarrentes" },
+      { "label": "Beleggingen & vastgoed", "rate": "5,88%", "note": "hoger, geacht risico-rendement" },
+      { "label": "Schulden", "rate": "2,70%", "note": "aftrekbaar boven de drempel" }
     ],
-    "taxNote": "Over het totale fictieve rendement betaal je <strong>36% belasting</strong>. Er is een heffingvrij vermogen van <strong>€57.000 per persoon</strong> (€114.000 voor fiscale partners). Zit je eronder, dan betaal je niks.",
+    "taxNote": "Over het totale fictieve rendement betaal je <strong>36% belasting</strong>. Er is een heffingvrij vermogen van <strong>€57.684 per persoon</strong> (€115.368 voor fiscale partners). Zit je eronder, dan betaal je niks. Bron: <a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025' target='_blank' rel='noopener noreferrer' class='text-accent-500 hover:underline'>Belastingdienst, box 3 in 2025</a>.",
     "afterRates": [
-      "Voor 2026 zijn de tarieven op dit moment voorlopig — de definitieve cijfers verschijnen in januari 2027. Verwacht op hoofdlijnen ongeveer dezelfde structuur, met een lichte aanpassing voor de spaarrente die in 2025 weer is gedaald.",
-      "Een belangrijke nuance: het percentage voor beleggingen en vastgoed van 6,04% is een gemiddelde dat is gebaseerd op een langetermijnverwachting. In jaren met sterke beurzen (2023, 2024) zal de werkelijke rendement bij veel beleggers hoger zijn; in jaren met dalende markten lager. Dat is precies de reden waarom dit systeem juridisch onder druk staat."
+      "Voor 2026 rekent de Belastingdienst met 1,28% voor banktegoeden, 6,00% voor beleggingen en 2,70% voor schulden, met een heffingvrij vermogen van €59.357 per persoon. Het percentage voor beleggingen staat vast. De percentages voor banktegoeden en schulden zijn voorlopig en worden begin 2027 vastgesteld.",
+      "Een belangrijke nuance: het percentage voor beleggingen en vastgoed van 5,88% is een gemiddelde dat is gebaseerd op een langetermijnverwachting. In jaren met sterke beurzen (2023, 2024) zal de werkelijke rendement bij veel beleggers hoger zijn; in jaren met dalende markten lager. Dat is precies de reden waarom dit systeem juridisch onder druk staat."
     ]
   },
   "realWorldCases": {
@@ -106,6 +106,8 @@
     "intro": "Voor wie het zelf wil controleren — geen muur van wetsteksten, alleen de pagina's waar ik het meest naar terugkeer.",
     "items": [
       { "label": "Belastingdienst — Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/" },
+      { "label": "Belastingdienst — berekening box 3-inkomen 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025" },
+      { "label": "Belastingdienst — berekening box 3-inkomen 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026" },
       { "label": "Hoge Raad — Kerstarrest 24 december 2021 (ECLI:NL:HR:2021:1963)", "href": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1963" },
       { "label": "Rijksoverheid — plannen werkelijk rendement box 3", "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3" },
       { "label": "Eerste Kamer — Wet werkelijk rendement box 3 (36.748)", "href": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box" },

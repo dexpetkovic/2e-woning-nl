@@ -98,7 +98,7 @@ const Box3Uitleg: React.FC = () => {
             </div>
           </div>
 
-          <Section title={t('intro.title')} paragraphs={introParagraphs} />
+          <Section title={t('intro.title')} paragraphs={introParagraphs} html />
           <Section title={t('threeBoxes.title')} paragraphs={threeBoxesParagraphs} />
           <Section title={t('fictiveReturn.title')} paragraphs={fictiveReturnParagraphs} html />
 

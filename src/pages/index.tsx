@@ -10,7 +10,7 @@ import TaxChangeTimeline from '@/components/TaxChangeTimeline';
 import AdBanner from '@/components/AdBanner';
 import CompanyInfo from '@/components/CompanyInfo';
 import EmailCapture from '@/components/EmailCapture';
-import { Assets, TaxYear, calculateBox3TaxForYear, estimateBox3TaxFromNewSystem, NEW_SYSTEM_START_YEAR, getThresholdsForYear, TaxCalculationResult, TAX_RATES_2024, TAX_RATES_2025, TAX_RATES_2026 } from '@/utils/taxCalculations';
+import { Assets, TaxYear, calculateBox3TaxForYear, estimateBox3TaxFromNewSystem, NEW_SYSTEM_START_YEAR, getThresholdsForYear, TaxCalculationResult, TAX_RATES_2024, TAX_RATES_2025, TAX_RATES_2026, BELASTINGDIENST_BOX3_URL_BY_YEAR } from '@/utils/taxCalculations';
 import { NextSeo } from 'next-seo';
 import Script from 'next/script';
 import { trackEvent, AnalyticsEvent } from '@/utils/analytics';
@@ -284,6 +284,7 @@ const Home = () => {
   };
 
   const currentRates = RATES_BY_YEAR[selectedYear];
+  const selectedYearThresholds = getThresholdsForYear(selectedYear);
 
   return (
     <>
@@ -423,14 +424,20 @@ const Home = () => {
               <RateCell
                 category="Beleggingen en vastgoed"
                 rate={currentRates.invest}
-                description="Aandelen, obligaties en je tweede woning. Het percentage volgt langetermijngemiddelden. In 2022 viel dat tegen met -13% op de AEX, in 2024 juist mee met +14%."
+                description="Aandelen, obligaties en je tweede woning. Het percentage volgt langetermijngemiddelden, dus in een goed beursjaar ligt je werkelijke rendement vaak hoger en in een slecht jaar lager."
               />
               <RateCell
                 category="Schulden"
                 rate={currentRates.debt}
-                description="Aftrekbaar van je grondslag. De eerste €3.700 (€7.400 met fiscale partner) telt niet mee, zodat kleine schulden buiten Box 3 blijven."
+                description={`Aftrekbaar van je grondslag. De eerste €${fmtEUR(selectedYearThresholds.DEBT_THRESHOLD_SINGLE)} (€${fmtEUR(selectedYearThresholds.DEBT_THRESHOLD_PARTNER)} met fiscale partner) telt niet mee, zodat kleine schulden buiten Box 3 blijven.`}
               />
             </div>
+            <p className="mt-6 text-[13px] text-appleGray-500">
+              Bron:{' '}
+              <a href={BELASTINGDIENST_BOX3_URL_BY_YEAR[selectedYear]} target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">
+                Belastingdienst, berekening box 3-inkomen {selectedYear}
+              </a>
+            </p>
           </div>
         </section>
 
@@ -603,7 +610,7 @@ const CalculatorCard: React.FC<CalculatorCardProps> = ({
           <div className="px-5 md:px-6 pb-3 divide-y divide-appleGray-100">
             <AmountSlider label={t('assets.otherAssets')} value={assets.otherAssets} sliderMax={250_000}
               onChange={(v) => handleInputChange('otherAssets', v)} onChangeEnd={(v) => trackAssetUpdate('otherAssets', v)} />
-            <AmountSlider label={t('assets.greenInvestments')} hint={t('calculator.greenInvestmentsHint')} value={assets.greenInvestments} sliderMax={150_000}
+            <AmountSlider label={t('assets.greenInvestments')} hint={t('calculator.greenInvestmentsHint', { amount: fmtEUR(hasFiscalPartner ? thresholds.GREEN_INVESTMENTS_EXEMPTION_PARTNER : thresholds.GREEN_INVESTMENTS_EXEMPTION_SINGLE) })} value={assets.greenInvestments} sliderMax={150_000}
               onChange={(v) => handleInputChange('greenInvestments', v)} onChangeEnd={(v) => trackAssetUpdate('greenInvestments', v)} />
             <AmountSlider label={t('debts.otherDebtsLabel')} value={otherDebts} sliderMax={250_000}
               onChange={handleOtherDebtsChange} />
