@@ -393,7 +393,7 @@ const Home = () => {
               {[
                 { title: 'Schuif je vermogen in', body: 'Spaargeld, beleggingen, een tweede woning, hypotheek en schulden. Gebruik voor vastgoed de WOZ-waarde, niet de marktwaarde. Dat scheelt vaak 10 tot 20 procent.' },
                 { title: 'Elke categorie krijgt zijn eigen percentage', body: `Spaargeld rekent met ${currentRates.savings}, beleggingen en vastgoed met ${currentRates.invest}, schulden met ${currentRates.debt}. Partnervrijstelling, jaartarieven en verdragslanden zitten erin.` },
-                { title: 'Zie direct wat je betaalt', body: 'Het bedrag verandert terwijl je schuift. De volledige berekening laat elke stap zien, Daaronder zie je wat je in 2027, 2028 en vanaf 2029 betaalt.' },
+                { title: 'Zie direct wat je betaalt', body: 'Het bedrag verandert terwijl je schuift. De volledige berekening laat elke stap zien. Daaronder zie je wat je in 2027, 2028 en vanaf 2029 betaalt.' },
               ].map((step) => (
                 <div key={step.title}>
                   <h3 className="text-[21px] font-semibold tracking-display leading-snug mb-2">{step.title}</h3>
