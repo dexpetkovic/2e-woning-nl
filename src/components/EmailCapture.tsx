@@ -61,11 +61,7 @@ const EmailCapture: React.FC = () => {
           placeholder={t('email.placeholder')}
           required
           aria-invalid={status === 'error'}
-          className={`flex-1 min-w-0 px-3.5 py-2.5 rounded-xl border bg-white text-sm font-sans focus:outline-none transition-all ${
-            status === 'error'
-              ? 'border-red-400 focus:border-red-500 focus:ring-2 focus:ring-red-500/15'
-              : 'border-appleGray-200 hover:border-appleGray-300 focus:border-appleGray-900 focus:ring-[3px] focus:ring-accent-500/20'
-          }`}
+          className={`flex-1 min-w-0 px-3.5 py-2.5 rounded-xl border bg-white text-sm font-sans focus:outline-none transition-all ${ status === 'error' ? 'border-red-400 focus:border-red-500 focus:ring-2 focus:ring-red-500/15' : 'border-appleGray-200 hover:border-appleGray-300 focus:border-appleGray-900 focus:ring-[3px] focus:ring-accent-500/20' }`}
         />
         <button
           type="submit"
@@ -83,7 +79,7 @@ const EmailCapture: React.FC = () => {
           <span>{t('email.error')}</span>
         </div>
       )}
-      <p className="font-mono text-[10px] uppercase tracking-[.14em] text-appleGray-500 mt-3">
+      <p className="text-xs text-appleGray-500 mt-3">
         Eén mail · uitschrijven met één klik
       </p>
     </div>

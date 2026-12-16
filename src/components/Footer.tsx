@@ -12,33 +12,30 @@ const Footer: React.FC = () => {
   }, []);
 
   return (
-    <footer className="bg-appleGray-900 text-appleGray-50 mt-auto">
-      <div className="max-w-[1280px] mx-auto px-5 md:px-8 py-16 pb-10">
+    <footer className="bg-appleGray-50 text-appleGray-500 border-t border-appleGray-200 mt-auto">
+      <div className="max-w-[1024px] mx-auto px-5 md:px-8 pt-10 pb-8 text-xs">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-10">
           {/* Brand column */}
           <div className="col-span-2 md:col-span-1">
-            <div className="font-display text-3xl md:text-4xl font-semibold tracking-display leading-none mb-3">
-              <span className="brand-dot mr-2 align-middle" />
-              2e-woning
-            </div>
-            <p className="text-sm leading-relaxed text-appleGray-50/70 max-w-[36ch]">
+            <div className="text-sm font-semibold text-appleGray-900 mb-2">2e-woning</div>
+            <p className="leading-relaxed max-w-[36ch]">
               {t('footer.disclaimer')}
             </p>
           </div>
 
           {/* Tool column */}
           <div>
-            <h5 className="font-mono text-[11px] uppercase tracking-[.14em] text-appleGray-50/60 mb-3 font-medium">
+            <h5 className="text-xs text-appleGray-900 mb-2 font-semibold tracking-normal">
               Tool
             </h5>
-            <div className="space-y-1.5 text-sm">
-              <Link href="/" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
+            <div className="space-y-2">
+              <Link href="/" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 {t('navigation.home')}
               </Link>
-              <Link href="/box3-tips" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
+              <Link href="/box3-tips" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 Box 3 tips
               </Link>
-              <Link href="/rechtbank" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
+              <Link href="/rechtbank" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 {t('navigation.rechtbank')}
               </Link>
             </div>
@@ -46,17 +43,17 @@ const Footer: React.FC = () => {
 
           {/* Lezen column */}
           <div>
-            <h5 className="font-mono text-[11px] uppercase tracking-[.14em] text-appleGray-50/60 mb-3 font-medium">
+            <h5 className="text-xs text-appleGray-900 mb-2 font-semibold tracking-normal">
               Lezen
             </h5>
-            <div className="space-y-1.5 text-sm">
-              <Link href="/box3-uitleg" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
+            <div className="space-y-2">
+              <Link href="/box3-uitleg" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 Box 3 uitgelegd
               </Link>
-              <Link href="/box3-tips" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
+              <Link href="/box3-tips" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 Zo verlaag je je Box 3
               </Link>
-              <Link href="/rechtbank" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
+              <Link href="/rechtbank" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 Box 3 &amp; de Rechter
               </Link>
             </div>
@@ -64,27 +61,27 @@ const Footer: React.FC = () => {
 
           {/* Contact column */}
           <div>
-            <h5 className="font-mono text-[11px] uppercase tracking-[.14em] text-appleGray-50/60 mb-3 font-medium">
+            <h5 className="text-xs text-appleGray-900 mb-2 font-semibold tracking-normal">
               Contact
             </h5>
-            <div className="space-y-1.5 text-sm">
-              <Link href="/over" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
+            <div className="space-y-2">
+              <Link href="/over" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 Over de auteur
               </Link>
-              <Link href="/contact" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
+              <Link href="/contact" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 {t('contact.title')}
               </Link>
-              <Link href="/privacy" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
+              <Link href="/privacy" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 {t('cookie.privacyPolicy')}
               </Link>
-              <Link href="/cookies" className="block no-underline text-appleGray-50/85 hover:text-accent-500 transition-colors">
+              <Link href="/cookies" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 Cookies
               </Link>
               {consentDialogAvailable && (
                 <button
                   type="button"
                   onClick={showGoogleConsentDialog}
-                  className="block text-left text-appleGray-50/85 hover:text-accent-500 transition-colors"
+                  className="block text-left text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors"
                 >
                   {t('footer.privacySettings')}
                 </button>
@@ -93,7 +90,7 @@ const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="mt-12 pt-5 border-t border-appleGray-50/15 flex flex-wrap justify-between gap-3 font-mono text-[11px] uppercase tracking-[.12em] text-appleGray-50/55">
+        <div className="mt-8 pt-4 border-t border-appleGray-200 flex flex-wrap justify-between gap-3 text-xs text-appleGray-500">
           <span>© {new Date().getFullYear()} · 2e-woning.nl · {t('footer.copyright')}</span>
           <span>Hulpmiddel — geen fiscaal advies</span>
         </div>

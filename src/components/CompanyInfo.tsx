@@ -14,7 +14,7 @@ const CompanyInfo: React.FC = () => {
           className="h-12 w-12 rounded-full object-cover flex-shrink-0"
         />
         <div className="min-w-0">
-          <div className="font-mono text-[10.5px] uppercase tracking-[.14em] text-appleGray-500 mb-0.5">
+          <div className="text-xs text-appleGray-500 mb-0.5">
             Gemaakt door
           </div>
           <div className="font-display text-[15px] font-medium text-appleGray-900 leading-tight tracking-display-tight">
