@@ -4,6 +4,7 @@ import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import { GetStaticProps } from 'next';
 import { useRouter } from 'next/router';
 import Link from 'next/link';
+import SourceChip from '@/components/SourceChip';
 import AmountSlider from '@/components/AmountSlider';
 import ResultCard from '@/components/ResultCard';
 import TaxChangeTimeline from '@/components/TaxChangeTimeline';
@@ -478,17 +479,7 @@ const Home = () => {
                   </summary>
                   <div className="pb-5 text-[17px] text-appleGray-700 leading-relaxed">
                     {item.a}
-                    {item.sources && (
-                      <p className="mt-3 text-[13px] text-appleGray-500">
-                        {t('faq.sourcesLabel')}{' '}
-                        {item.sources.map((source, sourceIndex) => (
-                          <React.Fragment key={source.href}>
-                            {sourceIndex > 0 && ' · '}
-                            <a href={source.href} target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">{source.label}</a>
-                          </React.Fragment>
-                        ))}
-                      </p>
-                    )}
+                    {item.sources && <SourceChip sources={item.sources} />}
                   </div>
                 </details>
               ))}
@@ -599,22 +590,14 @@ const CalculatorCard: React.FC<CalculatorCardProps> = ({
           + {t('assets.addProperty')}
         </button>
 
-        <details className="group rounded-2xl bg-white">
-          <summary className="flex items-center justify-between px-5 md:px-6 py-4 cursor-pointer list-none text-[15px]">
-            {t('calculator.moreOptions')}
-            <svg className="w-4 h-4 text-appleGray-500 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-            </svg>
-          </summary>
-          <div className="px-5 md:px-6 pb-3 divide-y divide-appleGray-100">
-            <AmountSlider label={t('assets.otherAssets')} value={assets.otherAssets} sliderMax={250_000}
-              onChange={(v) => handleInputChange('otherAssets', v)} onChangeEnd={(v) => trackAssetUpdate('otherAssets', v)} />
-            <AmountSlider label={t('assets.greenInvestments')} hint={t('calculator.greenInvestmentsHint', { amount: fmtEUR(hasFiscalPartner ? thresholds.GREEN_INVESTMENTS_EXEMPTION_PARTNER : thresholds.GREEN_INVESTMENTS_EXEMPTION_SINGLE) })} value={assets.greenInvestments} sliderMax={150_000}
-              onChange={(v) => handleInputChange('greenInvestments', v)} onChangeEnd={(v) => trackAssetUpdate('greenInvestments', v)} />
-            <AmountSlider label={t('debts.otherDebtsLabel')} value={otherDebts} sliderMax={250_000}
-              onChange={handleOtherDebtsChange} />
-          </div>
-        </details>
+        <CalculatorGroup title={t('calculator.groupOtherAssetsAndDebts')}>
+          <AmountSlider label={t('assets.otherAssets')} value={assets.otherAssets} sliderMax={250_000}
+            onChange={(v) => handleInputChange('otherAssets', v)} onChangeEnd={(v) => trackAssetUpdate('otherAssets', v)} />
+          <AmountSlider label={t('assets.greenInvestments')} hint={t('calculator.greenInvestmentsHint', { amount: fmtEUR(hasFiscalPartner ? thresholds.GREEN_INVESTMENTS_EXEMPTION_PARTNER : thresholds.GREEN_INVESTMENTS_EXEMPTION_SINGLE) })} value={assets.greenInvestments} sliderMax={150_000}
+            onChange={(v) => handleInputChange('greenInvestments', v)} onChangeEnd={(v) => trackAssetUpdate('greenInvestments', v)} />
+          <AmountSlider label={t('debts.otherDebtsLabel')} value={otherDebts} sliderMax={250_000}
+            onChange={handleOtherDebtsChange} />
+        </CalculatorGroup>
         <div className="lg:hidden">
           <CalculationLinks onCopyLink={onCopyLink} onReset={onReset} copied={copied} />
         </div>
