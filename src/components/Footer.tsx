@@ -92,7 +92,7 @@ const Footer: React.FC = () => {
 
         <div className="mt-8 pt-4 border-t border-appleGray-200 flex flex-wrap justify-between gap-3 text-xs text-appleGray-500">
           <span>© {new Date().getFullYear()} · 2e-woning.nl · {t('footer.copyright')}</span>
-          <span>Hulpmiddel — geen fiscaal advies</span>
+          <span>Hulpmiddel, geen fiscaal advies</span>
         </div>
       </div>
     </footer>

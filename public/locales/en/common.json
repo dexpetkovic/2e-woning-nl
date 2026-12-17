@@ -1,6 +1,6 @@
 {
   "title": "Box 3 Tax Calculator",
-  "subtitle": "Run the numbers in 90 seconds — savings, investments, second home, debts. No forms, no email signup, no ads buried between your figures.",
+  "subtitle": "Run the numbers for your savings, investments, second home and debts in 90 seconds. No forms, no email signup, no ads buried between your figures.",
   "assets": {
     "title": "Your assets and debts",
     "possessions": "Assets",
@@ -8,7 +8,7 @@
     "investments": "Investments (stocks, bonds, etc.)",
     "properties": "Real estate (second home, rental property)",
     "propertiesTitle": "Second homes and real estate",
-    "wozNote": "Use the WOZ value, not the market value. The WOZ value is typically 10–20% lower.",
+    "wozNote": "Use the WOZ value, not the market value. The WOZ value is typically 10-20% lower.",
     "propertyLabel": "Property {{number}}",
     "primaryResidence": "Primary residence",
     "primaryResidenceNote": "Primary residence is in Box 1 and is not included in the Box 3 calculation.",
@@ -272,40 +272,40 @@
       },
       {
         "q": "How does the tax-free allowance work exactly?",
-        "a": "The heffingvrij vermogen is a threshold: €57,684 per person in 2025, €115,368 jointly for fiscal partners. In 2026 it is €59,357 per person. If your total Box 3 wealth after deducting debts sits below that, you owe nothing. Above it, you pay on the portion that exceeds the threshold — and that portion is then allocated pro rata across your asset categories. That last step is exactly the part most of us re-read twice — which is why this tool handles it for you.",
+        "a": "The heffingvrij vermogen is a threshold: €57,684 per person in 2025, €115,368 jointly for fiscal partners. In 2026 it is €59,357 per person. If your total Box 3 wealth after deducting debts sits below that, you owe nothing. Above it, you pay on the portion that exceeds the threshold. That portion is then allocated pro rata across your asset categories. That last step is exactly the part most of us have to read twice. That's why this tool does it for you.",
         "sources": [{"label": "Belastingdienst 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025"}, {"label": "Belastingdienst 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"}]
       },
       {
         "q": "What about debts in Box 3?",
-        "a": "You may deduct debts, but with a threshold. The first €3,800 doesn't count (€7,600 with a fiscal partner). Anything above is deducted using a fictitious yield of 2.70% in 2025. Important: mortgage debt on your primary home doesn't count here — that's Box 1. Mortgage debt on a second home does count, and the calculator here supports it.",
+        "a": "You may deduct debts, but with a threshold. The first €3,800 doesn't count (€7,600 with a fiscal partner). Anything above is deducted using a fictitious yield of 2.70% in 2025. Important: mortgage debt on your primary home doesn't count here. That's Box 1. Mortgage debt on a second home does count, and the calculator here supports it.",
         "sources": [{"label": "Belastingdienst 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025"}, {"label": "Belastingdienst 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"}]
       },
       {
         "q": "Are green investments treated differently?",
-        "a": "Yes. Green investments are exempt from Box 3 up to €26,312 per person in 2025 (€52,624 with a fiscal partner). In 2026 it is €26,715 per person. The qualifying funds are specifically those with the Belastingdienst's 'groene belegging' designation — not every fund that calls itself sustainable qualifies. Ask your bank or broker explicitly before depositing.",
+        "a": "Yes. Green investments are exempt from Box 3 up to €26,312 per person in 2025 (€52,624 with a fiscal partner). In 2026 it is €26,715 per person. The qualifying funds are specifically those with the Belastingdienst's 'groene belegging' designation. Not every fund that calls itself sustainable qualifies. Ask your bank or broker explicitly before depositing.",
         "sources": [{"label": "Belastingdienst 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025"}, {"label": "Belastingdienst 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"}]
       },
       {
         "q": "What if I bought my second home in January?",
-        "a": "For Box 3, what matters is what you own on 1 January — the peildatum. If you bought a second home on 5 January, it doesn't count for that entire tax year. It only enters from 1 January the following year. Conversely: if you sold on 30 December, it's already out of your base for that year. Designed to keep administration simple — but it does make timing of large transactions worth thinking about."
+        "a": "For Box 3, what matters is what you own on 1 January. That date is called the peildatum. If you bought a second home on 5 January, it doesn't count for that entire tax year. It only enters from 1 January the following year. Conversely: if you sold on 30 December, it's already out of your base for that year. It keeps the administration simple. It also makes the timing of large transactions worth thinking about."
       },
       {
         "q": "How is crypto treated in Box 3?",
-        "a": "Crypto in principle falls under Box 3, classified as 'other assets'. You report the value at 1 January (converted to euros at that day's rate). The fictief rendement is that of investments — 5.88% in 2025. For staking yield and lending returns it gets more complex; case law is still evolving there. For straightforward crypto holders, declaring under other assets is the standard approach.",
+        "a": "Crypto in principle falls under Box 3, classified as 'other assets'. You report the value at 1 January (converted to euros at that day's rate). The fictief rendement is that of investments: 5.88% in 2025. For staking yield and lending returns it gets more complex; case law is still evolving there. For straightforward crypto holders, declaring under other assets is the standard approach.",
         "sources": [{"label": "Belastingdienst 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025"}, {"label": "Belastingdienst 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"}]
       },
       {
         "q": "What if I don't trust the WOZ value?",
-        "a": "You can file an objection against the WOZ — at your municipality, not the Belastingdienst. The window is six weeks after receiving the WOZ-beschikking. An independent appraisal often helps. For Box 3, the official WOZ value is used; adjust it via a successful objection and your assessment will follow automatically. For the tool here: enter the current official WOZ, not what you think it should be."
+        "a": "You can file an objection against the WOZ at your municipality, not the Belastingdienst. The window is six weeks after receiving the WOZ-beschikking. An independent appraisal often helps. For Box 3, the official WOZ value is used; adjust it via a successful objection and your assessment will follow automatically. For the tool here: enter the current official WOZ, not what you think it should be."
       },
       {
         "q": "Does this calculator work for rented properties?",
-        "a": "Yes, with one caveat. For Box 3 the property is valued at its WOZ value (not market value), with the fictief rendement of investments — 5.88% in 2025. For rented residential properties there's also been a leegwaarderatio correction since 2017: a discount on the WOZ based on the rent you charge. That correction isn't yet built into this calculator — it's on the list. For anyone with multiple rented properties: a tax advisor can optimise the leegwaarderatio for you.",
+        "a": "Yes, with one caveat. For Box 3 the property is valued at its WOZ value (not market value), with the fictief rendement of investments: 5.88% in 2025. For rented residential properties there's also been a leegwaarderatio correction since 2017: a discount on the WOZ based on the rent you charge. That correction isn't yet built into this calculator. It's on the list. For anyone with multiple rented properties: a tax advisor can optimise the leegwaarderatio for you.",
         "sources": [{"label": "Belastingdienst 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025"}, {"label": "Belastingdienst 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"}]
       },
       {
         "q": "Is this the same as my final tax assessment?",
-        "a": "No. This is an estimate. The Belastingdienst does the final calculation based on your filed return, and may have small deviations — rounding rules, or specific items not modelled here. Use this as a guideline and a cross-check, not as a binding outcome. If the final assessment diverges sharply? Worth investigating — or worth dropping me an email."
+        "a": "No. This is an estimate. The Belastingdienst does the final calculation based on your filed return, and may differ slightly because of rounding rules or items not modelled here. Use this as a guideline and a cross-check, not as a binding outcome. Is the final assessment very different? Then it's worth finding out why. Or send me an email."
       },
       {
         "q": "What changes in 2027, 2028 and 2029?",

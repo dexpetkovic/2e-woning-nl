@@ -21,25 +21,25 @@
     "paragraphs": [
       "Voordat ik aan definities begin, eerst een rekenvoorbeeld. Stel, het is mei 2026, je doet je aangifte over 2025, en je vermogen op 1 januari 2025 zag er zo uit. €150.000 op de spaarrekening (gewoon bij een grootbank, niet ergens met een actiepercentage van 4%). €60.000 aan beleggingen via DEGIRO of een vergelijkbare broker. Eén tweede woning in Zeeland, WOZ-waarde €280.000. En €200.000 hypotheekschuld op die woning. Geen fiscaal partner, voor de eenvoud.",
       "Wat zegt de Belastingdienst dan dat je 'verdient' in 2025?",
-      "Voor spaargeld geldt in 2025 een fictief rendement van 1,37%. €150.000 × 1,37% = €2.055. Voor beleggingen en vastgoed geldt 5,88% — dus €60.000 × 5,88% = €3.528 voor de aandelen, en €280.000 × 5,88% = €16.464 voor de Zeeuwse woning. Bij schulden geldt 2,70%, maar pas boven de drempel van €3.800: aftrekbaar is dus €196.200, en daarover 2,70% = €5.297 (bron: <a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025' target='_blank' rel='noopener noreferrer' class='text-accent-500 hover:underline'>Belastingdienst</a>).",
+      "Voor spaargeld geldt in 2025 een fictief rendement van 1,37%. €150.000 × 1,37% = €2.055. Voor beleggingen en vastgoed geldt 5,88%. Dat is €60.000 × 5,88% = €3.528 voor de aandelen, en €280.000 × 5,88% = €16.464 voor de Zeeuwse woning. Bij schulden geldt 2,70%, maar pas boven de drempel van €3.800: aftrekbaar is dus €196.200, en daarover 2,70% = €5.297 (bron: <a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025' target='_blank' rel='noopener noreferrer' class='text-accent-500 hover:underline'>Belastingdienst</a>).",
       "Optellen levert €2.055 + €3.528 + €16.464 − €5.297 = €16.750 fictief rendement. Daar trek je vervolgens het heffingvrij vermogen vanaf (naar rato, dat is de rare stap), en over wat overblijft betaal je 36% belasting. Voor dit voorbeeld kom je op ongeveer €4.846 Box 3-belasting uit. Of je dat rendement van €16.750 ook werkelijk hebt behaald, doet er voor 2025 nog steeds niet toe. Dat verandert vanaf 2029. Daar kom ik onderaan deze pagina op terug.",
-      "Hou dit voorbeeld in je achterhoofd terwijl je verder leest — het is makkelijker uit te leggen waarom dingen zijn zoals ze zijn als je een concreet getal bij de hand hebt."
+      "Hou dit voorbeeld in je achterhoofd terwijl je verder leest. Het is makkelijker uit te leggen waarom dingen zijn zoals ze zijn als je een concreet getal bij de hand hebt."
     ]
   },
   "threeBoxes": {
     "title": "Drie boxen, één systeem",
     "paragraphs": [
-      "In Nederland is de inkomstenbelasting opgedeeld in drie boxen. Box 1 gaat over inkomen uit werk en je eigen woning. Voor de meeste mensen is dat het grootste deel van de aangifte — salaris, hypotheekrenteaftrek, dat soort dingen.",
+      "In Nederland is de inkomstenbelasting opgedeeld in drie boxen. Box 1 gaat over inkomen uit werk en je eigen woning. Voor de meeste mensen is dat het grootste deel van de aangifte: salaris, hypotheekrenteaftrek, dat soort dingen.",
       "Box 2 is voor mensen met een aanmerkelijk belang in een BV (5% of meer van de aandelen). Heel veel ondernemers en dga's zitten daarin; de meeste werknemers niet.",
-      "En Box 3 is voor al het overige vermogen. Spaargeld, beleggingen, een tweede woning, verhuurde panden, edelmetalen, in sommige gevallen crypto. Wat veel mensen niet beseffen: het gaat alleen om wat er op 1 januari van het belastingjaar op je naam staat. Dat is de peildatum. Wat er daarna gebeurt — een bonus in maart, een grote uitgave in november — telt voor dat jaar niet mee.",
+      "En Box 3 is voor al het overige vermogen. Spaargeld, beleggingen, een tweede woning, verhuurde panden, edelmetalen, in sommige gevallen crypto. Wat veel mensen niet beseffen: het gaat alleen om wat er op 1 januari van het belastingjaar op je naam staat. Dat is de peildatum. Wat er daarna gebeurt, zoals een bonus in maart of een grote uitgave in november, telt voor dat jaar niet mee.",
       "De meeste mensen komen pas echt met Box 3 in aanraking als ze iets opbouwen dat boven het heffingvrij vermogen uitkomt: €57.684 per persoon in 2025, €115.368 voor fiscale partners samen. Zit je eronder, dan merk je er weinig van."
     ]
   },
   "fictiveReturn": {
     "title": "Wat 'fictief rendement' eigenlijk inhoudt",
     "paragraphs": [
-      "Het bijzondere aan Box 3 — en de bron van alle juridische ellende — is dat de Belastingdienst niet kijkt naar wat je daadwerkelijk hebt verdiend. Ze gaan uit van een <strong>fictief rendement</strong>: een percentage dat je geacht wordt te behalen, ongeacht wat de markten hebben gedaan of hoeveel rente je bank heeft uitgekeerd.",
-      "Over dat fictieve rendement betaal je vervolgens 36% belasting. Niet over je vermogen zelf, maar over het fictief berekende rendement daarop. Dat onderscheid wordt vaak gemist in krantenkoppen, dus voor de duidelijkheid: heb je in 2025 €200.000 aan beleggingen, dan gaat de Belastingdienst ervan uit dat je 5,88% rendement hebt behaald — dus €11.760 — en daarover betaal je 36%, wat neerkomt op €4.234. Het is niet 5,88% van je vermogen aan belasting. Het is 36% van een fictief rendement.",
+      "Het bijzondere aan Box 3, en de bron van alle juridische ellende, is dat de Belastingdienst niet kijkt naar wat je daadwerkelijk hebt verdiend. Ze gaan uit van een <strong>fictief rendement</strong>: een percentage dat je geacht wordt te behalen, ongeacht wat de markten hebben gedaan of hoeveel rente je bank heeft uitgekeerd.",
+      "Over dat fictieve rendement betaal je vervolgens 36% belasting. Niet over je vermogen zelf, maar over het fictief berekende rendement daarop. Dat onderscheid wordt vaak gemist in krantenkoppen, dus voor de duidelijkheid: heb je in 2025 €200.000 aan beleggingen, dan gaat de Belastingdienst ervan uit dat je 5,88% rendement hebt behaald. Dat is €11.760, en daarover betaal je 36%, wat neerkomt op €4.234. Het is niet 5,88% van je vermogen aan belasting. Het is 36% van een fictief rendement.",
       "Wat is daarvoor de motivering? Vereenvoudiging. De Belastingdienst hoeft niet jaarlijks per belastingplichtige uit te zoeken wat de feitelijke koerswinst is op een aandelenportefeuille, of de werkelijke huurinkomsten van een tweede woning na onderhoudskosten. Eén landelijke aanname, klaar. Voor de schatkist is dat efficient. Voor jou als belastingplichtige is dat… afhankelijk van je situatie."
     ]
   },
@@ -59,11 +59,11 @@
   },
   "realWorldCases": {
     "title": "Waar het fictief écht botst met de werkelijkheid",
-    "intro": "Drie situaties die ik in mailwisselingen met gebruikers van deze tool ben tegengekomen. Geen anekdotes uit de krant — gewoon mensen die mij mailden omdat de aanslag niet voelde alsof die klopte.",
+    "intro": "Drie situaties die ik in mailwisselingen met gebruikers van deze tool ben tegengekomen. Geen verhalen uit de krant, gewoon mensen die mij mailden omdat de aanslag niet voelde alsof die klopte.",
     "cases": [
       {
         "label": "De spaarder in 2021",
-        "body": "Iemand had €400.000 op een Nederlandse spaarrekening staan, kreeg over heel 2021 ongeveer €120 aan rente uitgekeerd (een paar honderdsten van een procent), en werd belast over een fictief rendement van ongeveer 4% over diezelfde €400.000 — dus circa €16.000 fictief. Belasting daarover: ongeveer €5.000. Voor €120 rente. Dit is precies het soort situatie dat in december 2021 leidde tot het Kerstarrest van de Hoge Raad."
+        "body": "Iemand had €400.000 op een Nederlandse spaarrekening staan, kreeg over heel 2021 ongeveer €120 aan rente uitgekeerd (een paar honderdsten van een procent), en werd belast over een fictief rendement van ongeveer 4% over diezelfde €400.000. Dat is zo'n €16.000 aan fictief rendement. Belasting daarover: ongeveer €5.000. Voor €120 rente. Dit is precies het soort situatie dat in december 2021 leidde tot het Kerstarrest van de Hoge Raad."
       },
       {
         "label": "De belegger in 2022",
@@ -71,29 +71,29 @@
       },
       {
         "label": "De vastgoed-eigenaar in 2023",
-        "body": "WOZ-waarde van een verhuurde studio gestegen van €240.000 naar €295.000. Geen huurverhoging mogelijk vanwege puntenstelsel, wel een lekkende dakgoot die €4.200 kostte aan reparatie. Onder Box 3 telt geen van die werkelijke kosten mee — het fictief rendement geldt over de WOZ-waarde. Belasting steeg evenredig. Het 'rendement' werd belast, het werkelijke verlies kreeg geen aftrek."
+        "body": "WOZ-waarde van een verhuurde studio gestegen van €240.000 naar €295.000. Geen huurverhoging mogelijk vanwege puntenstelsel, wel een lekkende dakgoot die €4.200 kostte aan reparatie. Onder Box 3 telt geen van die werkelijke kosten mee. Het fictief rendement geldt over de WOZ-waarde. Belasting steeg evenredig. Het 'rendement' werd belast, het werkelijke verlies kreeg geen aftrek."
       }
     ],
-    "afterCases": "Het zijn die scheve uitkomsten die de Hoge Raad in 2021 — en sindsdien meerdere keren — hebben doen oordelen dat het oude systeem in strijd was met het eigendomsrecht uit het EVRM."
+    "afterCases": "Het zijn die scheve uitkomsten die de Hoge Raad in 2021, en daarna nog een paar keer, hebben doen oordelen dat het oude systeem in strijd was met het eigendomsrecht uit het EVRM."
   },
   "personalNote": {
     "title": "Een kleine zijstap",
     "paragraphs": [
-      "Toen ik dit voor het eerst tegenkwam, dacht ik dat 'forfaitair' Frans was. Het is gewoon: een aanname die de fiscus voor jou doet. Dat woord op zich is al een teken van hoe verstoffigd dit deel van de belastingwet aanvoelt — woorden als 'forfait', 'rendementsgrondslag', 'overbruggingsstelsel'. Niet bepaald de taal van een gemiddelde keukentafelgesprek.",
-      "Wat ik me sindsdien heb laten leren: 'forfait' komt uit het Frans, vandaar — een vast bedrag. Door de eeuwen heen overgenomen in juridisch Nederlands. En het hele Box 3-systeem leunt op zo'n forfait, dat door wetgevers wordt vastgesteld in plaats van door jouw werkelijke bankafschriften. Dat klinkt vreemd. Op een rare manier klopt het wel met hoe veel Nederlandse instituties werken: liever een algemene regel die voor 95% van de gevallen redelijk uitpakt, dan een precieze maatwerkberekening die niemand begrijpt."
+      "Toen ik dit voor het eerst tegenkwam, dacht ik dat 'forfaitair' Frans was. Het is gewoon: een aanname die de fiscus voor jou doet. Dat woord op zich is al een teken van hoe verstoffigd dit deel van de belastingwet aanvoelt. Denk aan woorden als 'forfait', 'rendementsgrondslag' en 'overbruggingsstelsel'. Niet bepaald de taal van een gemiddelde keukentafelgesprek.",
+      "Wat ik me sindsdien heb laten leren: 'forfait' komt inderdaad uit het Frans en betekent een vast bedrag. Door de eeuwen heen overgenomen in juridisch Nederlands. En het hele Box 3-systeem leunt op zo'n forfait, dat door wetgevers wordt vastgesteld in plaats van door jouw werkelijke bankafschriften. Dat klinkt vreemd. Op een rare manier klopt het wel met hoe veel Nederlandse instituties werken: liever een algemene regel die voor 95% van de gevallen redelijk uitpakt, dan een precieze maatwerkberekening die niemand begrijpt."
     ]
   },
   "courtCases": {
     "title": "Het Kerstarrest, en alles wat daarna kwam",
     "paragraphs": [
-      "Op 24 december 2021 — twee dagen voor kerst, vandaar de naam — oordeelde de Hoge Raad dat het toenmalige Box 3-stelsel in strijd was met het eigendomsrecht (artikel 1 Eerste Protocol EVRM) en met het discriminatieverbod. De zaak ging om belastingjaar 2017–2018, waarin het forfaitaire rendement uitging van een 'gemiddelde belegger' die ongeveer 4% rendement zou behalen — terwijl de rente op spaarrekeningen toen al jaren onder een procent zat. Voor mensen met voornamelijk spaargeld pakte dat structureel oneerlijk uit.",
+      "Op 24 december 2021, vlak voor kerst, oordeelde de Hoge Raad dat het toenmalige Box 3-stelsel in strijd was met het eigendomsrecht (artikel 1 Eerste Protocol EVRM) en met het discriminatieverbod. De zaak ging om belastingjaar 2017-2018, waarin het forfaitaire rendement uitging van een 'gemiddelde belegger' die ongeveer 4% rendement zou behalen. De rente op spaarrekeningen toen al jaren onder een procent zat. Voor mensen met vooral spaargeld pakte dat structureel oneerlijk uit.",
       "ECLI:NL:HR:2021:1963 voor wie het arrest zelf wil lezen. De Hoge Raad gaf niet alleen aan dat de wet niet klopte, maar bood ook 'rechtsherstel': belastingplichtigen die destijds bezwaar hadden gemaakt, hadden recht op herberekening over hun werkelijke rendement.",
-      "De crux: alleen wie op tijd bezwaar had gemaakt. Wie de aanslag had betaald zonder protest, viel aanvankelijk buiten de boot. Daar zijn vervolgens weer procedures over gevoerd (de zogenaamde 'niet-bezwaarmakers'). Lagere rechters oordeelden verschillend; de Hoge Raad oordeelde dat de uitspraak niet automatisch doorwerkt naar niet-bezwaarmakers, maar individuele procedures bleven mogelijk. Wie in de jaren 2017–2022 een aanzienlijk vermogen had en denkt te veel te hebben betaald: het is de moeite waard om dat met een belastingadviseur te bespreken.",
+      "De crux: alleen wie op tijd bezwaar had gemaakt. Wie de aanslag had betaald zonder protest, viel aanvankelijk buiten de boot. Daar zijn vervolgens weer procedures over gevoerd (de zogenaamde 'niet-bezwaarmakers'). Lagere rechters oordeelden verschillend; de Hoge Raad oordeelde dat de uitspraak niet automatisch doorwerkt naar niet-bezwaarmakers, maar individuele procedures bleven mogelijk. Wie in de jaren 2017-2022 een aanzienlijk vermogen had en denkt te veel te hebben betaald: het is de moeite waard om dat met een belastingadviseur te bespreken.",
       "Wat ik er zelf van vind, kort: het Kerstarrest was een correctie op een wet die te lang op één gemiddeld percentage leunde. De wetgever wist al jaren dat het scheef stond, maar koos voor eenvoud boven precisie. De rechter heeft uiteindelijk de prijs daarvan opgelegd."
     ]
   },
   "currentSystem": {
-    "title": "Het huidige overbruggingsstelsel — en wat er komt in 2029",
+    "title": "Het huidige overbruggingsstelsel en wat er in 2029 komt",
     "paragraphs": [
       "Op 15 december 2026 nam de Eerste Kamer de <strong>Wet werkelijk rendement box 3</strong> aan (<a href=\"https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent-500 hover:underline\">Eerste Kamer</a>). Het nieuwe stelsel gaat in op <strong>1 januari 2029</strong> (<a href=\"https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent-500 hover:underline\">Rijksoverheid</a>). In 2027 en 2028 blijft het overbruggingsstelsel gelden. In 2027 is het heffingvrij vermogen €60.280 per persoon en blijft het tarief 36% (<a href=\"https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent-500 hover:underline\">Belastingdienst</a>).",
       "Vanaf 2029 betaal je over wat je vermogen echt oplevert. De eerste €1.800 rendement per persoon is vrij. Daarboven betaal je 35,5%, en boven €60.000 rendement 38,5% (<a href=\"https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent-500 hover:underline\">Rijksoverheid</a>). Rente op schulden telt als negatief inkomen. Bij een verhuurde woning mag je onderhoudskosten aftrekken van de huur (<a href=\"https://zoek.officielebekendmakingen.nl/kst-36748-3.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent-500 hover:underline\">memorie van toelichting</a>).",
@@ -103,15 +103,15 @@
   },
   "sources": {
     "title": "Bronnen die ik gebruik",
-    "intro": "Voor wie het zelf wil controleren — geen muur van wetsteksten, alleen de pagina's waar ik het meest naar terugkeer.",
+    "intro": "Voor wie het zelf wil nalezen. Geen muur van wetsteksten, alleen de pagina's die ik zelf het vaakst open.",
     "items": [
-      { "label": "Belastingdienst — Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/" },
-      { "label": "Belastingdienst — berekening box 3-inkomen 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025" },
-      { "label": "Belastingdienst — berekening box 3-inkomen 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026" },
-      { "label": "Hoge Raad — Kerstarrest 24 december 2021 (ECLI:NL:HR:2021:1963)", "href": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1963" },
-      { "label": "Rijksoverheid — plannen werkelijk rendement box 3", "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3" },
-      { "label": "Eerste Kamer — Wet werkelijk rendement box 3 (36.748)", "href": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box" },
-      { "label": "Belastingdienst — Massaal bezwaar Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/massaal-bezwaar-box-3" }
+      { "label": "Belastingdienst, Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/" },
+      { "label": "Belastingdienst, berekening box 3-inkomen 2025", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025" },
+      { "label": "Belastingdienst, berekening box 3-inkomen 2026", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026" },
+      { "label": "Hoge Raad, Kerstarrest 24 december 2021 (ECLI:NL:HR:2021:1963)", "href": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1963" },
+      { "label": "Rijksoverheid, plannen werkelijk rendement box 3", "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3" },
+      { "label": "Eerste Kamer, Wet werkelijk rendement box 3 (36.748)", "href": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box" },
+      { "label": "Belastingdienst, massaal bezwaar Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/massaal-bezwaar-box-3" }
     ]
   },
   "cta": {
