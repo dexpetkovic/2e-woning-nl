@@ -117,8 +117,8 @@ const CookiePolicy: React.FC = () => {
                 <h2>{t('cookies.sections.contact.title')}</h2>
                 <p>{t('cookies.sections.contact.content')}</p>
                 <p>
-                  Email: <a href="mailto:hello@elands.studio" className="text-primary-600 hover:underline">
-                    hello@elands.studio
+                  Email: <a href="mailto:hello@elands-ai.com" className="text-primary-600 hover:underline">
+                    hello@elands-ai.com
                   </a>
                 </p>
               </section>

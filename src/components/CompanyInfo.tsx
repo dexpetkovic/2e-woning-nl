@@ -26,7 +26,7 @@ const CompanyInfo: React.FC = () => {
         {t('company.description')}
       </p>
       <Link
-        href="mailto:hello@elands.studio"
+        href="mailto:hello@elands-ai.com"
         className="inline-flex items-center gap-2 text-[13px] font-medium text-appleGray-900 hover:text-accent-500 transition-colors no-underline"
       >
         <svg xmlns="http://www.w3.org/2000/svg" className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">

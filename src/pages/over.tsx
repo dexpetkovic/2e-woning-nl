@@ -120,7 +120,7 @@ const Over: React.FC = () => {
                 {t('cta.uitleg')}
               </Link>
               <a
-                href="mailto:hello@elands.studio"
+                href="mailto:hello@elands-ai.com"
                 className="btn btn-outline inline-flex items-center gap-2 bg-transparent text-appleGray-50 border-appleGray-50/30 hover:bg-appleGray-50/10"
               >
                 {t('cta.contact')}
