@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Lower your Box 3 tax: what I actually do, and what I don't",
-    "description": "Six ways to lower your Dutch Box 3 tax — honestly ranked. With, per tip, what doesn't work. Fiscal partner allocation, peildatum, green investments, and more.",
+    "description": "Six ways to lower your Dutch Box 3 tax, honestly ranked. With, per tip, what doesn't work. Fiscal partner allocation, peildatum, green investments, and more.",
     "keywords": "reduce box 3 tax, box 3 tips, lower dutch wealth tax, fiscal partner box 3, green investments allowance, peildatum 1 january box 3"
   },
   "badge": "Practical tips",
   "hero": {
     "title": "How to lower your Box 3 tax",
-    "subtitle": "There's no magic trick. There are a handful of choices that really do make a difference — and a handful of common 'tips' that don't."
+    "subtitle": "There's no magic trick. There are a handful of choices that really make a difference. And a handful of common 'tips' that don't."
   },
   "byline": {
     "prefix": "Written by",
@@ -19,20 +19,20 @@
   "intro": {
     "title": "What I actually do, and what I don't",
     "paragraphs": [
-      "Start with a few uncomfortable truths. If your wealth exceeds the heffingvrij vermogen, you are going to owe Box 3 tax — full stop. What follows helps you reduce it; it doesn't make it vanish. Anyone selling you a 'trick' that erases all Box 3 is selling you something other than a trick.",
-      "Second point: I'm not a tax advisor. I'm someone who built a calculation model, who regularly compares it to the Belastingdienst's own rekenhulp, and reads a fair amount of irritated email in between. What follows is what I see come back as actually useful in those exchanges. For your specific situation it remains worthwhile to involve a professional — particularly when the amounts at stake make an hour of advice pay for itself."
+      "Start with a few uncomfortable truths. If your wealth exceeds the heffingvrij vermogen, you are going to owe Box 3 tax. Full stop. What follows helps you reduce it; it doesn't make it vanish. Anyone selling you a 'trick' that erases all Box 3 is selling you something other than a trick.",
+      "Second point: I'm not a tax advisor. I'm someone who built a calculation model, who regularly compares it to the Belastingdienst's own rekenhulp, and reads a fair amount of irritated email in between. What follows is what I see come back as actually useful in those exchanges. For your specific situation it remains worthwhile to talk to a professional. Especially when the amounts at stake make an hour of advice pay for itself."
     ]
   },
   "tips": [
     {
       "number": "01",
-      "title": "Split assets with your partner — but not on autopilot",
+      "title": "Split assets with your partner, but think it through",
       "body": [
-        "If you have a fiscal partner, you can divide Box 3 assets between you in whichever way is fiscally most favourable. You don't have to split 50/50. In most cases you move assets toward whichever partner has the lowest taxable income — or, more commonly relevant in practice, you make sure both partners' tax-free allowances are fully used.",
-        "The heffingvrij vermogen counts per person. Jointly you had €115,368 of exemption in 2025 instead of €57,684 (Belastingdienst, box 3 income calculation 2025). For most people who hit Box 3 at all, that already saves a few hundred euros a year — sometimes more.",
+        "If you have a fiscal partner, you can divide Box 3 assets between you in whichever way is fiscally most favourable. You don't have to split 50/50. In most cases you move assets toward whichever partner has the lowest taxable income. More often, in practice, you just make sure both partners' tax-free allowances are fully used.",
+        "The heffingvrij vermogen counts per person. Jointly you had €115,368 of exemption in 2025 instead of €57,684 (Belastingdienst, box 3 income calculation 2025). For most people who hit Box 3 at all, that already saves a few hundred euros a year. Sometimes more.",
         "Important: the split has to be declared in the return itself, not retrofitted afterwards. And the optimal split depends on your other income sources (Box 1, Box 2). A tool like this lets you simulate it; if you're hesitating between two versions with a noticeable difference, spending five minutes running both through the Belastingdienst rekenhulp before submitting is well spent."
       ],
-      "antiTip": "What you don't need to do: move money 'to your partner's name' via transfers around 1 January. For Box 3 it's the legal ownership that counts, not which account the money is parked in — and inter-partner gifts bring their own fiscal complications."
+      "antiTip": "What you don't need to do: move money 'to your partner's name' via transfers around 1 January. For Box 3 it's the legal ownership that counts, not which account the money is parked in. And gifts between partners bring their own fiscal complications."
     },
     {
       "number": "02",
@@ -40,37 +40,37 @@
       "body": [
         "Box 3 is calculated on what you own at 1 January of the tax year. What you buy in March or spend in November doesn't count for that year. That's not secret, but it's worth keeping in mind for large outflows and debt payments.",
         "An example that keeps showing up in my inbox: someone wants to pay a €40,000 renovation from the savings account in late December. If that can wait a few weeks, €40,000 moves into the next tax year rather than out of the current one. For someone comfortably above the heffingvrij vermogen, that's roughly €197 saved in 2025 (1.37% × €40,000 × 36%, using the Belastingdienst rate for 2025). Not life-changing, but if the expense is already planned, it's free money.",
-        "Same logic for debts above the threshold. Paying them down before 1 January reduces your wealth and your deductible debt. Whether that's net favourable depends on your full situation — sometimes yes, sometimes no."
+        "Same logic for debts above the threshold. Paying them down before 1 January reduces your wealth and your deductible debt. Whether that's net favourable depends on your full situation. Sometimes yes, sometimes no."
       ],
       "antiTip": "What you shouldn't do: 'park' assets in a foreign account on 31 December and bring them back on 2 January. Foreign assets count too. The peildatum is a statutory measurement point, not an administrative loophole."
     },
     {
       "number": "03",
-      "title": "Green investments — only if they suit you anyway",
+      "title": "Green investments, but only if they suit you anyway",
       "body": [
         "Green investments were exempt from Box 3 up to €26,312 per person in 2025 (€52,624 with a fiscal partner), and up to €26,715 per person in 2026 (Belastingdienst). In 2027 the exemption drops to €200 per person. Sounds attractive, and for the right person it is.",
-        "These are specifically funds that carry the Belastingdienst's 'groene belegging' designation. Not every fund that calls itself sustainable qualifies. Ask your bank or broker explicitly — or look up the official fund list on belastingdienst.nl before depositing.",
+        "These are specifically funds that carry the Belastingdienst's 'groene belegging' designation. Not every fund that calls itself sustainable qualifies. Ask your bank or broker, or look up the official fund list on belastingdienst.nl before depositing.",
         "More important than the exemption itself: these funds have their own risk and return profile, often with slightly lower nominal returns than a broad global index fund. For someone who wants to invest sustainably anyway it's a fine trade-off; for someone entering purely for the exemption, the math is less obvious."
       ],
-      "antiTip": "What you shouldn't do: dump €26,000 into a green fund on 28 December 'for the exemption'. The exemption is measured at peildatum, so administratively it works — but entry costs, spreads, and price movement between entry and exit usually make it a losing trade."
+      "antiTip": "What you shouldn't do: dump €26,000 into a green fund on 28 December 'for the exemption'. The exemption is measured at peildatum, so on paper it works. But entry costs, spreads, and price movement between entry and exit usually make it a losing trade."
     },
     {
       "number": "04",
       "title": "Read your pre-filled return with suspicion",
       "body": [
         "The Belastingdienst pre-fills a large share of your return based on data fed in by banks and valuation services. Very convenient. Not always correct.",
-        "What goes wrong regularly: a foreign broker submits incomplete reporting; a WOZ value isn't yet updated for 2025; a debt is reported but classified incorrectly; a green fund shows up as a regular investment. In each of those cases you end up paying slightly more than necessary — sometimes a few euros, sometimes a few hundred.",
+        "What goes wrong regularly: a foreign broker submits incomplete reporting; a WOZ value isn't yet updated for 2025; a debt is reported but classified incorrectly; a green fund shows up as a regular investment. In each of those cases you end up paying slightly more than necessary. Sometimes a few euros, sometimes a few hundred.",
         "What I'd suggest: compare the pre-filled outcome against your own estimate (from this tool, or your own spreadsheet). If it deviates by more than a few percent, something's off. Check every number against your own bank statements and valuation letters before submitting."
       ],
-      "antiTip": "What you shouldn't do: hit 'agree' blindly because it looks complicated. That's exactly where the system leans on your trust — and that's not advice, it's statistics. Spending two hours on this once a year surprisingly often returns something."
+      "antiTip": "What you shouldn't do: hit 'agree' blindly because it looks complicated. That's exactly where the system leans on your trust. That's not advice, it's statistics. Spending two hours on this once a year surprisingly often returns something."
     },
     {
       "number": "05",
-      "title": "Watch the case law — if you had that kind of wealth",
+      "title": "Watch the case law if you had that kind of wealth",
       "body": [
-        "There are still Box 3 procedures running, especially for the 2017–2022 years under the old system. Anyone who filed a timely objection at the time falls under the 'rechtsherstel' from the Kerstarrest (ECLI:NL:HR:2021:1963). Anyone who didn't object formally falls outside, but individual procedures are still being won.",
+        "There are still Box 3 procedures running, especially for the 2017-2022 years under the old system. Anyone who filed a timely objection at the time falls under the 'rechtsherstel' from the Kerstarrest (ECLI:NL:HR:2021:1963). Anyone who didn't object formally falls outside, but individual procedures are still being won.",
         "My practical check: did you in any of those years have substantial wealth above the heffingvrij vermogen, predominantly in savings or in a mix where your actual return was clearly lower than the applicable forfait? Then it's worth having it looked at by someone specialised. Not me, not a generic calculator.",
-        "Honestly: the years that were really skewed were 2018–2022. Those who delayed their filings, or only built up significant wealth later, often fall outside this category entirely. But checking costs little and the upside can be hundreds to thousands of euros."
+        "Honestly: the years that were really skewed were 2018-2022. Those who delayed their filings, or only built up significant wealth later, often fall outside this category entirely. But checking costs little and the upside can be hundreds to thousands of euros."
       ],
       "antiTip": "What you shouldn't do: start a procedure on your own. The procedural requirements are precise enough that DIY objections frequently founder on a formal ground. This is where specialised help is genuinely worth it."
     },
@@ -78,25 +78,25 @@
       "number": "06",
       "title": "File your return together, at the kitchen table",
       "body": [
-        "This is more practical than fiscal, but it saves money every year in the circles around me. People who file the return with a fiscal partner — literally together, both laptops open — often land on different numbers than people who submit individually.",
+        "This is more practical than fiscal, but it saves money every year in the circles around me. People who file the return with a fiscal partner, really together with both laptops open, often land on different numbers than people who submit individually.",
         "Reason: there are choices to make about the Box 3 split, hypotheekrenteaftrek, and (if there are children) potential toeslagen. Those choices interact. One partner can optimise everything individually and still land on a sub-optimal outcome because the other side of the optimisation only becomes visible when you look together.",
         "Concretely: block off two hours in March or April. Open both returns, walk through the Box 3 split, look at the preliminary calculation, redistribute two or three times if you have to. Annoying? A little. But it's the kind of annoying that returns a cup of coffee and somewhere between €50 and €500 in lower tax."
       ],
-      "antiTip": "What you shouldn't do: assume the lower-income partner 'always' takes the most wealth. That's often correct, but not always — particularly when there's already a wide gap in Box 1 income."
+      "antiTip": "What you shouldn't do: assume the lower-income partner 'always' takes the most wealth. That's often correct, but not always. Especially not when there's already a wide gap in Box 1 income."
     }
   ],
   "whatAdvisorDoes": {
     "title": "What a tax advisor can do that I can't",
     "paragraphs": [
       "An honest boundary, because I get this question often. What a good tax advisor can offer you, that a tool like this cannot:",
-      "Unpicking situations where multiple tax jurisdictions stack — for example wealth in Germany, an account in Switzerland, a second home in Spain. The interaction between tax treaties is fine-grained and changes year to year. My calculator tries to handle the most common cases cleanly; for genuinely complex constellations a human is indispensable.",
-      "Judging whether a Box 3 restoration procedure for 2017–2022 stands a chance in your specific case. That depends on the annual figures, the type of wealth, whether an objection was filed, and (increasingly) recent court rulings shifting the margins.",
+      "Unpicking situations where multiple tax jurisdictions stack. Think of wealth in Germany, an account in Switzerland, a second home in Spain. The interaction between tax treaties is fine-grained and changes year to year. My calculator tries to handle the most common cases cleanly; for genuinely complex constellations a human is indispensable.",
+      "Judging whether a Box 3 restoration procedure for 2017-2022 stands a chance in your specific case. That depends on the annual figures, the type of wealth, whether an objection was filed, and (increasingly) recent court rulings shifting the margins.",
       "Separating Box 2 and Box 3 wealth when you have your own BV with a rekening-courant relationship. That's a different kind of work from what's covered here.",
-      "For regular situations — savings, a few investments, possibly a second home or a mortgage — a tool like this is usually enough for a solid estimate. For non-standard situations: find someone."
+      "If your situation is ordinary, with savings, some investments and maybe a second home or a mortgage, a tool like this is usually enough for a solid estimate. For non-standard situations: find someone."
     ]
   },
   "disclaimerBold": "Let's be honest:",
-  "disclaimerText": " once your wealth exceeds the heffingvrij vermogen, you don't escape Box 3 tax. The tips above help you reduce it — not eliminate it. And for genuinely complex situations (large real estate holdings, multiple foreign-jurisdiction investment accounts, ongoing objection procedures) a tax advisor is worth it. I am not one.",
+  "disclaimerText": " once your wealth exceeds the heffingvrij vermogen, you don't escape Box 3 tax. The tips above help you reduce it, not eliminate it. And for genuinely complex situations (large real estate holdings, multiple foreign-jurisdiction investment accounts, ongoing objection procedures) a tax advisor is worth it. I am not one.",
   "cta": {
     "calculator": "Run your numbers",
     "uitleg": "Box 3 explained",

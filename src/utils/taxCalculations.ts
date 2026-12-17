@@ -150,7 +150,7 @@ function calculateWithRates(assets: Assets, hasFiscalPartner: boolean, rates: Ta
   // Formula: foreign property's share of voordeel × tax rate
   //   = (foreignProperties × investmentRate × shareInTaxBase) × TAX_PERCENTAGE
   // Using income proportion (not asset proportion) because bank savings and real estate
-  // have different rates — asset proportion would overstate the Dutch taxing share.
+  // have different rates. Asset proportion would overstate the Dutch taxing share.
   const foreignTreatyReturn = foreignTreatyProperties * rates.INVESTMENTS_RATE;
   const treatyReduction = foreignTreatyProperties > 0 && benefitFromSavingsAndInvestments > 0
     ? foreignTreatyReturn * shareInTaxBase * rates.TAX_PERCENTAGE

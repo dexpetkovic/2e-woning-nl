@@ -248,9 +248,8 @@ const Home = () => {
     });
   };
 
-  // Use a single JSON-LD object with @graph for multiple records — some
-  // SEO/validator extensions iterate top-level script content and fail on
-  // arrays where each entry has its own @context.
+  // Use a single JSON-LD object with @graph for multiple records. Some SEO validator
+  // extensions fail on a top-level array where each entry has its own @context.
   const faqItemsArr = Array.isArray(faqItems) ? faqItems : [];
   const structuredData = {
     "@context": "https://schema.org",

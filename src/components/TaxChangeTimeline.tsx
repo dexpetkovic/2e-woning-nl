@@ -68,7 +68,7 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
     },
     {
       key: 'transition',
-      years: '2027 – 2028',
+      years: '2027-2028',
       title: t('timeline.transition.title'),
       amount: taxTransition,
       difference: taxTransition - taxNow,

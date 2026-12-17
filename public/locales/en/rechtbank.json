@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Box 3 & the Courts — every ruling, in plain language",
+    "title": "Box 3 & the Courts: every ruling in plain language",
     "description": "The legal history of Dutch Box 3 wealth tax: from the Hoge Raad's Christmas ruling in 2021 to the new system in 2029. With ECLI references, backstories, and what it means for you.",
     "keywords": "box 3 courts, box 3 case law, kerstarrest dutch wealth tax, massaal bezwaar box 3, hoge raad box 3, new box 3 system 2029, non-objectors box 3"
   },
@@ -18,15 +18,15 @@
   },
   "context": {
     "title": "What's going on, in one paragraph",
-    "p1": "The Dutch Box 3 system calculated wealth tax for years on a <strong>fictief rendement</strong> basis, regardless of what you actually earned. The Hoge Raad ruled that this conflicted with the right to property (Article 1 First Protocol ECHR) and with the prohibition on discrimination. Since then there has been a bridging law in force, and a new system based on real returns is being developed. For people who paid too much under the old system, restoration arrangements exist — though not automatically for everyone.",
-    "p2": "What follows is a timeline. Not a summary lifted from a wetsgeschiedenis — just the chronology I needed myself to follow the procedures still running today. With ECLI references for anyone who wants to read the rulings firsthand."
+    "p1": "The Dutch Box 3 system calculated wealth tax for years on a <strong>fictief rendement</strong> basis, regardless of what you actually earned. The Hoge Raad ruled that this conflicted with the right to property (Article 1 First Protocol ECHR) and with the prohibition on discrimination. Since then there has been a bridging law in force, and a new system based on real returns is being developed. For people who paid too much under the old system, restoration arrangements exist. Not everyone gets them automatically, though.",
+    "p2": "What follows is a timeline. Not a summary lifted from a wetsgeschiedenis, just the chronology I needed myself to follow the procedures still running today. With ECLI references for anyone who wants to read the rulings firsthand."
   },
   "humanStory": {
     "title": "The case behind the Christmas ruling",
     "paragraphs": [
       "The Christmas ruling is colloquially about 'the whole Box 3 system'. But there was a concrete dispute underneath. A Dutch taxpayer with predominantly savings noticed in 2017 that his assessment assumed a fictief rendement of around 4%, while interest on his savings account was hovering near zero. He filed an objection. It was rejected. He appealed to the gerechtshof, then to cassation at the Hoge Raad. Four years of procedure.",
-      "On 24 December 2021 — two days before Christmas, hence the name that stuck — he won. The Hoge Raad ruled that the system, as applied to people in his situation, conflicted with the right to property under Article 1 First Protocol ECHR, and with the prohibition on discrimination. The ruling opened the door to rechtsherstel for everyone who had filed a timely objection.",
-      "What stays with me from reading the ruling: it wasn't a sudden judicial insight. The problems had been known for years, including by the legislator. What changed was that one taxpayer had the effort, money, and stamina to push it all the way through cassation. One person, over four years, for one principle — and millions of assessments revised in its wake."
+      "On 24 December 2021, just before Christmas, he won. That's where the name Christmas ruling comes from. The Hoge Raad ruled that the system, as applied to people in his situation, conflicted with the right to property under Article 1 First Protocol ECHR, and with the prohibition on discrimination. The ruling opened the door to rechtsherstel for everyone who had filed a timely objection.",
+      "What stays with me from reading the ruling: it wasn't a sudden judicial insight. The problems had been known for years, including by the legislator. What changed was that one taxpayer had the effort, money, and stamina to push it all the way through cassation. One person, over four years, for one principle. Millions of assessments were revised afterwards."
     ]
   },
   "timelineTitle": "Timeline of rulings and steps",
@@ -34,43 +34,43 @@
     {
       "year": "2021",
       "label": "Christmas ruling (Hoge Raad)",
-      "summary": "On 24 December 2021 the Hoge Raad ruled that the forfaitair Box 3 system conflicted with European law. The case concerned tax years 2017–2018, in which the fictief rendement assumed an 'average investor' earning around 4% — while savings interest had been below one percent for years. For taxpayers with predominantly savings, that worked out structurally unfair. The Hoge Raad ordered rechtsherstel: taxpayers who had filed a timely objection were entitled to a recalculation based on their actual return.",
+      "summary": "On 24 December 2021 the Hoge Raad ruled that the forfaitair Box 3 system conflicted with European law. The case concerned tax years 2017-2018, in which the fictief rendement assumed an 'average investor' earning around 4%. Savings interest had been below one percent for years. For taxpayers with predominantly savings, that worked out structurally unfair. The Hoge Raad ordered rechtsherstel: taxpayers who had filed a timely objection were entitled to a recalculation based on their actual return.",
       "impact": "hoog",
       "ecli": "ECLI:NL:HR:2021:1963",
       "href": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1963",
       "forYou": [
         "Did you file an objection in these years? Then you fall under rechtsherstel.",
-        "Didn't file an objection? It's more complex — see the 2024 ruling below."
+        "Didn't file an objection? It's more complicated. See the 2024 ruling below."
       ]
     },
     {
       "year": "2022",
       "label": "Mass objection process & first restoration round",
-      "summary": "The Belastingdienst accepted the ruling and set up a massaal-bezwaarproces. Millions of assessments were revised under that umbrella. For people enrolled in the mass objection, restoration came automatically — usually as a refund, sometimes as a reduction of an outstanding assessment. For those who had closed the years off without objecting, the first doubts crept in: what now?",
+      "summary": "The Belastingdienst accepted the ruling and set up a massaal-bezwaarproces. Millions of assessments were revised under that umbrella. For people enrolled in the mass objection, restoration came automatically, usually as a refund, sometimes as a reduction of an outstanding assessment. For those who had closed the years off without objecting, the first doubts crept in: what now?",
       "impact": "hoog",
       "ecli": null,
       "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/massaal-bezwaar-box-3",
       "forYou": [
-        "Were you in the mass objection? Check your tax overview — the restoration should be there.",
+        "Were you in the mass objection? Check your tax overview. The restoration should be there.",
         "Weren't you? Read on."
       ]
     },
     {
       "year": "2023",
       "label": "Bridging legislation in force",
-      "summary": "Because a fully new system would take years, the cabinet introduced an 'overbruggingswet' as of 1 January 2023. Box 3 is since then calculated per asset category: separate percentages for savings (lower), investments and real estate (higher), and debts (deductible above a threshold). Still a fictitious system — nobody looks at what you actually earned — but the outcomes sit closer to reality than under the old system. Some lawyers consider even this bridging system in conflict with the ECHR. Procedures are pending.",
+      "summary": "Because a fully new system would take years, the cabinet introduced an 'overbruggingswet' as of 1 January 2023. Box 3 is since then calculated per asset category: separate percentages for savings (lower), investments and real estate (higher), and debts (deductible above a threshold). It's still a fictitious system, because nobody looks at what you actually earned. Even so, the outcomes sit closer to reality than under the old system. Some lawyers consider even this bridging system in conflict with the ECHR. Procedures are pending.",
       "impact": "middel",
       "ecli": null,
       "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/",
       "forYou": [
-        "From 2023 onwards you calculate with the new categories — as this calculator does.",
+        "From 2023 onwards you calculate with the new categories, just like this calculator.",
         "Do you have predominantly savings and sit well above the heffingvrij vermogen? The current procedures may be relevant."
       ]
     },
     {
       "year": "2024",
       "label": "Hoge Raad: non-objectors get no automatic restoration",
-      "summary": "Throughout 2024 the Hoge Raad and lower courts issued multiple rulings on the position of 'niet-bezwaarmakers' — taxpayers who didn't object at the time but later believe they overpaid. The Hoge Raad held that the Kerstarrest does not extend automatically: there is no collective claim. Individual procedures remained possible, however, and some were won — especially in extreme cases where the gap between forfait and reality was very large.",
+      "summary": "Throughout 2024 the Hoge Raad and lower courts issued multiple rulings on the position of 'niet-bezwaarmakers'. These are taxpayers who didn't object at the time but later believe they overpaid. The Hoge Raad held that the Kerstarrest does not extend automatically: there is no collective claim. Individual procedures remained possible, however, and some were won. Mostly in extreme cases where the gap between forfait and reality was very large.",
       "impact": "middel",
       "ecli": null,
       "href": "https://uitspraken.rechtspraak.nl/",
@@ -82,12 +82,12 @@
     {
       "year": "2025",
       "label": "New Box 3 system in preparation",
-      "summary": "The cabinet announced that the new system — based on real, no longer fictitious returns — is definitively coming. The chosen form: <strong>aanwasbelasting</strong> as the base (annual taxation on the actual increase in value of wealth), with an exception for real estate and shares in startups. For those categories <strong>profit tax</strong> applies — settled at the moment of sale. The intended start date was then 1 January 2028. It is now 1 January 2029.",
+      "summary": "The cabinet announced that the new system is definitely coming. It taxes real returns instead of assumed ones. The chosen form: <strong>aanwasbelasting</strong> as the base (annual taxation on the actual increase in value of wealth), with an exception for real estate and shares in startups. For those categories <strong>profit tax</strong> applies, settled at the moment of sale. The intended start date was then 1 January 2028. It is now 1 January 2029.",
       "impact": "laag",
       "ecli": null,
       "href": "https://www.rijksoverheid.nl/onderwerpen/belasting-betalen/box-3",
       "forYou": [
-        "For now the bridging system stays in force — this calculator runs for 2024, 2025 and 2026.",
+        "For now the bridging system stays in force. This calculator runs for 2024, 2025 and 2026.",
         "If you hold illiquid wealth (real estate, startup shares): prepare for the distinction between aanwasbelasting and profit tax."
       ]
     },
@@ -113,9 +113,9 @@
   "myView": {
     "title": "My own take, briefly",
     "paragraphs": [
-      "The Christmas ruling was a correction to a law that leaned too long on a single average percentage. The legislator had known for years it was tilted, but chose simplicity over precision. The court eventually presented the bill — and that bill is one we as taxpayers are still paying off, through restoration programmes that drag on for years.",
-      "The new system from 2029 sounds fairer. Real returns instead of an assumption. But 'real' isn't easy to establish for a large part of wealth — particularly real estate and illiquid holdings. I suspect the first years under the new system will also yield procedures, but over a different kind of question: not whether the system is fundamentally right, but whether the valuation methods for specific assets are reasonable. I'm not a lawyer; this is a hunch, not a prediction.",
-      "What I do know: for anyone with substantial wealth in 2017–2022 under the old system — especially savings — it remains worth talking to a specialist about whether anything can still be recovered. Not via this calculator, but via someone with procedural expertise."
+      "The Christmas ruling was a correction to a law that leaned too long on a single average percentage. The legislator had known for years it was tilted, but chose simplicity over precision. The court eventually presented the bill. That bill is one we as taxpayers are still paying off, through restoration programmes that drag on for years.",
+      "The new system from 2029 sounds fairer. Real returns instead of an assumption. But 'real' isn't easy to establish for a large part of wealth. Especially real estate and illiquid holdings. I suspect the first years under the new system will also yield procedures, but over a different kind of question: not whether the system is fundamentally right, but whether the valuation methods for specific assets are reasonable. I'm not a lawyer; this is a hunch, not a prediction.",
+      "What I do know: for anyone with substantial wealth in 2017-2022 under the old system, especially in savings, it remains worth talking to a specialist about whether anything can still be recovered. Not via this calculator, but via someone with procedural expertise."
     ]
   },
   "whatYouCanDo": {
@@ -123,15 +123,15 @@
     "items": [
       {
         "title": "Check your old assessments",
-        "body": "Look in MijnBelastingdienst whether you filed timely objections for 2017–2022. Taxpayers who were part of the massaal-bezwaarproces are entitled to recalculation — sometimes already processed, sometimes not."
+        "body": "Look in MijnBelastingdienst whether you filed timely objections for 2017-2022. Taxpayers who were part of the massaal-bezwaarproces are entitled to recalculation. Sometimes that's already processed, sometimes not."
       },
       {
         "title": "Recalculate your actual tax",
-        "body": "Use the calculator above to see what you pay under the current bridging system, for 2024, 2025 or 2026. Compare that with your received assessment — a large gap is a red flag."
+        "body": "Use the calculator above to see what you pay under the current bridging system, for 2024, 2025 or 2026. Compare that with the assessment you received. If there's a large gap, find out why."
       },
       {
         "title": "Consult a tax advisor",
-        "body": "For non-standard situations — international wealth, BV constructions, large gaps between forfait and reality — a specialist is worth it. The legal reality is still shifting every few months."
+        "body": "If your situation is unusual, such as wealth abroad, a BV structure or a large gap between forfait and reality, a specialist is worth it. The legal reality is still shifting every few months."
       }
     ]
   },

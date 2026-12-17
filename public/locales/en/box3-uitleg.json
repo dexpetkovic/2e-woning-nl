@@ -21,25 +21,25 @@
     "paragraphs": [
       "Before I go anywhere near definitions, a worked example. Suppose it's May 2026, you're filing your 2025 return, and your assets on 1 January 2025 were as follows. €150,000 in a savings account at a major Dutch bank (not one of those promo-rate places at 4%). €60,000 in investments via DEGIRO or similar. One second home in Zeeland, WOZ value €280,000. And €200,000 of mortgage debt on that property. No fiscal partner, for simplicity.",
       "What is the Belastingdienst going to say you 'earned' in 2025?",
-      "For savings, the 2025 fictief rendement is 1.37%. €150,000 × 1.37% = €2,055. For investments and real estate it's 5.88% — so €60,000 × 5.88% = €3,528 for the shares, and €280,000 × 5.88% = €16,464 for the Zeeland property. For debts it's 2.70%, but only above the €3,800 threshold: deductible amount is €196,200, and 2.70% of that is €5,297 (source: <a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025' target='_blank' rel='noopener noreferrer' class='text-accent-500 hover:underline'>Belastingdienst</a>).",
-      "Sum: €2,055 + €3,528 + €16,464 − €5,297 = €16,750 in fictief rendement. From that you then subtract a pro-rata share of the heffingvrij vermogen (the tax-free allowance — that's the awkward step), and what's left is taxed at 36%. For this example you end up at about €4,846 in Box 3 tax. Whether you actually earned €16,750 is, for tax year 2025, irrelevant. That changes from 2029 onwards — more on that at the bottom of this page.",
+      "For savings, the 2025 fictief rendement is 1.37%. €150,000 × 1.37% = €2,055. For investments and real estate it's 5.88%. That gives €60,000 × 5.88% = €3,528 for the shares, and €280,000 × 5.88% = €16,464 for the Zeeland property. For debts it's 2.70%, but only above the €3,800 threshold: deductible amount is €196,200, and 2.70% of that is €5,297 (source: <a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025' target='_blank' rel='noopener noreferrer' class='text-accent-500 hover:underline'>Belastingdienst</a>).",
+      "Sum: €2,055 + €3,528 + €16,464 − €5,297 = €16,750 in fictief rendement. From that you then subtract a pro-rata share of the heffingvrij vermogen (the tax-free allowance, which is the awkward step), and what's left is taxed at 36%. For this example you end up at about €4,846 in Box 3 tax. Whether you actually earned €16,750 is, for tax year 2025, irrelevant. That changes from 2029. There's more on that at the bottom of this page.",
       "Keep this example in the back of your head as you read on. Things are easier to explain when you have a specific number to point at."
     ]
   },
   "threeBoxes": {
     "title": "Three boxes, one system",
     "paragraphs": [
-      "Dutch income tax is split into three boxes. Box 1 covers income from work and your primary residence — that's the largest part of most people's return: salary, mortgage interest deduction, that sort of thing.",
+      "Dutch income tax is split into three boxes. Box 1 covers income from work and your primary residence. For most people that's the largest part of the return: salary, mortgage interest deduction, that sort of thing.",
       "Box 2 is for people with a substantial interest (5% or more) in a private company (BV). Lots of entrepreneurs and dga's live there; most employees don't.",
-      "And Box 3 covers everything else: savings, investments, second homes, rented-out properties, precious metals, in some cases crypto. What many people don't realise: only what's on your name on 1 January of the tax year counts. That's the peildatum. A bonus in March, a big expense in November — irrelevant for that year.",
+      "And Box 3 covers everything else: savings, investments, second homes, rented-out properties, precious metals, in some cases crypto. What many people don't realise: only what's on your name on 1 January of the tax year counts. That's the peildatum. A bonus in March or a big expense in November doesn't count for that year.",
       "Most people only really run into Box 3 once they build up something above the heffingvrij vermogen: €57,684 per person in 2025, €115,368 jointly for fiscal partners. Below that, you barely notice it."
     ]
   },
   "fictiveReturn": {
     "title": "What 'fictief rendement' actually means",
     "paragraphs": [
-      "The peculiar thing about Box 3 — and the source of all the legal trouble — is that the Belastingdienst doesn't look at what you actually earned. They start from a <strong>fictief rendement</strong>: a percentage you're presumed to have made, regardless of what the markets did or how much interest the bank paid you.",
-      "On that fictief rendement, you then pay 36% tax. Not on your wealth itself, but on the fictitiously-calculated return on it. That distinction often gets lost in news headlines, so for clarity: if you had €200,000 in investments in 2025, the Belastingdienst assumes you made 5.88% return — so €11,760 — and you pay 36% of that, which is €4,234. It's not 5.88% tax on your wealth. It's 36% of a fictitious return.",
+      "The odd thing about Box 3, and the source of all the legal trouble, is that the Belastingdienst doesn't look at what you actually earned. They start from a <strong>fictief rendement</strong>: a percentage you're presumed to have made, regardless of what the markets did or how much interest the bank paid you.",
+      "On that fictief rendement, you then pay 36% tax. Not on your wealth itself, but on the fictitiously-calculated return on it. That distinction often gets lost in news headlines, so for clarity: if you had €200,000 in investments in 2025, the Belastingdienst assumes you made a 5.88% return. That's €11,760, and you pay 36% of that, which is €4,234. It's not 5.88% tax on your wealth. It's 36% of a fictitious return.",
       "Why this approach? Simplicity. The Belastingdienst doesn't have to verify, per taxpayer per year, the actual capital gain on a share portfolio or the actual rental income on a property net of maintenance costs. One national assumption, done. Efficient for the treasury. For you as a taxpayer, results may vary."
     ]
   },
@@ -59,11 +59,11 @@
   },
   "realWorldCases": {
     "title": "Where the fictief really collides with reality",
-    "intro": "Three situations I've come across in mail exchanges with users of this tool. Not anecdotes from a newspaper — just people who emailed me because their assessment didn't feel right.",
+    "intro": "Three situations I've come across in mail exchanges with users of this tool. Not stories from a newspaper, just people who emailed me because their assessment didn't feel right.",
     "cases": [
       {
         "label": "The saver in 2021",
-        "body": "Someone with €400,000 in a Dutch savings account received maybe €120 of interest across all of 2021 (a few hundredths of a percent), and was taxed on a fictief rendement of roughly 4% over those same €400,000 — so around €16,000 fictitious. Tax: approximately €5,000. For €120 of actual interest. This is exactly the kind of mismatch that led to the Kerstarrest in December 2021."
+        "body": "Someone with €400,000 in a Dutch savings account received maybe €120 of interest across all of 2021 (a few hundredths of a percent), and was taxed on a fictief rendement of roughly 4% over that same €400,000. That's about €16,000 of assumed return. Tax: approximately €5,000. For €120 of actual interest. This is exactly the kind of mismatch that led to the Kerstarrest in December 2021."
       },
       {
         "label": "The investor in 2022",
@@ -71,29 +71,29 @@
       },
       {
         "label": "The property owner in 2023",
-        "body": "WOZ value of a rented studio rose from €240,000 to €295,000. No rent increase possible because of the points system. A leaking roof gutter, however, cost €4,200 to repair. Under Box 3 none of those real costs counts — the fictief rendement applies to the WOZ value. Tax went up proportionally. The 'return' was taxed; the real loss got no deduction."
+        "body": "WOZ value of a rented studio rose from €240,000 to €295,000. No rent increase possible because of the points system. A leaking roof gutter, however, cost €4,200 to repair. Under Box 3 none of those real costs count. The fictief rendement applies to the WOZ value. Tax went up proportionally. The 'return' was taxed; the real loss got no deduction."
       }
     ],
-    "afterCases": "These uneven outcomes are exactly what led the Hoge Raad — in 2021 and several times since — to rule that the old system conflicted with the right to property under the ECHR."
+    "afterCases": "These uneven outcomes are exactly what led the Hoge Raad, in 2021 and several times since, to rule that the old system conflicted with the right to property under the ECHR."
   },
   "personalNote": {
     "title": "A small detour",
     "paragraphs": [
-      "When I first ran into this, I thought 'forfaitair' was French. It just means: an assumption the tax authority makes on your behalf. That word alone is a signal of how dusty this corner of Dutch tax law feels — 'forfait', 'rendementsgrondslag', 'overbruggingsstelsel'. Not exactly kitchen-table language.",
-      "What I've since been taught: 'forfait' does in fact come from French, hence — a fixed amount. Adopted into Dutch legal language over the centuries. And the entire Box 3 system leans on such a forfait, set by legislators rather than read off your actual bank statements. Strange-sounding. In a way it fits how many Dutch institutions work: prefer a general rule that lands fairly for 95% of cases, over precise tailored math that nobody understands."
+      "When I first ran into this, I thought 'forfaitair' was French. It just means: an assumption the tax authority makes on your behalf. That word alone is a signal of how dusty this corner of Dutch tax law feels. Think of 'forfait', 'rendementsgrondslag' and 'overbruggingsstelsel'. Not exactly kitchen-table language.",
+      "What I've since been taught: 'forfait' does come from French, and it means a fixed amount. Adopted into Dutch legal language over the centuries. And the entire Box 3 system leans on such a forfait, set by legislators rather than read off your actual bank statements. Strange-sounding. In a way it fits how many Dutch institutions work: prefer a general rule that lands fairly for 95% of cases, over precise tailored math that nobody understands."
     ]
   },
   "courtCases": {
     "title": "The Christmas ruling, and everything that followed",
     "paragraphs": [
-      "On 24 December 2021 — two days before Christmas, hence the name — the Hoge Raad ruled that the then-current Box 3 system conflicted with the right to property (Article 1 First Protocol ECHR) and with the prohibition on discrimination. The case concerned tax years 2017–2018, where the forfaitair rendement assumed an 'average investor' earning around 4% — while savings rates had been below 1% for years. For people with predominantly savings, the system worked out structurally unfairly.",
-      "ECLI:NL:HR:2021:1963 if you want to read the ruling itself. The Hoge Raad didn't only say the law was wrong; it also ordered 'rechtsherstel' — taxpayers who had filed an objection at the time were entitled to a recalculation based on their actual return.",
-      "The catch: only those who had filed in time. People who had paid the assessment without protest initially fell outside the scope. That triggered a whole second wave of cases — the 'niet-bezwaarmakers'. Lower courts ruled inconsistently; the Hoge Raad later held that the ruling does not automatically extend to non-objectors, but individual procedures remained possible. If you had substantial wealth in 2017–2022 and suspect you paid too much, it's worth a conversation with a tax advisor.",
+      "On 24 December 2021, just before Christmas, the Hoge Raad ruled that the then-current Box 3 system conflicted with the right to property (Article 1 First Protocol ECHR) and with the prohibition on discrimination. The case concerned tax years 2017-2018, where the forfaitair rendement assumed an 'average investor' earning around 4%. Savings rates had been below 1% for years. For people with predominantly savings, the system worked out structurally unfairly.",
+      "ECLI:NL:HR:2021:1963 if you want to read the ruling itself. The Hoge Raad didn't only say the law was wrong; it also ordered 'rechtsherstel'. Taxpayers who had filed an objection at the time were entitled to a recalculation based on their actual return.",
+      "The catch: only those who had filed in time. People who had paid the assessment without protest initially fell outside the scope. That triggered a second wave of cases, from the 'niet-bezwaarmakers'. Lower courts ruled inconsistently; the Hoge Raad later held that the ruling does not automatically extend to non-objectors, but individual procedures remained possible. If you had substantial wealth in 2017-2022 and suspect you paid too much, it's worth a conversation with a tax advisor.",
       "My own take, briefly: the Kerstarrest was a correction to a law that leaned too long on a single average percentage. The legislator had known for years it was tilted, but chose simplicity over precision. The court eventually presented the bill."
     ]
   },
   "currentSystem": {
-    "title": "The bridging system today — and what's coming in 2029",
+    "title": "The bridging system today and what's coming in 2029",
     "paragraphs": [
       "On 15 December 2026 the Dutch Senate passed the <strong>Actual Return Box 3 Act</strong> (<a href=\"https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent-500 hover:underline\">Senate</a>). The new system starts on <strong>1 January 2029</strong> (<a href=\"https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent-500 hover:underline\">Government</a>). In 2027 and 2028 the bridging system stays in place. In 2027 the tax-free allowance is €60,280 per person and the rate stays at 36% (<a href=\"https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent-500 hover:underline\">Belastingdienst</a>).",
       "From 2029 you pay tax on what your wealth actually earns. The first €1,800 of return per person is tax-free. Above that you pay 35.5%, and 38.5% on return above €60,000 (<a href=\"https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent-500 hover:underline\">Government</a>). Interest on debts counts as negative income. For a rented home you may deduct maintenance costs from the rent (<a href=\"https://zoek.officielebekendmakingen.nl/kst-36748-3.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent-500 hover:underline\">explanatory memorandum</a>).",
@@ -103,15 +103,15 @@
   },
   "sources": {
     "title": "Sources I use",
-    "intro": "For anyone who wants to double-check — not a wall of legislation, just the pages I keep returning to.",
+    "intro": "For anyone who wants to check for themselves. Not a wall of legislation, just the pages I open most.",
     "items": [
-      { "label": "Belastingdienst — Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/" },
-      { "label": "Belastingdienst — box 3 income calculation 2025 (Dutch)", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025" },
-      { "label": "Belastingdienst — box 3 income calculation 2026 (Dutch)", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026" },
-      { "label": "Hoge Raad — Christmas ruling 24 December 2021 (ECLI:NL:HR:2021:1963)", "href": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1963" },
-      { "label": "Rijksoverheid — plans for actual-return box 3", "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3" },
-      { "label": "Dutch Senate — Actual Return Box 3 Act (36.748)", "href": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box" },
-      { "label": "Belastingdienst — Massaal bezwaar Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/massaal-bezwaar-box-3" }
+      { "label": "Belastingdienst, Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/" },
+      { "label": "Belastingdienst, box 3 income calculation 2025 (Dutch)", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2025" },
+      { "label": "Belastingdienst, box 3 income calculation 2026 (Dutch)", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026" },
+      { "label": "Hoge Raad, Christmas ruling 24 December 2021 (ECLI:NL:HR:2021:1963)", "href": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1963" },
+      { "label": "Rijksoverheid, plans for actual-return box 3", "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3" },
+      { "label": "Dutch Senate, Actual Return Box 3 Act (36.748)", "href": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box" },
+      { "label": "Belastingdienst, mass objection Box 3", "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/massaal-bezwaar-box-3" }
     ]
   },
   "cta": {
