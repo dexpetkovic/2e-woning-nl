@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'next-i18next';
+import SourceChip from '@/components/SourceChip';
 import {
   Assets,
   NEW_SYSTEM_RULES,
@@ -21,7 +22,7 @@ interface TaxChangeTimelineProps {
 const REALISED_RETURN_MIN_PERCENT = 0;
 const REALISED_RETURN_MAX_PERCENT = 12;
 
-// Each fact in the timeline cites one or more of these sources; the list renders numbered in first-use order.
+// Each fact in the timeline cites one or more of these sources. The list under the cards shows them in first-use order.
 const SOURCE_URL_BY_ID = {
   belastingdienst2026: 'https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026',
   belastingdienst2027: 'https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027',
@@ -113,7 +114,6 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
   phases.forEach((phase) => phase.points.forEach((point) => point.sourceIds.forEach((sourceId) => {
     if (!citedSourceIds.includes(sourceId)) citedSourceIds.push(sourceId);
   })));
-  const citationNumber = (sourceId: SourceId) => citedSourceIds.indexOf(sourceId) + 1;
 
   const realisedReturnFillPercent =
     ((realisedInvestmentReturnPercent - REALISED_RETURN_MIN_PERCENT) / (REALISED_RETURN_MAX_PERCENT - REALISED_RETURN_MIN_PERCENT)) * 100;
@@ -155,18 +155,13 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
                   <span aria-hidden className="text-appleGray-400">·</span>
                   <span>
                     {point.text}
-                    <span className="whitespace-nowrap">
-                    {point.sourceIds.map((sourceId) => (
-                      <a
-                        key={sourceId}
-                        href={`#timeline-source-${sourceId}`}
-                        aria-label={t('timeline.sourceNumber', { number: citationNumber(sourceId) })}
-                        className="ml-0.5 align-super text-[11px] text-accent-500 hover:underline tabular-nums"
-                      >
-                        [{citationNumber(sourceId)}]
-                      </a>
-                    ))}
-                    </span>
+                    <SourceChip
+                      sources={point.sourceIds.map((sourceId) => ({
+                        label: t(`timeline.sourceLabels.${sourceId}`),
+                        title: t(`timeline.sources.${sourceId}`),
+                        href: SOURCE_URL_BY_ID[sourceId],
+                      }))}
+                    />
                   </span>
                 </li>
               ))}
@@ -198,11 +193,11 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
         ))}
       </ol>
 
-      <div className="mt-8 grid md:grid-cols-2 gap-8 text-[13px] text-appleGray-500 leading-relaxed">
+      <div className="mt-10 grid md:grid-cols-2 gap-10 text-[15px] text-appleGray-600 leading-relaxed">
         <div>
-          <h3 className="text-[15px] font-semibold text-appleGray-900 mb-2">{t('timeline.assumptionsTitle')}</h3>
-          <p className="mb-2">{t('timeline.assumptionsIntro')}</p>
-          <ul className="list-disc pl-5 space-y-1">
+          <h3 className="text-[19px] font-semibold text-appleGray-900 mb-3">{t('timeline.assumptionsTitle')}</h3>
+          <p className="mb-3">{t('timeline.assumptionsIntro')}</p>
+          <ul className="list-disc pl-5 space-y-2">
             {ASSUMPTION_KEYS.map((assumptionKey) => (
               <li key={assumptionKey}>
                 {t(`timeline.assumptions.${assumptionKey}`, {
@@ -216,16 +211,17 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
           </ul>
         </div>
         <div>
-          <h3 className="text-[15px] font-semibold text-appleGray-900 mb-2">{t('timeline.sourcesTitle')}</h3>
-          <ol className="list-decimal pl-5 space-y-1">
+          <h3 className="text-[19px] font-semibold text-appleGray-900 mb-3">{t('timeline.sourcesTitle')}</h3>
+          <ul className="space-y-3">
             {citedSourceIds.map((sourceId) => (
-              <li key={sourceId} id={`timeline-source-${sourceId}`}>
-                <a href={SOURCE_URL_BY_ID[sourceId]} target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">
-                  {t(`timeline.sources.${sourceId}`)}
+              <li key={sourceId}>
+                <a href={SOURCE_URL_BY_ID[sourceId]} target="_blank" rel="noopener noreferrer" className="group block">
+                  <span className="block font-semibold text-appleGray-900 group-hover:text-accent-500">{t(`timeline.sourceLabels.${sourceId}`)}</span>
+                  <span className="block text-appleGray-600">{t(`timeline.sources.${sourceId}`)}</span>
                 </a>
               </li>
             ))}
-          </ol>
+          </ul>
         </div>
       </div>
     </div>

@@ -61,6 +61,15 @@ module.exports = {
         lg: '0 8px 30px rgba(0,0,0,0.08)',
         card: '0 4px 24px rgba(0,0,0,0.06)',
       },
+      keyframes: {
+        'source-popover': {
+          from: { opacity: '0', transform: 'scale(0.96)' },
+          to: { opacity: '1', transform: 'scale(1)' },
+        },
+      },
+      animation: {
+        'source-popover': 'source-popover 160ms cubic-bezier(0.2, 0.8, 0.2, 1)',
+      },
       backdropBlur: {
         xs: '4px',
         sm: '8px',

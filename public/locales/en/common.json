@@ -264,7 +264,6 @@
   },
   "faq": {
     "title": "Frequently asked questions about Box 3",
-    "sourcesLabel": "Sources:",
     "items": [
       {
         "q": "Does my primary home count for Box 3?",
@@ -343,7 +342,6 @@
     "moreThanNow": "{{amount}} more than now",
     "lessThanNow": "{{amount}} less than now",
     "asideLabel": "Estimate per year from {{year}}",
-    "sourceNumber": "Source {{number}}",
     "now": {
       "title": "Current system",
       "point1": "You pay 36% on a deemed return per type of asset.",
@@ -379,6 +377,15 @@
       "notModelled": "The calculator leaves out indexation after 2027, maintenance costs for own use, and loss offsetting."
     },
     "sourcesTitle": "Sources",
+    "sourceLabels": {
+      "belastingdienst2026": "Belastingdienst 2026",
+      "belastingdienst2027": "Belastingdienst 2027",
+      "senateVote": "Dutch Senate",
+      "rijksoverheidPlans": "Dutch government",
+      "explanatoryMemorandum": "Explanatory memorandum",
+      "capitalGainsAmendment": "Dutch Senate, amendment",
+      "vastgoedInsider": "Vastgoed Insider"
+    },
     "sources": {
       "belastingdienst2026": "Belastingdienst, box 3 income calculation 2026 (Dutch)",
       "belastingdienst2027": "Belastingdienst, box 3 income calculation 2027 (Dutch)",
@@ -393,7 +400,7 @@
     "heroTitle": "What do you pay in Box 3?",
     "heroSubtitle": "Slide in what you own and see your tax instantly. Free, anonymous, and everything stays in your browser.",
     "editExact": "Type an exact amount for {{label}}",
-    "moreOptions": "More options",
+    "groupOtherAssetsAndDebts": "Other assets and debts",
     "greenInvestmentsHint": "Exempt up to €{{amount}}",
     "estimatedTax": "Estimated Box 3 tax {{year}}",
     "perYear": "Per year",
@@ -408,5 +415,8 @@
     "partnerHint": "Tax-free allowance €{{allowance}} and debt threshold €{{debtThreshold}}",
     "groupSavingsAndInvestments": "Savings and investments",
     "showCalculationShort": "Details"
+  },
+  "citation": {
+    "popoverTitle": "Sources"
   }
 }

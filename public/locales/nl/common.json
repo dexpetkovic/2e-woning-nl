@@ -264,7 +264,6 @@
   },
   "faq": {
     "title": "Veelgestelde vragen over Box 3",
-    "sourcesLabel": "Bronnen:",
     "items": [
       {
         "q": "Telt mijn eigen woning mee voor Box 3?",
@@ -343,7 +342,6 @@
     "moreThanNow": "{{amount}} meer dan nu",
     "lessThanNow": "{{amount}} minder dan nu",
     "asideLabel": "Schatting per jaar vanaf {{year}}",
-    "sourceNumber": "Bron {{number}}",
     "now": {
       "title": "Huidig stelsel",
       "point1": "Je betaalt 36% over een fictief rendement per soort vermogen.",
@@ -379,6 +377,15 @@
       "notModelled": "De calculator rekent niet met indexatie na 2027, onderhoudskosten bij eigen gebruik of verliesverrekening."
     },
     "sourcesTitle": "Bronnen",
+    "sourceLabels": {
+      "belastingdienst2026": "Belastingdienst 2026",
+      "belastingdienst2027": "Belastingdienst 2027",
+      "senateVote": "Eerste Kamer",
+      "rijksoverheidPlans": "Rijksoverheid",
+      "explanatoryMemorandum": "Memorie van toelichting",
+      "capitalGainsAmendment": "Eerste Kamer, novelle",
+      "vastgoedInsider": "Vastgoed Insider"
+    },
     "sources": {
       "belastingdienst2026": "Belastingdienst, berekening box 3-inkomen 2026",
       "belastingdienst2027": "Belastingdienst, berekening box 3-inkomen 2027",
@@ -393,7 +400,7 @@
     "heroTitle": "Wat betaal je in Box 3?",
     "heroSubtitle": "Schuif je vermogen in en zie direct je belasting. Gratis, anoniem en alles blijft in je browser.",
     "editExact": "Typ een exact bedrag voor {{label}}",
-    "moreOptions": "Meer opties",
+    "groupOtherAssetsAndDebts": "Overige bezittingen en schulden",
     "greenInvestmentsHint": "Vrijgesteld tot €{{amount}}",
     "estimatedTax": "Geschatte Box 3-belasting {{year}}",
     "perYear": "Per jaar",
@@ -408,5 +415,8 @@
     "partnerHint": "Heffingvrij vermogen €{{allowance}} en schuldendrempel €{{debtThreshold}}",
     "groupSavingsAndInvestments": "Sparen en beleggen",
     "showCalculationShort": "Bekijk"
+  },
+  "citation": {
+    "popoverTitle": "Bronnen"
   }
 }
