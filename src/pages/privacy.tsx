@@ -90,8 +90,8 @@ const PrivacyPolicy: React.FC = () => {
                 <h2>{t('privacy.sections.contact.title')}</h2>
                 <p>{t('privacy.sections.contact.content')}</p>
                 <p>
-                  Email: <a href="mailto:hello@elands.studio" className="text-primary-600 hover:underline">
-                    hello@elands.studio
+                  Email: <a href="mailto:hello@elands-ai.com" className="text-primary-600 hover:underline">
+                    hello@elands-ai.com
                   </a>
                 </p>
               </section>
