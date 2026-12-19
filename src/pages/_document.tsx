@@ -10,7 +10,7 @@ class MyDocument extends Document {
 
   render() {
     return (
-      <Html lang="nl">
+      <Html lang={this.props.locale ?? 'nl'}>
         <Head>
           <meta name="theme-color" content="#F5F5F7" />
           <meta name="google-adsense-account" content={GOOGLE_ADSENSE_CLIENT} />

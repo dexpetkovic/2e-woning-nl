@@ -127,7 +127,7 @@ const CookiePolicy: React.FC = () => {
                 <h2>{t('cookies.sections.updates.title')}</h2>
                 <p>{t('cookies.sections.updates.content')}</p>
                 <p className="text-sm text-neutral-500 mt-4">
-                  {t('cookies.lastUpdated')}: 2024-03-08
+                  {t('cookies.lastUpdated')}: 2026-12-19
                 </p>
               </section>
             </div>
