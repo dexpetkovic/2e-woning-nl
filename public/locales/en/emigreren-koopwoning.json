@@ -1,0 +1,312 @@
+{
+  "meta": {
+    "title": "Emigrating with an owner-occupied home in Amsterdam: rent it out or sell?",
+    "description": "You've lived in your own Amsterdam apartment for two years and your family is moving abroad. What are you allowed to do with the home, what does renting cost in tax, and when is selling the better choice?",
+    "keywords": "emigrate Netherlands own home, rent out home abroad, Amsterdam opkoopbescherming, mid-rent 186 points, box 3 rented home, rent or sell"
+  },
+  "hero": {
+    "title": "Emigrating with a home you own: rent it out or sell?",
+    "subtitle": "A family has lived in their own Amsterdam apartment for two years and is moving abroad. These are the rules that apply, with a worked example."
+  },
+  "byline": {
+    "prefix": "Written by",
+    "author": "Dejan Petković",
+    "context": "Builder of this calculator, an emigrant himself",
+    "lastUpdated": "Updated 19 December 2026"
+  },
+  "sections": [
+    {
+      "title": "The situation",
+      "paragraphs": [
+        "A family bought an apartment in Amsterdam at the end of 2024 to live in themselves. They have lived there for two years. In early 2027 they move abroad. The question is simple: do they keep the home and rent it out, or do they sell it?",
+        "The answer depends on four things. Are you allowed to rent it out? How much rent may you charge? What does it cost in tax, now and from 2029? And does the rent cover your monthly costs?"
+      ]
+    },
+    {
+      "title": "Step 1: are you allowed to rent it out?",
+      "paragraphs": [
+        "Amsterdam has a buy-to-let ban called opkoopbescherming. If you bought a home with a WOZ value below the threshold, you must live in it yourself. You may not rent it out for the first 4 years (<a href='https://www.amsterdam.nl/wonen-bouwen-verbouwen/regels-huiseigenaren/regels-opkoopbescherming/' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>City of Amsterdam, in Dutch</a>). For a purchase completed in 2024 the threshold was €641,000. The city uses the WOZ value with a reference date of 1 January of the year before the purchase.",
+        "For our family that means: if they bought at the end of 2024 and the WOZ value was below €641,000, they can't simply rent it out until the end of 2028. The city does offer a permit or exemption, for example to rent to your children or to rent temporarily (<a href='https://www.amsterdam.nl/wonen-bouwen-verbouwen/regels-huiseigenaren/vergunning-ontheffing-opkoopbescherming/' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>permit or exemption, in Dutch</a>). Apply for it before you look for a tenant.",
+        "You almost always need permission from your mortgage lender as well. If you rent without permission, the bank can demand that you repay the mortgage in full (<a href='https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-verhuren/wat-komt-er-bij-kijken-als-ik-mijn-woning-wil-verhuren' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Government of the Netherlands, in Dutch</a>)."
+      ]
+    },
+    {
+      "title": "Step 2: how much rent may you charge?",
+      "paragraphs": [
+        "Under the Affordable Rent Act, a points system (WWS) sets the maximum rent for most homes. The points depend on things like floor area, energy label and WOZ value. You can work out your points with the <a href='https://www.huurcommissie.nl/huurprijscheck' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Huurcommissie rent check</a>.",
+        "If your home scores below the threshold, the rent is regulated and capped. If it scores above, it is in the free sector and you agree the rent with the tenant. For contracts starting in 2026 these limits apply (<a href='https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/inkomensgrenzen-huurprijsgrenzen-en-huurtoeslagparameters/maximale-huurprijsgrenzen' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Volkshuisvesting Nederland</a>, <a href='https://www.huurcommissie.nl/actueel/nieuws/2025/12/23/wettelijke-wijzigingen-per-1-januari-2026' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Huurcommissie</a>):"
+      ],
+      "table": {
+        "headers": [
+          "Points",
+          "Sector",
+          "Maximum rent per month (2026)"
+        ],
+        "rows": [
+          [
+            "up to 143",
+            "Social rent",
+            "€932.93"
+          ],
+          [
+            "144 to 186",
+            "Mid-rent",
+            "€1,228.07"
+          ],
+          [
+            "187 or more",
+            "Free sector",
+            "No maximum"
+          ]
+        ]
+      },
+      "afterTable": [
+        "The limits rise with inflation every 1 January. For 2026 the increase was 3.65% (<a href='https://www.rijksoverheid.nl/actueel/nieuws/2025/11/25/indexering-inkomensgrenzen-woningcorporaties-maximale-huurprijsgrenzen-en-huurtoeslagparameters-2026' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Government of the Netherlands</a>). A contract starting in 2027 therefore falls under slightly higher limits."
+      ]
+    },
+    {
+      "title": "Step 3: which kind of contract?",
+      "paragraphs": [
+        "Since 1 July 2024 a permanent rental contract is the norm. There are exceptions that matter for emigrants (<a href='https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/huurbescherming-en-huurcontracten/vaste-huurcontracten-de-norm' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Volkshuisvesting Nederland</a>):"
+      ],
+      "list": [
+        "<strong>Sublet while you're away (tussenhuur).</strong> If you are away temporarily, for example for work abroad, you may rent out your home temporarily. You agree the period in advance. The tenant leaves when you come back. This suits a family that plans to return.",
+        "<strong>Home for sale.</strong> If the home is for sale, the municipality can grant a permit under the Vacancy Act (Leegstandwet) for temporary rental. The permit lasts five years. There is currently no maximum rent, and the tenant doesn't get normal tenant protection (<a href='https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/huurbescherming-en-huurcontracten/tijdelijke-verhuur-op-grond-van-leegstandwet-geen-huurbescherming' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Volkshuisvesting Nederland</a>). The cabinet wants to cut this to 2 years and make the points system mandatory. That proposal went to the Council of State in April 2026 (<a href='https://www.volkshuisvestingnederland.nl/actueel/nieuws/2026/04/17/wijziging-leegstandwet-naar-raad-voor-state-voor-advies' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>news item</a>).",
+        "<strong>Permanent contract.</strong> If you rent out for an indefinite period, the tenant has tenant protection. You won't simply get the home back empty if you later want to sell or return."
+      ]
+    },
+    {
+      "title": "Tax up to and including 2028: box 3",
+      "paragraphs": [
+        "Once you move out and rent the home, it is no longer your own home for tax purposes. The home and the mortgage move to box 3, and you can no longer deduct mortgage interest (<a href='https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/tijdelijk_2_woningen/tijdelijke_verhuur_woning_die_te_koop_staat/tijdelijke_verhuur_woning_die_te_koop_staat' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). Even when you live abroad, the Netherlands taxes Dutch real estate in box 3. You do still get the tax-free allowance (<a href='https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/u_woont_buiten_nederland' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>).",
+        "For a rented home with tenant protection, box 3 doesn't use the full WOZ value but a percentage. The percentage depends on the annual rent as a share of the WOZ value. For temporary rental it is always 100% (<a href='https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/bezittingen_en_schulden_box_3_' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst, box 3 2026</a>). Subletting while you're away and renting under the Vacancy Act are both temporary, so you use the full WOZ value."
+      ],
+      "table": {
+        "headers": [
+          "Annual rent as % of WOZ value",
+          "Value in box 3"
+        ],
+        "rows": [
+          [
+            "up to 1%",
+            "73% of WOZ"
+          ],
+          [
+            "1% to 2%",
+            "79% of WOZ"
+          ],
+          [
+            "2% to 3%",
+            "84% of WOZ"
+          ],
+          [
+            "3% to 4%",
+            "90% of WOZ"
+          ],
+          [
+            "4% to 5%",
+            "95% of WOZ"
+          ],
+          [
+            "more than 5%",
+            "100% of WOZ"
+          ]
+        ]
+      },
+      "afterTable": [
+        "In 2027 and 2028 the deemed-return system stays. In 2027 real estate counts at a deemed return of 6.38%. Debts above the threshold of €3,900 per person count at 2.85%. The tax-free allowance is €60,280 per person (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst, box 3 2027</a>). The tax rate and the provisional rates for savings and debts are on the same page."
+      ]
+    },
+    {
+      "title": "Tax from 2029: actual returns",
+      "paragraphs": [
+        "On 15 December 2026 the Dutch Senate passed the law that bases box 3 on actual returns from 1 January 2029 (<a href='https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Dutch Senate</a>). For a rented home a lot changes.",
+        "The rent counts as income. Interest on your debts counts as negative income, and you may deduct maintenance on a rented home (<a href='https://zoek.officielebekendmakingen.nl/kst-36748-3.html' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>explanatory memorandum</a>). Value growth is taxed only when you sell. The first €1,800 of return per person is tax-free. Above that you pay 35.5%, and 38.5% above €60,000 (<a href='https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Government of the Netherlands</a>).",
+        "This also means that selling a rented home after 2029 can be taxed, on the value growth since the new system started. If you sell before 2029, that gain falls outside the new tax."
+      ]
+    },
+    {
+      "title": "Selling: what does it mean for your tax?",
+      "paragraphs": [
+        "If you sell the home as your own home, you pay no extra tax on the gain when you sell. The money left over does count as wealth afterwards (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/huis-verkopen-en-geen-nieuwe-woning-kopen-gevolgen-overwaarde' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). If you already live abroad by then, you only declare your Dutch assets in the Netherlands (<a href='https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/u_woont_buiten_nederland' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>).",
+        "If you buy a new own home in the Netherlands within 3 years, the surplus from the sale limits your mortgage interest deduction on the new home (<a href='https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/eigen-woning/u-verkoopt-een-huis/bijleenregeling/overwaarde-en-eigenwoningreserve/overwaarde' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst, surplus value</a>). Emigrants usually only face this if they return quickly.",
+        "If the home is empty and for sale, you may still treat it as your own home for up to 3 years after the year you left (<a href='https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/tijdelijk_2_woningen/vorige_woning_nog_niet_verkocht/vorige_woning_staat_te_koop' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). But after emigrating you can only deduct mortgage interest if you are a qualifying non-resident taxpayer. As a rule, that means you earn almost all your income in the Netherlands (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/kwalificerend-buitenlands-belastingplichtige-hypotheekrente-aftrekken' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). For most emigrants an empty home therefore brings no interest deduction, while the costs keep running."
+      ]
+    },
+    {
+      "title": "Worked example",
+      "paragraphs": [
+        "This example uses assumptions, not your figures. The 2027 tax uses the same formulas as the calculator on this site."
+      ],
+      "assumptions": [
+        "Fiscal partners who live abroad from 2027 and have no other Dutch assets.",
+        "WOZ value €560,000. Remaining mortgage €435,000 at 3.9% interest. The monthly payment including repayment is about €2,120.",
+        "Regulated rent: €1,150 a month, below the maximum for 186 points. Free sector: €2,300 a month.",
+        "Maintenance €3,000 a year. Service charges, insurance, vacancy and management are left out."
+      ],
+      "table": {
+        "headers": [
+          "",
+          "Mid-rent, permanent contract",
+          "Free sector, permanent contract",
+          "Free sector, temporary contract"
+        ],
+        "rows": [
+          [
+            "Rent per year",
+            "€13,800",
+            "€27,600",
+            "€27,600"
+          ],
+          [
+            "Rent as % of WOZ",
+            "2.46%",
+            "4.93%",
+            "4.93%"
+          ],
+          [
+            "Value in box 3",
+            "84%: €470,400",
+            "95%: €532,000",
+            "100%: €560,000"
+          ],
+          [
+            "Box 3 in 2027",
+            "€0",
+            "€0",
+            "€781"
+          ],
+          [
+            "Taxable result from 2029",
+            "−€6,165 (loss)",
+            "€7,635",
+            "€7,635"
+          ],
+          [
+            "Tax from 2029",
+            "€0",
+            "€1,432",
+            "€1,432"
+          ],
+          [
+            "Rent minus mortgage payment",
+            "−€970 a month",
+            "+€180 a month",
+            "+€180 a month"
+          ]
+        ]
+      },
+      "afterTable": [
+        "Three things stand out. First, this family pays almost no box 3 in 2027. The €435,000 mortgage counts as a debt and pushes their wealth below the €120,560 tax-free allowance for partners together. With a smaller mortgage that changes: with a debt of €150,000, box 3 in the free sector would be about €7,400 a year.",
+        "Second, mid-rent doesn't cover the mortgage. The family adds about €970 every month, before service charges and maintenance. From 2029 you may carry that loss forward to later years, but the money is still gone.",
+        "Third, in the free sector the family keeps about €180 a month, and service charges, maintenance, insurance and a few months of vacancy still have to come out of that. Renting then mainly pays off if the home rises in value. After 2029 that rise is taxed when you sell."
+      ]
+    },
+    {
+      "title": "When to rent out, when to sell?",
+      "paragraphs": [
+        "There is no fixed line, but these are the points that decide it in practice."
+      ],
+      "list": [
+        "<strong>Selling is the obvious choice</strong> if the buy-to-let ban blocks renting for years and you can't get an exemption, if the bank won't give permission, or if the home stays below 187 points and the regulated rent doesn't cover your monthly costs.",
+        "<strong>Selling is also the obvious choice</strong> if you don't plan to come back. With a permanent contract you won't get the home back empty, and a sale after 2029 can be taxed.",
+        "<strong>Renting can make sense</strong> if you want to come back within a few years. Subletting while you're away keeps the home available for you, and you keep your place in the Amsterdam housing market.",
+        "<strong>Renting can also make sense</strong> if the home is in the free sector, the rent comfortably covers your costs and you expect the value to keep rising. Budget for a property manager, because looking after a tenant from abroad is hard.",
+        "<strong>Look at your new country too.</strong> It may also tax the Dutch rent or the gain on sale. The tax treaty decides how double taxation is avoided. That differs per country, so get advice on it."
+      ]
+    }
+  ],
+  "sourcesTitle": "Sources",
+  "sources": [
+    {
+      "label": "City of Amsterdam, rules on opkoopbescherming (Dutch)",
+      "href": "https://www.amsterdam.nl/wonen-bouwen-verbouwen/regels-huiseigenaren/regels-opkoopbescherming/"
+    },
+    {
+      "label": "City of Amsterdam, permit or exemption from opkoopbescherming (Dutch)",
+      "href": "https://www.amsterdam.nl/wonen-bouwen-verbouwen/regels-huiseigenaren/vergunning-ontheffing-opkoopbescherming/"
+    },
+    {
+      "label": "Government of the Netherlands, what renting out your home involves (Dutch)",
+      "href": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-verhuren/wat-komt-er-bij-kijken-als-ik-mijn-woning-wil-verhuren"
+    },
+    {
+      "label": "Volkshuisvesting Nederland, maximum rent limits (Dutch)",
+      "href": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/inkomensgrenzen-huurprijsgrenzen-en-huurtoeslagparameters/maximale-huurprijsgrenzen"
+    },
+    {
+      "label": "Government of the Netherlands, indexation of rent limits for 2026 (Dutch)",
+      "href": "https://www.rijksoverheid.nl/actueel/nieuws/2025/11/25/indexering-inkomensgrenzen-woningcorporaties-maximale-huurprijsgrenzen-en-huurtoeslagparameters-2026"
+    },
+    {
+      "label": "Huurcommissie, legal changes from 1 January 2026 (Dutch)",
+      "href": "https://www.huurcommissie.nl/actueel/nieuws/2025/12/23/wettelijke-wijzigingen-per-1-januari-2026"
+    },
+    {
+      "label": "Huurcommissie, rent check (Dutch)",
+      "href": "https://www.huurcommissie.nl/huurprijscheck"
+    },
+    {
+      "label": "Volkshuisvesting Nederland, permanent rental contracts are the norm again (Dutch)",
+      "href": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/huurbescherming-en-huurcontracten/vaste-huurcontracten-de-norm"
+    },
+    {
+      "label": "Volkshuisvesting Nederland, temporary rental under the Vacancy Act (Dutch)",
+      "href": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/huurbescherming-en-huurcontracten/tijdelijke-verhuur-op-grond-van-leegstandwet-geen-huurbescherming"
+    },
+    {
+      "label": "Volkshuisvesting Nederland, Vacancy Act amendment sent to the Council of State, April 2026 (Dutch)",
+      "href": "https://www.volkshuisvestingnederland.nl/actueel/nieuws/2026/04/17/wijziging-leegstandwet-naar-raad-voor-state-voor-advies"
+    },
+    {
+      "label": "Belastingdienst, previous home is for sale (Dutch)",
+      "href": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/tijdelijk_2_woningen/vorige_woning_nog_niet_verkocht/vorige_woning_staat_te_koop"
+    },
+    {
+      "label": "Belastingdienst, temporarily renting out a home that is for sale (Dutch)",
+      "href": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/tijdelijk_2_woningen/tijdelijke_verhuur_woning_die_te_koop_staat/tijdelijke_verhuur_woning_die_te_koop_staat"
+    },
+    {
+      "label": "Belastingdienst, mortgage interest deduction as a qualifying non-resident (Dutch)",
+      "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/kwalificerend-buitenlands-belastingplichtige-hypotheekrente-aftrekken"
+    },
+    {
+      "label": "Belastingdienst, you live outside the Netherlands, 2026 (Dutch)",
+      "href": "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/u_woont_buiten_nederland"
+    },
+    {
+      "label": "Belastingdienst, box 3 assets and debts, 2026 (Dutch)",
+      "href": "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/bezittingen_en_schulden_box_3_"
+    },
+    {
+      "label": "Belastingdienst, box 3 income calculation 2027 (Dutch)",
+      "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027"
+    },
+    {
+      "label": "Belastingdienst, surplus value and own-home reserve (Dutch)",
+      "href": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/eigen-woning/u-verkoopt-een-huis/bijleenregeling/overwaarde-en-eigenwoningreserve/overwaarde"
+    },
+    {
+      "label": "Belastingdienst, selling your home without buying a new one (Dutch)",
+      "href": "https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/huis-verkopen-en-geen-nieuwe-woning-kopen-gevolgen-overwaarde"
+    },
+    {
+      "label": "Dutch Senate, Senate chooses capital gains tax, 15 December 2026 (Dutch)",
+      "href": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"
+    },
+    {
+      "label": "Government of the Netherlands, plans for taxing actual returns in box 3 (Dutch)",
+      "href": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3"
+    },
+    {
+      "label": "Explanatory memorandum, parliamentary paper 36 748 no. 3 (Dutch)",
+      "href": "https://zoek.officielebekendmakingen.nl/kst-36748-3.html"
+    }
+  ],
+  "disclaimerBold": "Not advice.",
+  "disclaimerText": " This article explains the rules with an example. Your own situation depends on your contract, your mortgage, the WOZ value and the country you move to. For a decision this size, ask a tax advisor who knows emigration.",
+  "cta": {
+    "calculator": "Calculate your box 3",
+    "uitleg": "Box 3 explained"
+  }
+}

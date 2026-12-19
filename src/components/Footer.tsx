@@ -53,6 +53,9 @@ const Footer: React.FC = () => {
               <Link href="/box3-tips" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 Zo verlaag je je Box 3
               </Link>
+              <Link href="/emigreren-koopwoning" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
+                {t('navigation.emigrationArticle')}
+              </Link>
               <Link href="/rechtbank" className="block no-underline text-appleGray-500 hover:text-appleGray-900 hover:underline transition-colors">
                 Box 3 &amp; de Rechter
               </Link>
