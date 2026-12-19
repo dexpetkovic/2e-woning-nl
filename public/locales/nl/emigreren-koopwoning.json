@@ -1,40 +1,40 @@
 {
   "meta": {
     "title": "Emigreren met een koopwoning in Amsterdam: verhuren of verkopen?",
-    "description": "Je woont twee jaar in je eigen appartement in Amsterdam en je gaat met je gezin naar het buitenland. Wat mag je met de woning, wat kost verhuren aan belasting, en wanneer is verkopen slimmer?",
+    "description": "Je woont twee jaar in je eigen appartement in Amsterdam en je gaat met je gezin naar het buitenland. Mag je verhuren, wat kost het aan belasting, en wanneer kun je beter verkopen?",
     "keywords": "emigreren koopwoning, woning verhuren buitenland, opkoopbescherming Amsterdam, middenhuur 186 punten, leegwaarderatio, box 3 verhuurde woning, verhuren of verkopen"
   },
   "hero": {
-    "title": "Emigreren met een koopwoning: verhuren of verkopen?",
-    "subtitle": "Een gezin woont twee jaar in een eigen appartement in Amsterdam en gaat naar het buitenland. Dit is wat er dan geldt, met een rekenvoorbeeld."
+    "title": "Je gaat emigreren en je hebt een koophuis. Verhuren of verkopen?",
+    "subtitle": "Het eerlijke antwoord is: dat hangt ervan af. Maar waarvan precies, dat kun je vrij goed uitrekenen."
   },
   "byline": {
     "prefix": "Geschreven door",
     "author": "Dejan Petković",
-    "context": "Bouwer van deze calculator, zelf ooit geëmigreerd",
+    "context": "Bouwer van deze calculator, zelf ook ooit naar een ander land verhuisd",
     "lastUpdated": "Bijgewerkt 19 december 2026"
   },
   "sections": [
     {
-      "title": "De situatie",
+      "title": "Stel je dit voor",
       "paragraphs": [
-        "Een gezin kocht eind 2024 een appartement in Amsterdam om er zelf te wonen. Ze wonen er nu twee jaar. Begin 2027 verhuizen ze naar het buitenland. De vraag is simpel: houden ze de woning en verhuren ze die, of verkopen ze hem?",
-        "Het antwoord hangt af van vier dingen. Mag je de woning wel verhuren? Hoeveel huur mag je vragen? Wat kost het aan belasting, nu en vanaf 2029? En komt de huur boven je maandlasten uit?"
+        "Een gezin kocht eind 2024 een appartement in Amsterdam. Ze wonen er met plezier, de kinderen zitten op school om de hoek. Dan komt er een baan in het buitenland voorbij, en begin 2027 vertrekken ze. Het appartement is na twee jaar nog lang niet afbetaald.",
+        "Wat doe je dan met dat huis? De eerste reactie is bijna altijd: houden en verhuren. Je bouwt vermogen op, iemand anders betaalt je hypotheek, en als het tegenzit kun je altijd nog terug. Klinkt logisch. In Amsterdam valt dat alleen vaak tegen, en meestal om een reden die je niet verwacht."
       ]
     },
     {
-      "title": "Stap 1: mag je de woning wel verhuren?",
+      "title": "Mag je hem eigenlijk wel verhuren?",
       "paragraphs": [
-        "In Amsterdam geldt de opkoopbescherming. Kocht je een woning waarvan de WOZ-waarde onder de grens lag, dan moet je er zelf wonen. Je mag zo'n woning de eerste 4 jaar niet verhuren (<a href='https://www.amsterdam.nl/wonen-bouwen-verbouwen/regels-huiseigenaren/regels-opkoopbescherming/' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>gemeente Amsterdam</a>). Voor een levering in 2024 lag die grens op €641.000. De gemeente kijkt naar de WOZ-waarde met peildatum 1 januari van het jaar vóór de levering.",
-        "Voor ons gezin betekent dat: kochten ze eind 2024 een woning met een WOZ-waarde onder €641.000, dan mogen ze tot eind 2028 niet zomaar verhuren. De gemeente kent wel een vergunning of ontheffing, bijvoorbeeld voor verhuur aan je kinderen of voor tijdelijke verhuur (<a href='https://www.amsterdam.nl/wonen-bouwen-verbouwen/regels-huiseigenaren/vergunning-ontheffing-opkoopbescherming/' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>vergunning of ontheffing opkoopbescherming</a>). Vraag die aan voordat je een huurder zoekt.",
-        "Daarnaast heb je bijna altijd toestemming nodig van je hypotheekverstrekker. Verhuur je zonder toestemming, dan kan de bank eisen dat je de hypotheek in één keer aflost (<a href='https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-verhuren/wat-komt-er-bij-kijken-als-ik-mijn-woning-wil-verhuren' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Rijksoverheid</a>)."
+        "Begin hier, want dit is waar de meeste plannen stranden. Amsterdam heeft de opkoopbescherming. Kocht je een woning met een WOZ-waarde onder de grens, dan moet je er zelf wonen, en mag je hem de eerste 4 jaar niet verhuren (<a href='https://www.amsterdam.nl/wonen-bouwen-verbouwen/regels-huiseigenaren/regels-opkoopbescherming/' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>gemeente Amsterdam</a>). Voor een aankoop in 2024 lag die grens op €641.000. De gemeente kijkt naar de WOZ-waarde van 1 januari van het jaar ervoor.",
+        "Voor ons gezin is dat pijnlijk. Lag hun WOZ-waarde onder die grens, dan mogen ze tot eind 2028 niet zomaar verhuren. Er bestaat wel een vergunning of ontheffing, bijvoorbeeld als je aan je kinderen verhuurt of maar tijdelijk weg bent (<a href='https://www.amsterdam.nl/wonen-bouwen-verbouwen/regels-huiseigenaren/vergunning-ontheffing-opkoopbescherming/' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>vergunning of ontheffing</a>). Regel die vóórdat je een huurder zoekt, niet erna.",
+        "En dan is er de bank. Je hypotheek is afgesloten voor een huis waar je zelf woont. Wil je verhuren, dan heb je bijna altijd toestemming nodig. Doe je het zonder, dan mag de bank eisen dat je de hele hypotheek in één keer aflost (<a href='https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-verhuren/wat-komt-er-bij-kijken-als-ik-mijn-woning-wil-verhuren' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Rijksoverheid</a>). Dat wil je niet ontdekken als je al in een ander land zit."
       ]
     },
     {
-      "title": "Stap 2: hoeveel huur mag je vragen?",
+      "title": "Hoeveel huur mag je vragen?",
       "paragraphs": [
-        "Sinds de Wet betaalbare huur bepaalt het puntenstelsel (WWS) de maximale huur van de meeste woningen. Het aantal punten hangt af van onder meer de oppervlakte, het energielabel en de WOZ-waarde. Je rekent je punten uit met de <a href='https://www.huurcommissie.nl/huurprijscheck' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>huurprijscheck van de Huurcommissie</a>.",
-        "Komt je woning onder de grens uit, dan zit je in de gereguleerde huur en is de huur gemaximeerd. Komt je woning erboven, dan zit je in de vrije sector en spreek je de huur zelf af met de huurder. Voor contracten die in 2026 ingaan, gelden deze grenzen (<a href='https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/inkomensgrenzen-huurprijsgrenzen-en-huurtoeslagparameters/maximale-huurprijsgrenzen' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Volkshuisvesting Nederland</a>, <a href='https://www.huurcommissie.nl/actueel/nieuws/2025/12/23/wettelijke-wijzigingen-per-1-januari-2026' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Huurcommissie</a>):"
+        "Minder dan je denkt, in veel gevallen. Sinds de Wet betaalbare huur bepaalt een puntenstelsel de maximale huur van de meeste woningen. Oppervlakte, energielabel en WOZ-waarde leveren punten op. Met de <a href='https://www.huurcommissie.nl/huurprijscheck' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>huurprijscheck van de Huurcommissie</a> zie je in een paar minuten waar jouw woning uitkomt.",
+        "Daar komt een simpele splitsing uit. Blijf je onder de grens, dan is de huur gemaximeerd. Kom je erboven, dan zit je in de vrije sector en spreek je zelf een huur af. Voor contracten die in 2026 ingaan, zien de grenzen er zo uit (<a href='https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/inkomensgrenzen-huurprijsgrenzen-en-huurtoeslagparameters/maximale-huurprijsgrenzen' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Volkshuisvesting Nederland</a>, <a href='https://www.huurcommissie.nl/actueel/nieuws/2025/12/23/wettelijke-wijzigingen-per-1-januari-2026' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Huurcommissie</a>):"
       ],
       "table": {
         "headers": [
@@ -61,25 +61,25 @@
         ]
       },
       "afterTable": [
-        "De grenzen gaan elk jaar op 1 januari omhoog met de inflatie. Voor 2026 was dat 3,65% (<a href='https://www.rijksoverheid.nl/actueel/nieuws/2025/11/25/indexering-inkomensgrenzen-woningcorporaties-maximale-huurprijsgrenzen-en-huurtoeslagparameters-2026' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Rijksoverheid</a>). Een contract dat in 2027 ingaat, valt dus onder iets hogere grenzen."
+        "Elk jaar op 1 januari schuiven die bedragen mee met de inflatie. In 2026 was dat 3,65% (<a href='https://www.rijksoverheid.nl/actueel/nieuws/2025/11/25/indexering-inkomensgrenzen-woningcorporaties-maximale-huurprijsgrenzen-en-huurtoeslagparameters-2026' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Rijksoverheid</a>), dus een contract dat in 2027 begint, mag iets hoger uitkomen. Het verschil tussen de middenhuur en de vrije sector blijft hoe dan ook groot, en zoals je straks ziet, maakt dat het hele verschil."
       ]
     },
     {
-      "title": "Stap 3: wat voor contract?",
+      "title": "Wat voor huurcontract past bij emigreren?",
       "paragraphs": [
-        "Sinds 1 juli 2024 is een vast huurcontract de norm. Er zijn uitzonderingen die voor emigranten belangrijk zijn (<a href='https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/huurbescherming-en-huurcontracten/vaste-huurcontracten-de-norm' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Volkshuisvesting Nederland</a>):"
+        "Sinds 1 juli 2024 is een vast huurcontract de norm. Voor emigranten zijn er een paar uitzonderingen die je moet kennen (<a href='https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/huurbescherming-en-huurcontracten/vaste-huurcontracten-de-norm' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Volkshuisvesting Nederland</a>):"
       ],
       "list": [
-        "<strong>Tussenhuur.</strong> Ben je tijdelijk weg, bijvoorbeeld voor werk in het buitenland, dan mag je tijdelijk verhuren. Je spreekt de periode vooraf af. De huurder vertrekt als jij terugkomt. Dit past bij een gezin dat wil terugkomen.",
-        "<strong>Te koop staande woning.</strong> Staat de woning te koop, dan kan de gemeente een vergunning op grond van de Leegstandwet geven voor tijdelijke verhuur. Die vergunning duurt vijf jaar. Er geldt nu geen maximale huur, en de huurder heeft geen gewone huurbescherming (<a href='https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/huurbescherming-en-huurcontracten/tijdelijke-verhuur-op-grond-van-leegstandwet-geen-huurbescherming' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Volkshuisvesting Nederland</a>). Het kabinet wil dit inperken tot 2 jaar en het puntenstelsel verplicht maken. Dat voorstel lag in april 2026 bij de Raad van State (<a href='https://www.volkshuisvestingnederland.nl/actueel/nieuws/2026/04/17/wijziging-leegstandwet-naar-raad-voor-state-voor-advies' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>nieuwsbericht</a>).",
-        "<strong>Vast contract.</strong> Verhuur je voor onbepaalde tijd, dan heeft de huurder huurbescherming. Je krijgt de woning dan niet zomaar leeg terug als je later wilt verkopen of terugkomen."
+        "<strong>Tussenhuur.</strong> Ben je tijdelijk weg, bijvoorbeeld voor werk, dan mag je tijdelijk verhuren. Je spreekt vooraf af hoe lang. Kom je terug, dan vertrekt de huurder. Wil je over een paar jaar terug, dan is dit eigenlijk de enige vorm die echt klopt.",
+        "<strong>Verhuren terwijl het huis te koop staat.</strong> Staat de woning te koop, dan kan de gemeente een vergunning geven op grond van de Leegstandwet. Die geldt vijf jaar, er is nu geen maximale huur, en de huurder heeft geen gewone huurbescherming (<a href='https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/huurbescherming-en-huurcontracten/tijdelijke-verhuur-op-grond-van-leegstandwet-geen-huurbescherming' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Volkshuisvesting Nederland</a>). Het kabinet wil dat terugbrengen naar 2 jaar met het puntenstelsel erbij. Dat voorstel lag in april 2026 bij de Raad van State (<a href='https://www.volkshuisvestingnederland.nl/actueel/nieuws/2026/04/17/wijziging-leegstandwet-naar-raad-voor-state-voor-advies' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>nieuwsbericht</a>).",
+        "<strong>Een gewoon vast contract.</strong> Kan, maar weet waar je aan begint. De huurder heeft huurbescherming. Wil je later verkopen of terugkomen, dan krijg je het huis niet zomaar leeg terug."
       ]
     },
     {
-      "title": "Belasting tot en met 2028: box 3",
+      "title": "De belasting tot en met 2028",
       "paragraphs": [
-        "Zodra je verhuist en de woning verhuurt, is het geen eigen woning meer. De woning en de hypotheek gaan dan naar box 3, en je hypotheekrente is niet meer aftrekbaar (<a href='https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/tijdelijk_2_woningen/tijdelijke_verhuur_woning_die_te_koop_staat/tijdelijke_verhuur_woning_die_te_koop_staat' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). Ook als je in het buitenland woont, betaal je in Nederland box 3 over Nederlandse onroerende zaken. Je hebt dan wel recht op het heffingvrij vermogen (<a href='https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/u_woont_buiten_nederland' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>).",
-        "Voor een verhuurde woning met huurbescherming telt niet de volle WOZ-waarde mee, maar een percentage. Dat percentage hangt af van de jaarhuur als deel van de WOZ-waarde. Bij tijdelijke verhuur telt altijd 100% (<a href='https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/bezittingen_en_schulden_box_3_' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst, box 3 2026</a>). Tussenhuur en verhuur via de Leegstandwet zijn tijdelijk, dus dan reken je met de volle WOZ-waarde."
+        "Zodra je vertrekt en verhuurt, is het fiscaal geen eigen woning meer. Huis en hypotheek verhuizen naar box 3, en je hypotheekrente is niet meer aftrekbaar (<a href='https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/tijdelijk_2_woningen/tijdelijke_verhuur_woning_die_te_koop_staat/tijdelijke_verhuur_woning_die_te_koop_staat' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). Ook vanuit het buitenland betaal je in Nederland box 3 over Nederlands vastgoed, al houd je wel recht op het heffingvrij vermogen (<a href='https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/u_woont_buiten_nederland' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>).",
+        "Verhuur je met huurbescherming, dan telt niet de hele WOZ-waarde mee. Hoeveel wel, hangt af van de jaarhuur ten opzichte van de WOZ-waarde. Bij tijdelijke verhuur telt altijd 100% (<a href='https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/bezittingen_en_schulden_box_3_' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst, box 3 2026</a>). Tussenhuur en verhuur via de Leegstandwet zijn allebei tijdelijk, dus daar reken je met de volle WOZ-waarde."
       ],
       "table": {
         "headers": [
@@ -114,35 +114,35 @@
         ]
       },
       "afterTable": [
-        "In 2027 en 2028 blijft het forfaitaire stelsel gelden. Vastgoed telt in 2027 mee tegen een fictief rendement van 6,38%. Schulden boven de drempel van €3.900 per persoon tellen mee tegen 2,85%. Het heffingvrij vermogen is €60.280 per persoon (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst, box 3 2027</a>). Het tarief en de voorlopige percentages voor sparen en schulden staan op dezelfde pagina."
+        "In 2027 en 2028 rekent box 3 nog met een fictief rendement. Vastgoed telt in 2027 mee voor 6,38%. Schulden boven €3.900 per persoon gaan eraf tegen 2,85%. Het heffingvrij vermogen is €60.280 per persoon (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2027' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst, box 3 2027</a>)."
       ]
     },
     {
-      "title": "Belasting vanaf 2029: werkelijk rendement",
+      "title": "Vanaf 2029 wordt het anders",
       "paragraphs": [
-        "Op 15 december 2026 nam de Eerste Kamer de wet aan die box 3 vanaf 1 januari 2029 baseert op werkelijk rendement (<a href='https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Eerste Kamer</a>). Voor een verhuurde woning verandert dan veel.",
-        "De huur telt mee als inkomen. Rente op je schulden telt als negatief inkomen, en onderhoud aan een verhuurde woning mag je aftrekken (<a href='https://zoek.officielebekendmakingen.nl/kst-36748-3.html' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>memorie van toelichting</a>). De waardestijging betaal je pas bij verkoop. Het eerste €1.800 rendement per persoon is vrij. Daarboven betaal je 35,5%, en 38,5% boven €60.000 (<a href='https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Rijksoverheid</a>).",
-        "Dat betekent ook dat de verkoop van een verhuurde woning na 2029 belast kan zijn, voor de waardestijging vanaf de start van het nieuwe stelsel. Verkoop je de woning vóór 2029, dan valt die verkoopwinst niet onder deze nieuwe heffing."
+        "Op 15 december 2026 nam de Eerste Kamer de wet aan waarmee box 3 vanaf 1 januari 2029 naar je werkelijke rendement kijkt (<a href='https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Eerste Kamer</a>). Voor een verhuurder is dat een flinke verandering.",
+        "Je huur telt dan als inkomen. Rente op je hypotheek telt als negatief inkomen, en onderhoud aan een verhuurd huis mag je aftrekken (<a href='https://zoek.officielebekendmakingen.nl/kst-36748-3.html' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>memorie van toelichting</a>). De waardestijging betaal je pas als je verkoopt. Het eerste €1.800 per persoon is vrij, daarboven betaal je 35,5% en boven €60.000 38,5% (<a href='https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/plannen-werkelijk-rendement-box-3' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Rijksoverheid</a>).",
+        "Wat veel mensen missen: verkoop je na 2029 een verhuurd huis, dan kan er belasting op de waardestijging komen. Verkoop je vóór 2029, dan heb je daar geen last van."
       ]
     },
     {
-      "title": "Verkopen: wat betekent dat voor je belasting?",
+      "title": "En als je verkoopt?",
       "paragraphs": [
-        "Verkoop je de woning als eigen woning, dan betaal je bij de verkoop geen extra belasting over de winst. Het geld dat overblijft, telt daarna wel mee als vermogen (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/huis-verkopen-en-geen-nieuwe-woning-kopen-gevolgen-overwaarde' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). Woon je dan al in het buitenland, dan geef je in Nederland alleen je Nederlandse vermogen op (<a href='https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/u_woont_buiten_nederland' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>).",
-        "Koop je binnen 3 jaar weer een eigen woning in Nederland, dan beperkt de overwaarde je hypotheekrenteaftrek op de nieuwe woning (<a href='https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/eigen-woning/u-verkoopt-een-huis/bijleenregeling/overwaarde-en-eigenwoningreserve/overwaarde' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst, overwaarde</a>). Wie emigreert, heeft daar meestal pas mee te maken als hij snel terugkomt.",
-        "Staat de woning leeg en te koop, dan mag je hem nog tot 3 jaar na het jaar van vertrek als eigen woning behandelen (<a href='https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/tijdelijk_2_woningen/vorige_woning_nog_niet_verkocht/vorige_woning_staat_te_koop' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). Maar na emigratie mag je hypotheekrente alleen aftrekken als je kwalificerend buitenlands belastingplichtig bent. Dat ben je in de regel alleen als je bijna al je inkomen in Nederland verdient (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/kwalificerend-buitenlands-belastingplichtige-hypotheekrente-aftrekken' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). Voor de meeste emigranten levert de leegstand dus geen renteaftrek op, en lopen de woonlasten gewoon door."
+        "Verkoop je het huis als eigen woning, dan betaal je bij de verkoop geen extra belasting over de winst. Wat je overhoudt, telt daarna gewoon als vermogen (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/huis-verkopen-en-geen-nieuwe-woning-kopen-gevolgen-overwaarde' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). Woon je op dat moment al in het buitenland, dan geef je in Nederland alleen je Nederlandse vermogen op (<a href='https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/u_woont_buiten_nederland' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>).",
+        "Kom je binnen 3 jaar terug en koop je weer een huis, dan telt de overwaarde mee: over dat deel van je nieuwe hypotheek krijg je geen renteaftrek (<a href='https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/eigen-woning/u-verkoopt-een-huis/bijleenregeling/overwaarde-en-eigenwoningreserve/overwaarde' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst, overwaarde</a>).",
+        "Dan de valkuil van het lege huis. Staat je woning leeg en te koop, dan mag je hem nog tot 3 jaar na je vertrek als eigen woning behandelen (<a href='https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/tijdelijk_2_woningen/vorige_woning_nog_niet_verkocht/vorige_woning_staat_te_koop' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). Klinkt als een vangnet, maar na emigratie mag je hypotheekrente alleen aftrekken als je kwalificerend buitenlands belastingplichtig bent. Dat ben je in de regel alleen als je bijna al je inkomen in Nederland verdient (<a href='https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/kwalificerend-buitenlands-belastingplichtige-hypotheekrente-aftrekken' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Belastingdienst</a>). Voor de meeste emigranten betekent een leeg huis dus gewoon: elke maand betalen, zonder aftrek."
       ]
     },
     {
-      "title": "Rekenvoorbeeld",
+      "title": "Laten we het uitrekenen",
       "paragraphs": [
-        "Dit voorbeeld rekent met aannames, niet met jouw cijfers. De belasting voor 2027 is berekend met dezelfde formules als de calculator op deze site."
+        "Genoeg regels. Zo ziet het eruit voor ons gezin. Let op: dit zijn aannames, niet jouw cijfers. De box 3 voor 2027 heb ik met dezelfde formules berekend als de calculator op deze site."
       ],
       "assumptions": [
-        "Fiscale partners, ze wonen vanaf 2027 in het buitenland en hebben verder geen Nederlands vermogen.",
-        "WOZ-waarde €560.000. Resterende hypotheek €435.000 tegen 3,9% rente. De maandlast inclusief aflossing is ongeveer €2.120.",
-        "Gereguleerde huur: €1.150 per maand, onder het maximum voor 186 punten. Vrije sector: €2.300 per maand.",
-        "Onderhoud €3.000 per jaar. Servicekosten, verzekering, leegstand en beheer laten we buiten de berekening."
+        "Fiscale partners, vanaf 2027 woonachtig in het buitenland, verder geen Nederlands vermogen.",
+        "WOZ-waarde €560.000. Er staat nog €435.000 hypotheek tegen 3,9% rente. De maandlast met aflossing is ongeveer €2.120.",
+        "Middenhuur: €1.150 per maand, net onder het maximum voor 186 punten. Vrije sector: €2.300 per maand.",
+        "Onderhoud €3.000 per jaar. Servicekosten, verzekering, leegstand en een beheerder reken ik niet mee."
       ],
       "table": {
         "headers": [
@@ -197,22 +197,21 @@
         ]
       },
       "afterTable": [
-        "Drie dingen vallen op. Ten eerste betaalt dit gezin in 2027 nauwelijks box 3. De hypotheek van €435.000 telt als schuld en drukt het vermogen onder het heffingvrij vermogen van €120.560 voor partners samen. Met een kleinere hypotheek ligt dat anders: bij een schuld van €150.000 zou de box 3-belasting in de vrije sector ongeveer €7.400 per jaar zijn.",
-        "Ten tweede dekt middenhuur de hypotheek niet. Het gezin legt elke maand zo'n €970 bij, nog vóór servicekosten en onderhoud. Dat verlies mag je vanaf 2029 wel verrekenen met latere jaren, maar het geld is wel weg.",
-        "Ten derde houdt het gezin in de vrije sector zo'n €180 per maand over, en daar moeten nog servicekosten, onderhoud, verzekering en een paar maanden leegstand vanaf. Verhuren loont dan vooral als de woning in waarde stijgt. Die stijging wordt na 2029 bij verkoop belast."
+        "Het eerste wat me opviel: box 3 is hier bijna geen probleem. Die €435.000 hypotheek telt als schuld en drukt het vermogen onder de €120.560 die partners samen vrij hebben. Met een kleinere hypotheek ligt dat heel anders. Bij een schuld van €150.000 betaal je in de vrije sector al snel zo'n €7.400 box 3 per jaar.",
+        "Het tweede is de middenhuur. Die dekt de hypotheek simpelweg niet. Het gezin legt elke maand zo'n €970 bij, en dan heb ik servicekosten en onderhoud nog niet eens meegeteld. Vanaf 2029 mag je dat verlies verrekenen met latere jaren, maar het geld is wel weg.",
+        "En de vrije sector? Daar blijft zo'n €180 per maand over. Haal daar servicekosten, onderhoud, verzekering en af en toe een maand leegstand vanaf, en je staat ongeveer quitte. Verhuren loont dan eigenlijk alleen als het huis in waarde stijgt. En die stijging wordt na 2029 bij verkoop belast."
       ]
     },
     {
-      "title": "Wanneer verhuren, wanneer verkopen?",
+      "title": "Dus: verhuren of verkopen?",
       "paragraphs": [
-        "Er is geen vaste grens, maar dit zijn de punten die in de praktijk de doorslag geven."
+        "Als ik het voor mezelf moest beslissen, zou ik naar deze vragen kijken."
       ],
       "list": [
-        "<strong>Verkopen ligt voor de hand</strong> als de opkoopbescherming verhuur nog jaren verbiedt en je geen ontheffing krijgt, als de bank geen toestemming geeft, of als de woning onder de 187 punten blijft en de gereguleerde huur je maandlasten niet dekt.",
-        "<strong>Verkopen ligt ook voor de hand</strong> als je niet van plan bent terug te komen. Met een vast huurcontract krijg je de woning niet leeg terug, en een verkoop na 2029 kan belast zijn.",
-        "<strong>Verhuren kan zin hebben</strong> als je binnen een paar jaar terug wilt komen. Tussenhuur laat de woning voor je vrij, en je houdt je plek op de Amsterdamse woningmarkt.",
-        "<strong>Verhuren kan ook zin hebben</strong> als de woning in de vrije sector valt, de huur je kosten ruim dekt en je verwacht dat de waarde verder stijgt. Reken dan met een beheerder, want een huurder bedienen vanuit het buitenland is lastig.",
-        "<strong>Kijk ook naar je nieuwe land.</strong> Dat land kan de Nederlandse huur of verkoopwinst ook belasten. Het belastingverdrag bepaalt hoe dubbele belasting wordt voorkomen. Dat verschilt per land, dus vraag daar advies over."
+        "<strong>Mag het eigenlijk wel?</strong> Blokkeert de opkoopbescherming verhuur nog jaren en krijg je geen ontheffing, of zegt de bank nee, dan is de vraag snel beantwoord. Dan verkoop je.",
+        "<strong>Kom je terug?</strong> Zo ja, binnen een paar jaar, dan is tussenhuur interessant. Je houdt je plek op de Amsterdamse woningmarkt, en dat is niet niks. Zo nee, dan zit je met een vast contract aan een huurder vast en kan een verkoop na 2029 belast worden. Dan is verkopen meestal rustiger.",
+        "<strong>Dekt de huur je kosten?</strong> Blijft je woning onder de 187 punten, dan dekt de gereguleerde huur je hypotheek bij een Amsterdamse prijs zelden. Zit je in de vrije sector en houd je ruim geld over, dan kan verhuren zin hebben. Reken dan wel een beheerder mee, want een lekkende kraan oplossen vanuit een ander land is geen pretje.",
+        "<strong>Wat vindt je nieuwe land ervan?</strong> Dat land kan de Nederlandse huur of de verkoopwinst ook willen belasten. Het belastingverdrag bepaalt hoe je dubbele belasting voorkomt, en dat verschilt per land. Vraag dat na voordat je beslist."
       ]
     }
   ],
@@ -303,8 +302,8 @@
       "href": "https://zoek.officielebekendmakingen.nl/kst-36748-3.html"
     }
   ],
-  "disclaimerBold": "Geen advies.",
-  "disclaimerText": " Dit artikel legt de regels uit met een voorbeeld. Je eigen situatie hangt af van je contract, je hypotheek, de WOZ-waarde en het land waar je naartoe gaat. Vraag voor een besluit van deze omvang een belastingadviseur die emigratie kent.",
+  "disclaimerBold": "Even eerlijk:",
+  "disclaimerText": " ik ben geen belastingadviseur. Dit artikel legt de regels uit met één voorbeeld. Jouw situatie hangt af van je contract, je hypotheek, je WOZ-waarde en het land waar je heen gaat. Voor een beslissing van deze omvang is een uur met een adviseur die emigratie kent, echt geen weggegooid geld.",
   "cta": {
     "calculator": "Reken je box 3 uit",
     "uitleg": "Box 3 uitgelegd"
