@@ -126,64 +126,60 @@
   },
   "privacy": {
     "title": "Privacybeleid",
-    "description": "Privacybeleid voor 2e-woning.nl - Lees hoe wij uw gegevens beschermen",
-    "sections": {
-      "introduction": {
-        "title": "Introductie",
-        "content": "Bij 2e-woning.nl nemen we uw privacy serieus. Dit beleid legt uit hoe we uw persoonlijke gegevens verzamelen, gebruiken en beschermen."
+    "description": "Welke gegevens 2e-woning.nl verwerkt, welke diensten daarbij helpen en hoe je je keuzes aanpast.",
+    "lastUpdated": "Laatst bijgewerkt",
+    "sections": [
+      {
+        "title": "Wie is verantwoordelijk",
+        "paragraphs": [
+          "2e-woning.nl wordt gemaakt door Dejan Petković via Elands AI. Elands AI is verantwoordelijk voor de verwerking van persoonsgegevens op deze site. Je bereikt ons via <a href='mailto:hello@elands-ai.com' class='text-accent-500 hover:underline'>hello@elands-ai.com</a>."
+        ]
       },
-      "dataCollection": {
-        "title": "Gegevensverzameling",
-        "content": "Wij verzamelen de volgende soorten informatie:",
-        "items": {
-          "calculations": "Belastingberekening gegevens (niet opgeslagen)",
-          "technical": "Technische informatie over uw bezoek",
-          "cookies": "Cookie voorkeuren en instellingen"
-        }
+      {
+        "title": "Je berekening blijft in je browser",
+        "paragraphs": [
+          "De calculator rekent volledig in je browser. De bedragen die je invult, sturen we niet naar een server en we slaan ze niet op.",
+          "Deel je een berekening via 'Deel berekening', dan staan je bedragen in de link zelf. Iedereen die de link krijgt, ziet die bedragen."
+        ]
       },
-      "dataUse": {
-        "title": "Gebruik van uw gegevens",
-        "content": "We gebruiken uw gegevens voor:",
-        "items": {
-          "service": "Het aanbieden van onze belastingcalculator",
-          "improvement": "Het verbeteren van onze website en diensten",
-          "communication": "Communicatie wanneer nodig"
-        }
+      {
+        "title": "Welke gegevens we verwerken",
+        "paragraphs": [
+          "<strong>Hosting.</strong> De site draait bij Vercel. Vercel verwerkt technische gegevens zoals je IP-adres en browsertype om de pagina's te kunnen leveren.",
+          "<strong>Gebruiksstatistieken.</strong> Met Amplitude meten we welke pagina's en onderdelen worden gebruikt. Dat gebeurt alleen nadat je daarvoor toestemming hebt gegeven. Amplitude slaat de gegevens op in de Verenigde Staten.",
+          "<strong>E-mailmelding.</strong> Meld je je aan voor een bericht over nieuwe tarieven, dan bewaren we je e-mailadres bij Resend, onze e-maildienst. We gebruiken het alleen voor dat bericht. Wil je je afmelden of je adres laten verwijderen, mail ons dan.",
+          "<strong>Advertenties.</strong> We tonen advertenties via Google AdSense. Hoe dat werkt, lees je hieronder."
+        ]
       },
-      "dataSharing": {
-        "title": "Delen van gegevens",
-        "content": "We delen uw gegevens met:",
-        "items": {
-          "thirdParty": "Externe dienstverleners (Google Analytics, Google AdSense)",
-          "legal": "Wanneer wettelijk vereist"
-        }
+      {
+        "title": "Advertenties en cookies van Google",
+        "paragraphs": [
+          "Externe leveranciers, waaronder Google, gebruiken cookies om advertenties te tonen op basis van eerdere bezoeken van een gebruiker aan deze website of andere websites.",
+          "Met de advertentiecookies van Google kunnen Google en zijn partners advertenties tonen op basis van je bezoek aan deze site en andere sites op internet.",
+          "Je kunt gepersonaliseerde advertenties uitzetten via <a href='https://adssettings.google.com' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Advertentie-instellingen van Google</a>. Je kunt ook het gebruik van cookies door externe leveranciers voor gepersonaliseerde advertenties uitzetten via <a href='https://www.aboutads.info' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>www.aboutads.info</a>.",
+          "Google kan ook advertenties van andere advertentienetwerken tonen. Welke partijen dat zijn, zie je in de toestemmingsmelding die je bij je eerste bezoek krijgt. Daar kun je ze ook per partij weigeren. Lees meer over <a href='https://policies.google.com/technologies/partner-sites' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>hoe Google gegevens gebruikt van sites die zijn diensten gebruiken</a>."
+        ]
       },
-      "cookies": {
-        "title": "Cookies",
-        "content": "We gebruiken cookies om uw ervaring op onze website te verbeteren.",
-        "policyLink": "Lees ons Cookiebeleid"
+      {
+        "title": "Je toestemming aanpassen",
+        "paragraphs": [
+          "Je kiest bij je eerste bezoek of je statistieken en gepersonaliseerde advertenties toestaat. Je past die keuze altijd aan via de link 'Privacy- en cookie-instellingen' onderaan elke pagina. Welke cookies we gebruiken, staat in het <a href='/cookies' class='text-accent-500 hover:underline'>cookiebeleid</a>."
+        ]
       },
-      "rights": {
-        "title": "Uw rechten",
-        "content": "Onder de AVG heeft u de volgende rechten:",
-        "items": {
-          "access": "Recht op inzage van uw gegevens",
-          "rectification": "Recht op correctie van uw gegevens",
-          "erasure": "Recht op vergetelheid",
-          "restriction": "Recht op beperking van verwerking",
-          "portability": "Recht op dataportabiliteit"
-        }
+      {
+        "title": "Je rechten",
+        "paragraphs": [
+          "Je mag ons vragen welke gegevens we van je hebben, en je mag vragen ze te verbeteren of te verwijderen. Je mag ook vragen de verwerking te beperken of je gegevens mee te nemen. Mail ons daarvoor.",
+          "Ben je het niet eens met hoe we met je gegevens omgaan, dan kun je een klacht indienen bij de <a href='https://www.autoriteitpersoonsgegevens.nl' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Autoriteit Persoonsgegevens</a>."
+        ]
       },
-      "contact": {
-        "title": "Contact",
-        "content": "Voor privacy-gerelateerde vragen kunt u contact met ons opnemen via:"
-      },
-      "updates": {
-        "title": "Updates van dit beleid",
-        "content": "We kunnen dit privacybeleid van tijd tot tijd bijwerken. Eventuele wijzigingen worden op deze pagina geplaatst."
+      {
+        "title": "Wijzigingen",
+        "paragraphs": [
+          "Verandert er iets aan de diensten die we gebruiken, dan passen we dit beleid aan. De datum hieronder laat zien wanneer dat voor het laatst gebeurde."
+        ]
       }
-    },
-    "lastUpdated": "Laatst bijgewerkt"
+    ]
   },
   "cookies": {
     "title": "Cookiebeleid",

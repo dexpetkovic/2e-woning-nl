@@ -126,64 +126,60 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "description": "Privacy Policy for 2e-woning.nl - Learn how we protect your data",
-    "sections": {
-      "introduction": {
-        "title": "Introduction",
-        "content": "At 2e-woning.nl, we take your privacy seriously. This policy explains how we collect, use, and protect your personal information."
+    "description": "Which data 2e-woning.nl processes, which services help with that, and how to change your choices.",
+    "lastUpdated": "Last updated",
+    "sections": [
+      {
+        "title": "Who is responsible",
+        "paragraphs": [
+          "2e-woning.nl is made by Dejan Petković through Elands AI. Elands AI is responsible for the processing of personal data on this site. You can reach us at <a href='mailto:hello@elands-ai.com' class='text-accent-500 hover:underline'>hello@elands-ai.com</a>."
+        ]
       },
-      "dataCollection": {
-        "title": "Data Collection",
-        "content": "We collect the following types of information:",
-        "items": {
-          "calculations": "Tax calculation data (not stored)",
-          "technical": "Technical information about your visit",
-          "cookies": "Cookie preferences and settings"
-        }
+      {
+        "title": "Your calculation stays in your browser",
+        "paragraphs": [
+          "The calculator runs entirely in your browser. We don't send the amounts you enter to a server, and we don't store them.",
+          "If you share a calculation with 'Share calculation', your amounts are part of the link itself. Anyone who gets the link can see them."
+        ]
       },
-      "dataUse": {
-        "title": "How We Use Your Data",
-        "content": "We use your data for:",
-        "items": {
-          "service": "Providing our tax calculation service",
-          "improvement": "Improving our website and services",
-          "communication": "Communicating with you when necessary"
-        }
+      {
+        "title": "Which data we process",
+        "paragraphs": [
+          "<strong>Hosting.</strong> The site runs on Vercel. Vercel processes technical data such as your IP address and browser type to deliver the pages.",
+          "<strong>Usage statistics.</strong> We use Amplitude to measure which pages and features are used. This only happens after you give consent. Amplitude stores the data in the United States.",
+          "<strong>Email notification.</strong> If you sign up for a message about new rates, we keep your email address at Resend, our email service. We only use it for that message. To unsubscribe or have your address deleted, email us.",
+          "<strong>Advertising.</strong> We show ads through Google AdSense. The next section explains how that works."
+        ]
       },
-      "dataSharing": {
-        "title": "Data Sharing",
-        "content": "We share your data with:",
-        "items": {
-          "thirdParty": "Third-party service providers (Google Analytics, Google AdSense)",
-          "legal": "When required by law"
-        }
+      {
+        "title": "Google advertising and cookies",
+        "paragraphs": [
+          "Third party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites.",
+          "Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and other sites on the Internet.",
+          "You may opt out of personalised advertising by visiting <a href='https://adssettings.google.com' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Google Ads Settings</a>. You can also opt out of a third-party vendor's use of cookies for personalised advertising by visiting <a href='https://www.aboutads.info' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>www.aboutads.info</a>.",
+          "Google may also show ads from other ad networks. You can see which ones in the consent message on your first visit, and you can refuse each of them there. Read more about <a href='https://policies.google.com/technologies/partner-sites' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>how Google uses information from sites that use its services</a>."
+        ]
       },
-      "cookies": {
-        "title": "Cookies",
-        "content": "We use cookies to improve your experience on our website.",
-        "policyLink": "Read our Cookie Policy"
+      {
+        "title": "Changing your consent",
+        "paragraphs": [
+          "On your first visit you choose whether to allow statistics and personalised ads. You can change that choice at any time with the 'Privacy and cookie settings' link at the bottom of every page. The <a href='/en/cookies' class='text-accent-500 hover:underline'>cookie policy</a> lists the cookies we use."
+        ]
       },
-      "rights": {
-        "title": "Your Rights",
-        "content": "Under GDPR, you have the following rights:",
-        "items": {
-          "access": "Right to access your data",
-          "rectification": "Right to correct your data",
-          "erasure": "Right to erasure ('right to be forgotten')",
-          "restriction": "Right to restrict processing",
-          "portability": "Right to data portability"
-        }
+      {
+        "title": "Your rights",
+        "paragraphs": [
+          "You can ask us which data we hold about you, and ask us to correct or delete it. You can also ask us to restrict processing or to give you a copy of your data. Email us to do so.",
+          "If you disagree with how we handle your data, you can file a complaint with the Dutch data protection authority, the <a href='https://www.autoriteitpersoonsgegevens.nl/en' class='text-accent-500 hover:underline' target='_blank' rel='noopener noreferrer'>Autoriteit Persoonsgegevens</a>."
+        ]
       },
-      "contact": {
-        "title": "Contact Us",
-        "content": "For any privacy-related questions, please contact us at:"
-      },
-      "updates": {
-        "title": "Updates to This Policy",
-        "content": "We may update this privacy policy from time to time. Any changes will be posted on this page."
+      {
+        "title": "Changes",
+        "paragraphs": [
+          "When the services we use change, we update this policy. The date below shows when that last happened."
+        ]
       }
-    },
-    "lastUpdated": "Last updated"
+    ]
   },
   "cookies": {
     "title": "Cookie Policy",
