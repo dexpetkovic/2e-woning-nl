@@ -7,6 +7,7 @@ const SITEMAP_PAGE_PATHS = [
   '/',
   '/box3-uitleg',
   '/box3-tips',
+  '/emigreren-koopwoning',
   '/rechtbank',
   '/over',
   '/contact',
