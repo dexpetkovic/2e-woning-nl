@@ -442,6 +442,9 @@
     "rateInvestments": "Investments and real estate",
     "rateDebts": "Debts",
     "ratesSource": "Source: Belastingdienst, box 3 income calculation {{year}}",
-    "faqTitle": "Frequently asked questions"
+    "faqTitle": "Frequently asked questions",
+    "authorTitle": "Who's behind this",
+    "authorBody": "I'm Dejan Petković, an AI engineer living in the Netherlands. I built this calculator after a friend asked me to check his box 3 assessment. I'm not a tax adviser, so every figure links to a source you can check yourself.",
+    "authorLink": "More about me"
   }
 }

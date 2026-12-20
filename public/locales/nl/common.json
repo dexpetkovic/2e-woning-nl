@@ -442,6 +442,9 @@
     "rateInvestments": "Beleggingen en vastgoed",
     "rateDebts": "Schulden",
     "ratesSource": "Bron: Belastingdienst, berekening box 3-inkomen {{year}}",
-    "faqTitle": "Veelgestelde vragen"
+    "faqTitle": "Veelgestelde vragen",
+    "authorTitle": "Wie hier achter zit",
+    "authorBody": "Ik ben Dejan Petković, AI engineer in Nederland. Ik bouwde deze calculator nadat een vriend me vroeg zijn box 3-aanslag te controleren. Ik ben geen belastingadviseur, dus elk cijfer heeft een bron die je zelf kunt nalezen.",
+    "authorLink": "Meer over mij"
   }
 }

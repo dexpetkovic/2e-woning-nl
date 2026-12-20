@@ -413,6 +413,16 @@ const Home = () => {
                 </details>
               ))}
             </div>
+            <div className="mt-12 flex items-start gap-4 rounded-2xl bg-white p-5 md:p-6">
+              <div aria-hidden="true" className="flex-none w-10 h-10 rounded-full bg-appleGray-100 flex items-center justify-center text-sm font-semibold text-accent-600">
+                DP
+              </div>
+              <div>
+                <h2 className="text-[17px] leading-snug font-semibold tracking-normal">{t('home.authorTitle')}</h2>
+                <p className="mt-1 text-[15px] text-appleGray-600 leading-relaxed">{t('home.authorBody')}</p>
+                <Link href="/over" className="mt-2 inline-block text-[15px] text-accent-500 no-underline hover:underline">{t('home.authorLink')} ›</Link>
+              </div>
+            </div>
           </div>
         </section>
 
