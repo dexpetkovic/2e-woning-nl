@@ -112,7 +112,13 @@
     "taxCalculator": "Box 3 Tax Calculator",
     "copyright": "Elands AI. All rights reserved.",
     "disclaimer": "This calculator is intended as a tool. Always consult a tax advisor for your specific situation.",
-    "privacySettings": "Privacy and cookie settings"
+    "privacySettings": "Privacy and cookie settings",
+    "siteHeading": "Site",
+    "blogHeading": "Blog",
+    "privacyHeading": "Privacy",
+    "author": "Made by Dejan Petković",
+    "notAdvice": "A tool, not tax advice",
+    "about": "About the author"
   },
   "optional": "Optional",
   "language": "Language",
@@ -257,7 +263,8 @@
     "rechtbank": "Box 3 & Court",
     "over": "About",
     "contact": "Contact",
-    "emigrationArticle": "Emigrating with your own home"
+    "calculator": "Calculator",
+    "blog": "Blog"
   },
   "faq": {
     "title": "Frequently asked questions about Box 3",
@@ -310,29 +317,11 @@
       }
     ]
   },
-  "moreLezen": {
-    "title": "Read more",
-    "items": [
-      {
-        "href": "/box3-uitleg",
-        "title": "Box 3 explained",
-        "desc": "What it is, how it works and why it seems so complicated."
-      },
-      {
-        "href": "/box3-tips",
-        "title": "How to reduce your Box 3 tax",
-        "desc": "5 legal ways to pay less."
-      },
-      {
-        "href": "/rechtbank",
-        "title": "Box 3 & the Courts",
-        "desc": "From the Christmas ruling to the new system in 2029."
-      }
-    ]
-  },
   "timeline": {
     "title": "What changes for you",
     "intro": "On 15 December 2026 the Dutch Senate passed the new box 3 law. The rules change in three steps. The amounts use what you entered above. Every fact has a source number, and the assumptions are listed below the cards.",
+    "detailsToggle": "More details, assumptions and sources",
+    "moreDetailsTitle": "Also worth knowing",
     "baseline": "Starting point",
     "estimate": "estimate",
     "noChange": "Same as now",
@@ -415,5 +404,44 @@
   },
   "citation": {
     "popoverTitle": "Sources"
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog about box 3, wealth and your home",
+    "metaDescription": "Articles about Dutch box 3, the new system from 2029, court rulings and what to do with your home when you emigrate. In plain language, with sources.",
+    "intro": "Dutch box 3 explained in plain language. Every article lists its sources, so you can check it yourself.",
+    "readingTime": "{{minutes}} min read",
+    "readArticle": "Read article",
+    "allArticles": "All articles",
+    "backToBlog": "Blog",
+    "homeTitle": "From the blog",
+    "articles": {
+      "emigration": {
+        "title": "Emigrating with your own home: rent it out or sell?",
+        "description": "What you're allowed to do with your Amsterdam apartment when you move abroad, and what renting it out costs in tax."
+      },
+      "explained": {
+        "title": "Box 3 explained",
+        "description": "What box 3 is, how the deemed return works and why it feels so complicated."
+      },
+      "tips": {
+        "title": "How to lower your box 3",
+        "description": "Six choices that really make a difference, and a few popular tips that don't."
+      },
+      "courts": {
+        "title": "Box 3 and the courts",
+        "description": "From the 2021 Christmas ruling to the new system in 2029, in plain language."
+      }
+    }
+  },
+  "home": {
+    "stepByStepTitle": "Step by step",
+    "stepByStepIntro": "This is how the Belastingdienst gets to the amount: per category, with exemptions, the debt threshold, the split with your partner and the treaty reduction for foreign property.",
+    "ratesTitle": "Deemed returns {{year}}",
+    "rateSavings": "Savings",
+    "rateInvestments": "Investments and real estate",
+    "rateDebts": "Debts",
+    "ratesSource": "Source: Belastingdienst, box 3 income calculation {{year}}",
+    "faqTitle": "Frequently asked questions"
   }
 }

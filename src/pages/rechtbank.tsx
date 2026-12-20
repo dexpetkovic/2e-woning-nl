@@ -5,6 +5,7 @@ import { useTranslation } from 'next-i18next';
 import { NextSeo } from 'next-seo';
 import Link from 'next/link';
 import Script from 'next/script';
+import BlogBackLink from '@/components/BlogBackLink';
 
 export const getStaticProps: GetStaticProps = async ({ locale }) => ({
   props: {
@@ -75,6 +76,7 @@ const Rechtbank: React.FC = () => {
       <main className="min-h-screen bg-appleGray-50">
         <section>
           <div className="max-w-3xl mx-auto px-6 pt-16 pb-10 text-center">
+            <div className="mb-6"><BlogBackLink /></div>
             <h1 className="text-4xl md:text-5xl font-semibold text-appleGray-900 mb-4 tracking-tight">
               {t('hero.title')}
             </h1>
