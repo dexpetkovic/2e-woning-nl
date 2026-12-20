@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next';
 import LanguageSwitcher from './LanguageSwitcher';
+import { BLOG_INDEX_PATH, isBlogPath } from '@/utils/blogArticles';
 
 const Navigation: React.FC = () => {
   const { t } = useTranslation('common');
@@ -22,13 +23,14 @@ const Navigation: React.FC = () => {
     return () => { document.body.style.overflow = 'unset'; };
   }, [isOpen]);
 
-  const isActive = (path: string) => router.pathname === path;
+  // The blog link stays highlighted on every article page.
+  const isActive = (path: string) =>
+    path === BLOG_INDEX_PATH ? isBlogPath(router.pathname) : router.pathname === path;
 
   const links = [
-    { href: '/', label: t('navigation.home') },
-    { href: '/box3-uitleg', label: 'Box 3 uitgelegd' },
-    { href: '/rechtbank', label: t('navigation.rechtbank') },
-    { href: '/over', label: 'Over' },
+    { href: '/', label: t('navigation.calculator') },
+    { href: BLOG_INDEX_PATH, label: t('navigation.blog') },
+    { href: '/over', label: t('navigation.over') },
     { href: '/contact', label: t('navigation.contact') },
   ];
 
@@ -43,12 +45,13 @@ const Navigation: React.FC = () => {
               </span>
             </Link>
 
-            <div className="hidden md:flex items-center gap-7 text-xs text-appleGray-900">
+            <div className="hidden md:flex items-center gap-8 text-[13px] text-appleGray-900">
               {links.map((l) => (
                 <Link
                   key={l.href}
                   href={l.href}
-                  className={`no-underline transition-opacity hover:opacity-100 ${ isActive(l.href) ? 'opacity-100' : 'opacity-70' }`}
+                  aria-current={isActive(l.href) ? 'page' : undefined}
+                  className={`no-underline transition-opacity hover:opacity-100 ${ isActive(l.href) ? 'opacity-100 font-medium' : 'opacity-70' }`}
                 >
                   {l.label}
                 </Link>

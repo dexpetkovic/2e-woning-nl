@@ -40,6 +40,9 @@ interface CitedPoint {
   sourceIds: SourceId[];
 }
 
+// Each card shows its first points; the rest move into the details panel under the cards.
+const VISIBLE_POINTS_PER_PHASE = 2;
+
 const ASSUMPTION_KEYS = ['year2028', 'interest', 'ownUse', 'investments', 'topRate', 'treaty', 'notModelled'] as const;
 
 const formatWholeEuro = (amount: number) => `€${Math.round(amount).toLocaleString('nl-NL')}`;
@@ -93,8 +96,6 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
       amount: taxNewSystem,
       difference: taxNewSystem - taxNow,
       points: [
-        { text: t('timeline.newSystem.point1', { rate: formatPercent(NEW_SYSTEM_RULES.OWN_USE_REAL_ESTATE_RATE) }), sourceIds: ['explanatoryMemorandum'] },
-        { text: t('timeline.newSystem.point2'), sourceIds: ['rijksoverheidPlans', 'capitalGainsAmendment'] },
         {
           text: t('timeline.newSystem.point3', {
             taxFree: formatWholeEuro(NEW_SYSTEM_RULES.TAX_FREE_RESULT_PER_PERSON),
@@ -104,6 +105,8 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
           }),
           sourceIds: ['rijksoverheidPlans'],
         },
+        { text: t('timeline.newSystem.point1', { rate: formatPercent(NEW_SYSTEM_RULES.OWN_USE_REAL_ESTATE_RATE) }), sourceIds: ['explanatoryMemorandum'] },
+        { text: t('timeline.newSystem.point2'), sourceIds: ['rijksoverheidPlans', 'capitalGainsAmendment'] },
         { text: t('timeline.newSystem.point4'), sourceIds: ['explanatoryMemorandum'] },
         { text: t('timeline.newSystem.point5'), sourceIds: ['explanatoryMemorandum', 'senateVote'] },
       ],
@@ -114,6 +117,23 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
   phases.forEach((phase) => phase.points.forEach((point) => point.sourceIds.forEach((sourceId) => {
     if (!citedSourceIds.includes(sourceId)) citedSourceIds.push(sourceId);
   })));
+
+  const extraPointsByPhase = phases
+    .map((phase) => ({ years: phase.years, points: phase.points.slice(VISIBLE_POINTS_PER_PHASE) }))
+    .filter((phaseExtras) => phaseExtras.points.length > 0);
+
+  const renderCitedPoint = (point: CitedPoint) => (
+    <>
+      {point.text}
+      <SourceChip
+        sources={point.sourceIds.map((sourceId) => ({
+          label: t(`timeline.sourceLabels.${sourceId}`),
+          title: t(`timeline.sources.${sourceId}`),
+          href: SOURCE_URL_BY_ID[sourceId],
+        }))}
+      />
+    </>
+  );
 
   const realisedReturnFillPercent =
     ((realisedInvestmentReturnPercent - REALISED_RETURN_MIN_PERCENT) / (REALISED_RETURN_MAX_PERCENT - REALISED_RETURN_MIN_PERCENT)) * 100;
@@ -149,21 +169,9 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
                   : t(phase.difference > 0 ? 'timeline.moreThanNow' : 'timeline.lessThanNow', { amount: formatWholeEuro(Math.abs(phase.difference)) })}
             </p>
 
-            <ul className="mt-5 pt-5 border-t border-appleGray-100 space-y-2 text-[15px] text-appleGray-700 leading-snug">
-              {phase.points.map((point) => (
-                <li key={point.text} className="flex gap-2">
-                  <span aria-hidden className="text-appleGray-400">·</span>
-                  <span>
-                    {point.text}
-                    <SourceChip
-                      sources={point.sourceIds.map((sourceId) => ({
-                        label: t(`timeline.sourceLabels.${sourceId}`),
-                        title: t(`timeline.sources.${sourceId}`),
-                        href: SOURCE_URL_BY_ID[sourceId],
-                      }))}
-                    />
-                  </span>
-                </li>
+            <ul className="mt-5 pt-5 border-t border-appleGray-100 space-y-3 text-[15px] text-appleGray-700 leading-snug">
+              {phase.points.slice(0, VISIBLE_POINTS_PER_PHASE).map((point) => (
+                <li key={point.text}>{renderCitedPoint(point)}</li>
               ))}
             </ul>
 
@@ -193,37 +201,58 @@ const TaxChangeTimeline: React.FC<TaxChangeTimelineProps> = ({
         ))}
       </ol>
 
-      <div className="mt-10 grid md:grid-cols-2 gap-10 text-[15px] text-appleGray-600 leading-relaxed">
-        <div>
-          <h3 className="text-[19px] font-semibold text-appleGray-900 mb-3">{t('timeline.assumptionsTitle')}</h3>
-          <p className="mb-3">{t('timeline.assumptionsIntro')}</p>
-          <ul className="list-disc pl-5 space-y-2">
-            {ASSUMPTION_KEYS.map((assumptionKey) => (
-              <li key={assumptionKey}>
-                {t(`timeline.assumptions.${assumptionKey}`, {
-                  savingsRate: formatPercent(TAX_RATES_2027.BANK_SAVINGS_RATE),
-                  debtRate: formatPercent(TAX_RATES_2027.DEBT_RATE),
-                  rate: formatPercent(NEW_SYSTEM_RULES.OWN_USE_REAL_ESTATE_RATE),
-                  threshold: formatWholeEuro(NEW_SYSTEM_RULES.TOP_RATE_THRESHOLD_PER_PERSON),
-                })}
-              </li>
-            ))}
-          </ul>
+      <details className="group mt-4 rounded-2xl bg-white">
+        <summary className="flex items-center justify-between gap-4 px-6 py-4 cursor-pointer list-none text-[15px] text-appleGray-900">
+          {t('timeline.detailsToggle')}
+          <svg className="w-4 h-4 text-appleGray-500 transition-transform group-open:rotate-180 flex-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </summary>
+        <div className="px-6 pb-8 pt-2 grid md:grid-cols-3 gap-10 text-[15px] text-appleGray-600 leading-relaxed">
+          <div>
+            <h3 className="text-[17px] font-semibold text-appleGray-900 mb-3">{t('timeline.moreDetailsTitle')}</h3>
+            <div className="space-y-4">
+              {extraPointsByPhase.map((phaseExtras) => (
+                <div key={phaseExtras.years}>
+                  <p className="text-[13px] text-appleGray-500 tabular-nums mb-1">{phaseExtras.years}</p>
+                  <ul className="space-y-2 text-appleGray-700">
+                    {phaseExtras.points.map((point) => <li key={point.text}>{renderCitedPoint(point)}</li>)}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div>
+            <h3 className="text-[17px] font-semibold text-appleGray-900 mb-3">{t('timeline.assumptionsTitle')}</h3>
+            <p className="mb-3">{t('timeline.assumptionsIntro')}</p>
+            <ul className="list-disc pl-5 space-y-2">
+              {ASSUMPTION_KEYS.map((assumptionKey) => (
+                <li key={assumptionKey}>
+                  {t(`timeline.assumptions.${assumptionKey}`, {
+                    savingsRate: formatPercent(TAX_RATES_2027.BANK_SAVINGS_RATE),
+                    debtRate: formatPercent(TAX_RATES_2027.DEBT_RATE),
+                    rate: formatPercent(NEW_SYSTEM_RULES.OWN_USE_REAL_ESTATE_RATE),
+                    threshold: formatWholeEuro(NEW_SYSTEM_RULES.TOP_RATE_THRESHOLD_PER_PERSON),
+                  })}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-[17px] font-semibold text-appleGray-900 mb-3">{t('timeline.sourcesTitle')}</h3>
+            <ul className="space-y-3">
+              {citedSourceIds.map((sourceId) => (
+                <li key={sourceId}>
+                  <a href={SOURCE_URL_BY_ID[sourceId]} target="_blank" rel="noopener noreferrer" className="group/source block">
+                    <span className="block font-semibold text-appleGray-900 group-hover/source:text-accent-500">{t(`timeline.sourceLabels.${sourceId}`)}</span>
+                    <span className="block text-appleGray-600">{t(`timeline.sources.${sourceId}`)}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
-        <div>
-          <h3 className="text-[19px] font-semibold text-appleGray-900 mb-3">{t('timeline.sourcesTitle')}</h3>
-          <ul className="space-y-3">
-            {citedSourceIds.map((sourceId) => (
-              <li key={sourceId}>
-                <a href={SOURCE_URL_BY_ID[sourceId]} target="_blank" rel="noopener noreferrer" className="group block">
-                  <span className="block font-semibold text-appleGray-900 group-hover:text-accent-500">{t(`timeline.sourceLabels.${sourceId}`)}</span>
-                  <span className="block text-appleGray-600">{t(`timeline.sources.${sourceId}`)}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
+      </details>
     </div>
   );
 };

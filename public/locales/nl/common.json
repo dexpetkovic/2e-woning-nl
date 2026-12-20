@@ -112,7 +112,13 @@
     "taxCalculator": "Box 3 Belastingcalculator",
     "copyright": "Elands AI. Alle rechten voorbehouden.",
     "disclaimer": "Deze calculator is bedoeld als hulpmiddel. Raadpleeg altijd een belastingadviseur voor uw specifieke situatie.",
-    "privacySettings": "Privacy- en cookie-instellingen"
+    "privacySettings": "Privacy- en cookie-instellingen",
+    "siteHeading": "Site",
+    "blogHeading": "Blog",
+    "privacyHeading": "Privacy",
+    "author": "Gemaakt door Dejan Petković",
+    "notAdvice": "Hulpmiddel, geen fiscaal advies",
+    "about": "Over de auteur"
   },
   "optional": "Optioneel",
   "language": "Taal",
@@ -257,7 +263,8 @@
     "rechtbank": "Box 3 & Rechter",
     "over": "Over",
     "contact": "Contact",
-    "emigrationArticle": "Emigreren met een koopwoning"
+    "calculator": "Calculator",
+    "blog": "Blog"
   },
   "faq": {
     "title": "Veelgestelde vragen over Box 3",
@@ -310,29 +317,11 @@
       }
     ]
   },
-  "moreLezen": {
-    "title": "Meer lezen",
-    "items": [
-      {
-        "href": "/box3-uitleg",
-        "title": "Box 3 uitgelegd",
-        "desc": "Wat het is, hoe het werkt en waarom het zo ingewikkeld lijkt."
-      },
-      {
-        "href": "/box3-tips",
-        "title": "Zo verlaag je je Box 3 belasting",
-        "desc": "5 legale manieren om minder te betalen."
-      },
-      {
-        "href": "/rechtbank",
-        "title": "Box 3 & de Rechter",
-        "desc": "Van het Kerstarrest tot het nieuwe stelsel in 2029."
-      }
-    ]
-  },
   "timeline": {
     "title": "Wat verandert er voor jou",
     "intro": "Op 15 december 2026 nam de Eerste Kamer de nieuwe box 3 aan. De regels veranderen in drie stappen. De bedragen gebruiken wat je hierboven hebt ingevuld. Elk feit heeft een bronnummer, en de aannames staan onder de kaarten.",
+    "detailsToggle": "Meer details, aannames en bronnen",
+    "moreDetailsTitle": "Ook goed om te weten",
     "baseline": "Vergelijkingspunt",
     "estimate": "schatting",
     "noChange": "Gelijk aan nu",
@@ -415,5 +404,47 @@
   },
   "citation": {
     "popoverTitle": "Bronnen"
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog over box 3, vermogen en je woning",
+    "metaDescription": "Artikelen over box 3, het nieuwe stelsel vanaf 2029, rechtspraak en wat je doet met je woning als je emigreert. In gewone taal, met bronnen.",
+    "intro": "Uitleg over box 3 in gewone taal. Elk artikel noemt zijn bronnen, zodat je het zelf kunt nalezen.",
+    "readingTime": "{{minutes}} min lezen",
+    "readArticle": "Lees artikel",
+    "allArticles": "Alle artikelen",
+    "backToBlog": "Blog",
+    "homeTitle": "Uit de blog",
+    "articles": {
+      "emigration": {
+        "title": "Emigreren met een koopwoning: verhuren of verkopen?",
+        "description": "Wat mag je met je Amsterdamse appartement als je naar het buitenland gaat, en wat kost verhuren aan belasting?"
+      },
+      "explained": {
+        "title": "Box 3 uitgelegd",
+        "description": "Wat box 3 is, hoe het fictief rendement werkt en waarom het zo ingewikkeld lijkt."
+      },
+      "tips": {
+        "title": "Zo verlaag je je box 3",
+        "description": "Zes keuzes die echt verschil maken, en een paar bekende tips die niets opleveren."
+      },
+      "courts": {
+        "title": "Box 3 en de rechter",
+        "description": "Van het Kerstarrest in 2021 tot het nieuwe stelsel in 2029, in gewone taal."
+      }
+    }
+  },
+  "home": {
+    "stepByStepTitle": "Stap voor stap",
+    "stepByStepIntro": "Zo komt de Belastingdienst tot het bedrag: per categorie, met vrijstellingen, de schuldendrempel, de verdeling met je partner en de verdragskorting voor buitenlands vastgoed.",
+    "ratesTitle": "Fictieve rendementen {{year}}",
+    "rateSavings": "Spaargeld",
+    "rateInvestments": "Beleggingen en vastgoed",
+    "rateDebts": "Schulden",
+    "ratesSource": "Bron: Belastingdienst, berekening box 3-inkomen {{year}}",
+    "faqTitle": "Veelgestelde vragen",
+    "authorTitle": "Wie hier achter zit",
+    "authorBody": "Ik ben Dejan Petković, AI engineer in Nederland. Ik bouwde deze calculator nadat een vriend me vroeg zijn box 3-aanslag te controleren. Ik ben geen belastingadviseur, dus elk cijfer heeft een bron die je zelf kunt nalezen.",
+    "authorLink": "Meer over mij"
   }
 }

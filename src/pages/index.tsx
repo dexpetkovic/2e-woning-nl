@@ -9,6 +9,8 @@ import AmountSlider from '@/components/AmountSlider';
 import ResultCard from '@/components/ResultCard';
 import TaxChangeTimeline from '@/components/TaxChangeTimeline';
 import AdBanner from '@/components/AdBanner';
+import BlogArticleCard from '@/components/BlogArticleCard';
+import { BLOG_ARTICLES, BLOG_INDEX_PATH } from '@/utils/blogArticles';
 import CompanyInfo from '@/components/CompanyInfo';
 import EmailCapture from '@/components/EmailCapture';
 import { Assets, TaxYear, calculateBox3TaxForYear, estimateBox3TaxFromNewSystem, NEW_SYSTEM_START_YEAR, getThresholdsForYear, TaxCalculationResult, TAX_RATES_2024, TAX_RATES_2025, TAX_RATES_2026, BELASTINGDIENST_BOX3_URL_BY_YEAR } from '@/utils/taxCalculations';
@@ -18,6 +20,7 @@ import { trackEvent, AnalyticsEvent } from '@/utils/analytics';
 
 const GOOGLE_ADSENSE_CLIENT = process.env.NEXT_PUBLIC_GOOGLE_ADSENSE_CLIENT || '';
 const GOOGLE_ADSENSE_SLOT_HORIZONTAL = process.env.NEXT_PUBLIC_GOOGLE_ADSENSE_SLOT_HORIZONTAL || '';
+const HOME_BLOG_TEASER_COUNT = 3;
 
 export const getStaticProps: GetStaticProps = async ({ locale }) => {
   try {
@@ -56,7 +59,6 @@ const RATES_BY_YEAR: Record<TaxYear, { savings: string; invest: string; debt: st
 };
 
 type FaqItem = { q: string; a: string; sources?: { label: string; href: string }[] };
-type MoreLezenItem = { href: string; title: string; desc: string };
 type PropertyLocation = 'nl' | 'treaty' | 'noTreaty';
 type PropertyEntry = { id: string; value: number; location: PropertyLocation; mortgage: number; hasMortgage: boolean; isPrimaryResidence: boolean };
 
@@ -64,7 +66,6 @@ const Home = () => {
   const { t } = useTranslation('common');
   const router = useRouter();
   const faqItems = t('faq.items', { returnObjects: true }) as FaqItem[];
-  const moreLezenItems = t('moreLezen.items', { returnObjects: true }) as MoreLezenItem[];
   const [copied, setCopied] = useState(false);
   const didInitFromUrl = useRef(false);
 
@@ -284,7 +285,6 @@ const Home = () => {
   };
 
   const currentRates = RATES_BY_YEAR[selectedYear];
-  const selectedYearThresholds = getThresholdsForYear(selectedYear);
 
   return (
     <>
@@ -358,11 +358,10 @@ const Home = () => {
           <section id="detailed-result" className="bg-white px-5 md:px-8 py-16 md:py-20">
             <div className="max-w-[1024px] mx-auto">
               <h2 className="text-[32px] md:text-[40px] leading-tight font-semibold tracking-display mb-3">
-                Stap voor stap
+                {t('home.stepByStepTitle')}
               </h2>
               <p className="text-[17px] text-appleGray-500 max-w-[60ch] leading-relaxed mb-10">
-                Zo komt de Belastingdienst tot het bedrag: per categorie, met vrijstellingen, de
-                schuldendrempel, de verdeling met je partner en de verdragskorting voor buitenlands vastgoed.
+                {t('home.stepByStepIntro')}
               </p>
               <div className="grid lg:grid-cols-[2fr_1fr] gap-6 items-start">
                 <ResultCard
@@ -378,94 +377,24 @@ const Home = () => {
                   <CompanyInfo />
                 </div>
               </div>
+              <h3 className="mt-14 text-[21px] font-semibold tracking-display mb-4">{t('home.ratesTitle', { year: selectedYear })}</h3>
+              <div className="grid sm:grid-cols-3 gap-4">
+                <RateCell category={t('home.rateSavings')} rate={currentRates.savings} />
+                <RateCell category={t('home.rateInvestments')} rate={currentRates.invest} />
+                <RateCell category={t('home.rateDebts')} rate={currentRates.debt} />
+              </div>
+              <p className="mt-4 text-[13px] text-appleGray-500">
+                <a href={BELASTINGDIENST_BOX3_URL_BY_YEAR[selectedYear]} target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">
+                  {t('home.ratesSource', { year: selectedYear })}
+                </a>
+              </p>
             </div>
           </section>
         )}
 
-        <section id="hoe" className="bg-white px-5 md:px-8 py-16 md:py-24">
-          <div className="max-w-[1024px] mx-auto">
-            <h2 className="text-[32px] md:text-[40px] leading-tight font-semibold tracking-display mb-3">Zo werkt het</h2>
-            <p className="text-[17px] text-appleGray-500 max-w-[60ch] leading-relaxed mb-12">
-              De Belastingdienst kijkt niet naar wat je werkelijk hebt verdiend. Ze gaan uit van een fictief
-              rendement per categorie. Deze calculator rekent die aanname voor je door, met alleen de cijfers
-              die je zelf invult.
-            </p>
-            <div className="grid md:grid-cols-3 gap-10">
-              {[
-                { title: 'Schuif je vermogen in', body: 'Spaargeld, beleggingen, een tweede woning, hypotheek en schulden. Gebruik voor vastgoed de WOZ-waarde, niet de marktwaarde. Dat scheelt vaak 10 tot 20 procent.' },
-                { title: 'Elke categorie krijgt zijn eigen percentage', body: `Spaargeld rekent met ${currentRates.savings}, beleggingen en vastgoed met ${currentRates.invest}, schulden met ${currentRates.debt}. Partnervrijstelling, jaartarieven en verdragslanden zitten erin.` },
-                { title: 'Zie direct wat je betaalt', body: 'Het bedrag verandert terwijl je schuift. De volledige berekening laat elke stap zien. Daaronder zie je wat je in 2027, 2028 en vanaf 2029 betaalt.' },
-              ].map((step) => (
-                <div key={step.title}>
-                  <h3 className="text-[21px] font-semibold tracking-display leading-snug mb-2">{step.title}</h3>
-                  <p className="text-[17px] text-appleGray-500 leading-relaxed">{step.body}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section id="tarieven" className="px-5 md:px-8 py-16 md:py-24">
-          <div className="max-w-[1024px] mx-auto">
-            <h2 className="text-[32px] md:text-[40px] leading-tight font-semibold tracking-display mb-3">
-              Fictieve rendementen {selectedYear}
-            </h2>
-            <p className="text-[17px] text-appleGray-500 max-w-[60ch] leading-relaxed mb-12">
-              Tot 2022 gebruikte de Belastingdienst één gemiddeld percentage voor alles. Het Kerstarrest
-              van december 2021 (<a href="https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1963" target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">ECLI:NL:HR:2021:1963</a>)
-              veranderde dat. Sinds 2023 zijn er drie categorieën, elk met een eigen percentage.
-            </p>
-            <div className="grid md:grid-cols-3 gap-4">
-              <RateCell
-                category="Spaargeld"
-                rate={currentRates.savings}
-                description="Bank- en spaartegoeden. Laag percentage, want spaarrentes zitten al jaren onder de twee procent. Het wijkt af van wat je werkelijk ontvangt, vaak in je nadeel."
-              />
-              <RateCell
-                category="Beleggingen en vastgoed"
-                rate={currentRates.invest}
-                description="Aandelen, obligaties en je tweede woning. Het percentage volgt langetermijngemiddelden, dus in een goed beursjaar ligt je werkelijke rendement vaak hoger en in een slecht jaar lager."
-              />
-              <RateCell
-                category="Schulden"
-                rate={currentRates.debt}
-                description={`Aftrekbaar van je grondslag. De eerste €${fmtEUR(selectedYearThresholds.DEBT_THRESHOLD_SINGLE)} (€${fmtEUR(selectedYearThresholds.DEBT_THRESHOLD_PARTNER)} met fiscale partner) telt niet mee, zodat kleine schulden buiten Box 3 blijven.`}
-              />
-            </div>
-            <p className="mt-6 text-[13px] text-appleGray-500">
-              Bron:{' '}
-              <a href={BELASTINGDIENST_BOX3_URL_BY_YEAR[selectedYear]} target="_blank" rel="noopener noreferrer" className="text-accent-500 hover:underline">
-                Belastingdienst, berekening box 3-inkomen {selectedYear}
-              </a>
-            </p>
-          </div>
-        </section>
-
-        <section id="waarom" className="bg-white px-5 md:px-8 py-16 md:py-24">
-          <div className="max-w-[680px] mx-auto">
-            <h2 className="text-[32px] md:text-[40px] leading-tight font-semibold tracking-display mb-6">Wie hier achter zit</h2>
-            <div className="space-y-4 text-[17px] text-appleGray-700 leading-relaxed">
-              <p>
-                Ik ben Dejan. Servisch van origine, woon in Nederland, AI engineer overdag, en de
-                bouwer van deze site in mijn vrije uren. 2e-woning.nl begon als een Excel-bestand
-                toen een vriend mij vroeg om zijn Box 3-aanslag te controleren. Drie avonden later
-                was er een rekenmodel; een paar maanden later een webversie. Dit is die webversie.
-              </p>
-              <p>
-                Geen advertenties verstopt tussen je cijfers, geen e-mail die je moet achterlaten,
-                geen advies waarvoor ik niet gekwalificeerd ben. Wel een eerlijke berekening van
-                wat de Belastingdienst gaat doen, en een paar pagina&apos;s uitleg in normaal Nederlands.
-              </p>
-              <p>
-                <Link href="/over" className="text-accent-500 hover:underline">Meer over de auteur ›</Link>
-              </p>
-            </div>
-          </div>
-        </section>
-
         <section id="faq" className="px-5 md:px-8 py-16 md:py-24">
           <div className="max-w-[680px] mx-auto">
-            <h2 className="text-[32px] md:text-[40px] leading-tight font-semibold tracking-display mb-8">Veelgestelde vragen</h2>
+            <h2 className="text-[32px] md:text-[40px] leading-tight font-semibold tracking-display mb-8">{t('home.faqTitle')}</h2>
             <div className="border-t border-appleGray-200">
               {faqItems.map((item, index) => (
                 <details key={index} className="group border-b border-appleGray-200">
@@ -484,19 +413,28 @@ const Home = () => {
                 </details>
               ))}
             </div>
+            <div className="mt-12 flex items-start gap-4 rounded-2xl bg-white p-5 md:p-6">
+              <div aria-hidden="true" className="flex-none w-10 h-10 rounded-full bg-appleGray-100 flex items-center justify-center text-sm font-semibold text-accent-600">
+                DP
+              </div>
+              <div>
+                <h2 className="text-[17px] leading-snug font-semibold tracking-normal">{t('home.authorTitle')}</h2>
+                <p className="mt-1 text-[15px] text-appleGray-600 leading-relaxed">{t('home.authorBody')}</p>
+                <Link href="/over" className="mt-2 inline-block text-[15px] text-accent-500 no-underline hover:underline">{t('home.authorLink')} ›</Link>
+              </div>
+            </div>
           </div>
         </section>
 
         <section className="bg-white px-5 md:px-8 py-16 md:py-24">
           <div className="max-w-[1024px] mx-auto">
-            <h2 className="text-[32px] md:text-[40px] leading-tight font-semibold tracking-display mb-8">{t('moreLezen.title')}</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {moreLezenItems.map((article) => (
-                <Link key={article.href} href={article.href} className="block rounded-2xl bg-appleGray-50 p-6 no-underline group transition-colors hover:bg-appleGray-100">
-                  <p className="text-[19px] font-semibold tracking-display text-appleGray-900 mb-2 leading-snug">{article.title}</p>
-                  <p className="text-[15px] text-appleGray-500 leading-relaxed mb-4">{article.desc}</p>
-                  <span className="text-[15px] text-accent-500 group-hover:underline">Lees verder ›</span>
-                </Link>
+            <div className="flex items-baseline justify-between gap-6 mb-8">
+              <h2 className="text-[32px] md:text-[40px] leading-tight font-semibold tracking-display">{t('blog.homeTitle')}</h2>
+              <Link href={BLOG_INDEX_PATH} className="flex-none text-[17px] text-accent-500 no-underline hover:underline">{t('blog.allArticles')} ›</Link>
+            </div>
+            <div className="grid md:grid-cols-3 gap-4 [&>a]:bg-appleGray-50">
+              {BLOG_ARTICLES.slice(0, HOME_BLOG_TEASER_COUNT).map((article) => (
+                <BlogArticleCard key={article.path} article={article} headingLevel="h3" />
               ))}
             </div>
             <AdBanner client={GOOGLE_ADSENSE_CLIENT} slot={GOOGLE_ADSENSE_SLOT_HORIZONTAL} className="mt-10" />
@@ -617,13 +555,7 @@ const CalculatorCard: React.FC<CalculatorCardProps> = ({
             </div>
             <button type="button" onClick={onCalculate} className="btn btn-primary flex-none lg:hidden">{t('calculator.showCalculationShort')}</button>
           </div>
-          <dl className="hidden lg:block mt-6 border-t border-appleGray-100 text-[15px]">
-            <SummaryRow term={t('calculator.netAssets')} amount={`€${fmtEUR(previewResult.taxBase)}`} />
-            <SummaryRow term={t('calculator.taxFreeAllowance')} amount={`−€${fmtEUR(previewResult.taxBase - previewResult.savingsAndInvestmentBase)}`} />
-            <SummaryRow term={t('calculator.taxableAssets')} amount={`€${fmtEUR(previewResult.savingsAndInvestmentBase)}`} />
-            <SummaryRow term={t('results.taxableReturn')} amount={`€${fmtEUR(previewResult.taxableReturn)}`} />
-          </dl>
-          <a href="#wat-verandert" className="hidden lg:flex mt-4 items-center justify-between gap-4 rounded-xl bg-appleGray-50 px-4 py-3 text-[15px] hover:bg-appleGray-100 transition-colors">
+          <a href="#wat-verandert" className="hidden lg:flex mt-6 items-center justify-between gap-4 rounded-xl bg-appleGray-50 px-4 py-3 text-[15px] hover:bg-appleGray-100 transition-colors">
             <span className="text-appleGray-700">{t('timeline.asideLabel', { year: NEW_SYSTEM_START_YEAR })}</span>
             <span className="font-semibold tabular-nums">€{fmtEUR(newSystemTaxAmount)} <span aria-hidden className="text-accent-500">›</span></span>
           </a>
@@ -663,13 +595,6 @@ const SwitchRow: React.FC<{ label: string; hint?: string; checked: boolean; onTo
       {hint && <p className="text-[13px] text-appleGray-500 mt-0.5">{hint}</p>}
     </div>
     <button type="button" role="switch" aria-checked={checked} aria-label={label} onClick={onToggle} className="switch" />
-  </div>
-);
-
-const SummaryRow: React.FC<{ term: string; amount: string }> = ({ term, amount }) => (
-  <div className="flex justify-between py-2.5 border-b border-appleGray-100 last:border-b-0">
-    <dt className="text-appleGray-500">{term}</dt>
-    <dd className="tabular-nums">{amount}</dd>
   </div>
 );
 
@@ -744,11 +669,10 @@ const PropertyGroup: React.FC<PropertyGroupProps> = ({ entry, index, canRemove, 
   );
 };
 
-const RateCell: React.FC<{ category: string; rate: string; description: string }> = ({ category, rate, description }) => (
-  <div className="rounded-2xl bg-white p-7">
+const RateCell: React.FC<{ category: string; rate: string }> = ({ category, rate }) => (
+  <div className="rounded-2xl bg-appleGray-50 p-6">
     <p className="text-[15px] text-appleGray-500">{category}</p>
-    <p className="mt-2 mb-4 text-[48px] leading-none font-semibold tracking-display-tight tabular-nums">{rate}</p>
-    <p className="text-[15px] text-appleGray-700 leading-relaxed">{description}</p>
+    <p className="mt-2 text-[34px] leading-none font-semibold tracking-display-tight tabular-nums">{rate}</p>
   </div>
 );
 

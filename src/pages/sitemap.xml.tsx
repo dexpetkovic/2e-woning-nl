@@ -5,6 +5,7 @@ const Sitemap = () => null;
 
 const SITEMAP_PAGE_PATHS = [
   '/',
+  '/blog',
   '/box3-uitleg',
   '/box3-tips',
   '/emigreren-koopwoning',
